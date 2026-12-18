@@ -1,0 +1,72 @@
+=== THCS Nguyễn Bỉnh Khiêm | Đề 1 | 60 | THCS · Lớp 9 | The 1st Term Test · English 9 · Code 901
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 7 | Which word is pronounced differently? | sand{{w}}ich ;; high{{w}}ay ;; {{w}}inning ;; {{w}}riter | D | writer /ˈraɪtə/: chữ "w" câm; các từ còn lại đọc /w/.
+m 8 | Which word is pronounced differently? | prom{{o}}te ;; {{o}}ptimistic ;; pri{{o}}rity ;; {{o}}ccupy | A | promote /prəˈməʊt/: "o" đọc /əʊ/; các từ còn lại đọc /ɒ/.
+> Choose the word that differs from the other three in the position of primary stress.
+m 9 | Which word has a different stress pattern? | ancient ;; basic ;; explore ;; structure | C | explore /ɪkˈsplɔː/ nhấn âm 2; các từ còn lại nhấn âm 1.
+m 10 | Which word has a different stress pattern? | performance ;; confident ;; amazing ;; dependent | B | confident /ˈkɒnfɪdənt/ nhấn âm 1; các từ còn lại nhấn âm 2.
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 11 | Many parents want their children to join the ___ to improve their collaboration skills. | amazing experiences ;; team building activities ;; fashion shows ;; tribal dance shows | B | Hoạt động gắn kết nhóm (team building) giúp cải thiện kỹ năng hợp tác.
+m 12 | Yesterday when I ___ about Ha Noi in the past, I ___ across this article about the Exhibition "Remembering Viet Nam". | read - was coming ;; reading – coming ;; was reading - came ;; have read - came | C | Hành động đang diễn ra (quá khứ tiếp diễn) thì hành động khác xen vào (quá khứ đơn); come across = tình cờ thấy.
+m 13 | - Nick: I'm very sorry. I didn't know this is your seat.\n- Mi: "___" | That's very careless of you. ;; Can you give it back to me as soon as possible? ;; That's okay. I'll sit in another one. ;; That's alright. You can go now. | C | Đáp lại lời xin lỗi một cách lịch sự, thân thiện.
+m 14 | Will his parents feel optimistic if he ___ the exam? | doesn't pass ;; didn't pass ;; doesn't join ;; passes | D | Câu điều kiện loại 1: If + hiện tại đơn; bố mẹ lạc quan khi con thi đỗ.
+m 15 | During my vacation in Paris, I used the metro to ___ the city and visit all the famous landmarks. | take care of ;; get around ;; come down with ;; carry out | B | get around = đi lại, di chuyển quanh thành phố.
+m 16 | The boy really fancies ___ this traditional costume in Cu Lan Village in Da Lat. | to wear ;; to wearing ;; wearing ;; wears | C | fancy + V-ing: thích làm gì.
+## Phần 3 · Thông báo: Attention, Shoppers!
+Attention, Shoppers!
+Welcome to our shopping center! We are excited to offer you great deals and special (17) ___ on a wide range of products. Visit our fashion stores on the second floor for the latest trends at affordable prices. Don't forget to stop by the food court at lunchtime to enjoy (18) ___ delicious meal with your family. This weekend, there is a big sale at the electronics store near the main entrance. Also, our supermarket (19) ___ fresh fruits and vegetables on sale. For your convenience, customer service is available at the information desk (20) ___ 10 AM and 8 PM.
+Thank you for shopping with us, and have a wonderful day!
+> Read the announcement and choose the option that best fits each numbered blank.
+m 17 | Blank (17) | decoration ;; discounts ;; entertainment ;; entrance | B | great deals and special discounts = ưu đãi và giảm giá đặc biệt.
+m 18 | Blank (18) | the ;; an ;; a ;; no article | C | "delicious" bắt đầu bằng phụ âm, danh từ đếm được số ít chưa xác định → a.
+m 19 | Blank (19) | are having ;; had ;; have ;; has | D | Chủ ngữ số ít "our supermarket" → has.
+m 20 | Blank (20) | in ;; from ;; on ;; between | D | between 10 AM and 8 PM.
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Experiences play a crucial role in the lives of teenagers. They provide valuable opportunities for growth, learning and self – discovery. ___.
+m 21 | Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.\na. This self – discovery process can help shape their future career choices and personal development.\nb. Moreover, experiences help teenagers discover their passions and interests.\nc. Experiences not only help teenagers develop important life skills but also create lasting memories. | c-b-a ;; b-a-c ;; b-c-a ;; c-a-b | A | c (kỹ năng, kỷ niệm) → b (Moreover: khám phá đam mê) → a ("This self-discovery process").
+m 22 | Choose the sentence that can end the text (in Question 21) most appropriately. | As a result, trying new activites allow them to explore their talents and strengths. ;; Encouraging teenagers to seek diverse experiences can help shape their character and pave the way for a meaningful life. ;; In conclusion, experiences are vital for teenagers because they provide opportunities for skills development, lasting memories and aid in self – discovery. ;; Finally, teenagers often look back on their experiences with fondness, laughter and personal achievements. | C | Câu kết "In conclusion" tóm tắt đủ các ý đã nêu.
+## Phần 5 · Đọc điền từ
+Remembering the past of a country is essential for preserving its cultural identity. Traditional festivals are an important part of (23) ___. During these celebrations, people dress in traditional clothes, perform dances, and share stories (24) ___ through generations. Cultural heritage sites, such as ancient temples and historical buildings, remind us of the architectural (25) ___ of our ancestors. These places are not only beautiful but also powerful symbols of history and pride.
+Customs and traditions also play a big role in connecting the present with the past. (26) ___, traditional events like wedding ceremonies and holiday rituals are still practiced today to honor the ways of earlier generations. Even the meals of local cuisine carry stories of how recipes were created and shared within communities. People should always protect their country's values and shares them with future generations.
+It is through remembering and practicing these elements of the past that a society maintains its unique identity.
+> Read the passage and choose the option that best fits each numbered blank.
+m 23 | Blank (23) | keeping alive memories ;; holding alive memories ;; keeping memories alive ;; alive memories held | C | keep sth alive: giữ cho điều gì còn sống mãi.
+m 24 | Blank (24) | passed out ;; taken up ;; looked through ;; passed down | D | pass down = truyền lại (qua các thế hệ).
+m 25 | Blank (25) | creativeness ;; create ;; created ;; creative | A | Sau tính từ "architectural" cần danh từ: creativeness (sự sáng tạo).
+m 26 | Blank (26) | However ;; Otherwise ;; For example ;; Although | C | Câu sau đưa ví dụ cho ý phong tục nối quá khứ với hiện tại.
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that best rewrites or combines the given sentence.
+m 27 | My mother started working as a professional chef 10 years ago. | My mother has work as a professional chef for 10 years. ;; My mother have worked as a professional chef 10 years ago. ;; My mother has worked as a professional chef since 10 years. ;; My mother has worked as a professional chef for 10 years. | D | started... ago = has + V3 + for + khoảng thời gian.
+m 28 | My brother wishes he had a sports bike. | My brother once had a sports bike. ;; A sports bike is what my brother doesn't like. ;; At present, my brother doesn't have a sports bike. ;; At present, my brother doesn't need a sports bike. | C | Ước điều trái hiện tại → thực tế hiện không có xe đạp thể thao.
+> Choose the meaningful sentence made from the words and phrases given.
+m 29 | much/you/practice/few/mistakes/you/make. | The more you practice, the few mistakes you will make. ;; The more you to practice, the fewer mistakes you to make. ;; The more you practice, the fewer mistakes you will make. ;; The most you practice, the fewer mistakes you will make. | C | So sánh kép: The more..., the fewer + N...
+m 30 | The doctor/ advise/ friend/ avoid/ eat/ sugary food/ soft drinks. | The doctor advises my friend avoid eating sugary food and soft drinks. ;; The doctor advised my friend to avoid to eat sugary food and soft drinks. ;; The doctor advised my friend to avoid eating sugary food and soft drinks. ;; The doctor advised my friend avoid to eating sugary food and soft drinks. | C | advise sb to V; avoid + V-ing.
+## Phần 7 · Biển báo và thông báo
+> Read the sign or notice and choose the correct answer.
+@img assets/thcs/nbk1-q31.jpg
+m 31 | What does the sign mean? | You mustn't use the horn in this area. ;; There aren't any horns in this area. ;; You should use the horn only in an emergency. ;; You don't have to use the horn in this area. | A | Biển cấm bóp còi.
+m 32 | What does the notice say?\nChess club – Every Tuesday and Thursday – Beginners and Advanced groups – All welcome | Anybody can go to the chess club. ;; The chess club meets once a week. ;; The club is only for people who can play chess well. ;; You can come to the chess club every day. | A | "All welcome" = ai cũng có thể tham gia.
+## Phần 8 · Đọc hiểu
+As teenagers, setting goals can help you live a more balanced life. Goals give you a sense of direction and help you manage your time better. When you have clear goals, it's easier to focus on schoolwork, hobbies, and time with friends and family.
+
+To start, think about what is important to you. For example, you may want to improve your grades, learn a new sport, or spend more time with family. Once you know your goal, break it into smaller steps. This makes it easier to work on and helps you stay {{motivated}}.
+
+It's also important to set goals that you can achieve. If your goal is too hard, you might feel frustrated and give up. For example, if you want to get fit, start by jogging a few times a week instead of trying to run a marathon.
+
+Finally, check your progress often. Ask yourself if you are still on track to reach your goal. If not, change your plan and try again. This will help you stay focused and not lose motivation.
+
+By setting your own goals, you can create a balanced and happy life, making sure there is time for everything that matters to you.
+> Read the passage and choose the correct answer to each question.
+m 33 | What is the main purpose of the text? | To show why teenagers should focus more on their hobbies. ;; To describe how teenagers can achieve school success easily. ;; To encourage teenagers to spend more time with family. ;; To explain how setting goals can lead to a more balanced life. | D | Câu mở đầu và kết bài đều nói đặt mục tiêu giúp cuộc sống cân bằng.
+m 34 | The word 'motivated' in paragraph 2 is OPPOSITE in meaning to ___. | uninterested ;; focused ;; balanced ;; excited | A | motivated = có động lực, trái nghĩa với uninterested (không hứng thú).
+m 35 | After choosing a goal, what should teenagers do next? | Begin working on all parts of the goal at once. ;; Break the goal into smaller, more achievable steps. ;; Try to focus on the goal and forget about distractions. ;; Work on the goal only when they feel motivated. | B | "Once you know your goal, break it into smaller steps."
+m 36 | Which statement is NOT true according to the text? | Setting realistic goals helps teenagers stay motivated. ;; Checking progress regularly keeps teenagers on track. ;; It is better to work on many goals at the same time. ;; Breaking a goal into smaller steps makes it easier to achieve. | C | Bài không khuyên làm nhiều mục tiêu cùng lúc.
+## Phần 9 · Điền câu vào đoạn văn
+Vietnam is a beautiful country with many diverse landscapes, from mountains to beaches. Tourists from around the world come to explore its natural beauty and rich culture. (37) ___. Popular destinations like Ha Long Bay, Hoi An, and Sa Pa attract millions of visitors each year. Each region in Vietnam offers unique experiences. (38) ___. Visitors can enjoy traditional Vietnamese food, explore ancient temples, or take part in local festivals. However, with the increasing number of tourists, (39) ___. It is important to develop sustainable tourism practices to protect these beautiful sites. Local communities also benefit from tourism (40) ___ by selling local products and offering homestay experiences.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | there is a need to manage tourism carefully ;; Many travellers choose to visit Vietnam for its unique charm ;; as it provides income and supports their culture ;; Some prefer to visit rural areas to experience local life | B | Nối tiếp ý du khách đến Việt Nam, trước khi kể các điểm đến nổi tiếng.
+m 38 | Blank (38) | there is a need to manage tourism carefully ;; Many travellers choose to visit Vietnam for its unique charm ;; as it provides income and supports their culture ;; Some prefer to visit rural areas to experience local life | D | Sau "unique experiences" là ví dụ: một số người thích về nông thôn trải nghiệm đời sống địa phương.
+m 39 | Blank (39) | there is a need to manage tourism carefully ;; Many travellers choose to visit Vietnam for its unique charm ;; as it provides income and supports their culture ;; Some prefer to visit rural areas to experience local life | A | "with the increasing number of tourists, there is a need to manage tourism carefully".
+m 40 | Blank (40) | there is a need to manage tourism carefully ;; Many travellers choose to visit Vietnam for its unique charm ;; as it provides income and supports their culture ;; Some prefer to visit rural areas to experience local life | C | "benefit from tourism as it provides income and supports their culture".
