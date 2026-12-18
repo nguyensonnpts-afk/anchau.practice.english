@@ -80,7 +80,7 @@ header.top .wrap{display:flex;align-items:center;gap:18px;min-height:64px;flex-w
 .logo b{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--brand);color:var(--brand);font-family:var(--serif);font-weight:400;font-size:15px;font-style:italic;transition:background .35s var(--ease),color .35s var(--ease)}
 .logo:hover b{background:var(--brand);color:var(--brand-ink)}
 nav.tabs{display:flex;gap:2px;flex-wrap:wrap;flex:1}
-nav.tabs button{position:relative;border:0;background:none;padding:8px 10px;cursor:pointer;color:var(--muted);font-weight:400;font-size:14.5px;border-radius:8px;transition:color .25s}
+nav.tabs button{white-space:nowrap;position:relative;border:0;background:none;padding:8px 10px;cursor:pointer;color:var(--muted);font-weight:400;font-size:14.5px;border-radius:8px;transition:color .25s}
 nav.tabs button::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1.5px;background:var(--line2);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 nav.tabs .tl{position:absolute;left:12px;right:12px;bottom:2px;height:2px;border-radius:2px;background:var(--tc,var(--brand));view-transition-name:tabline}
 nav.tabs button[data-sk=speaking]{--tc:var(--c-speak)}nav.tabs button[data-sk=writing]{--tc:var(--c-write)}
@@ -222,6 +222,7 @@ hr{border:0;border-top:1px solid var(--line)}
 @keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--bad) 16%,transparent)}}
 .passage{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 32px;white-space:pre-wrap;font-family:var(--serif);line-height:1.9;font-size:16.5px;color:var(--ink2);max-width:72ch}
 .q{padding:18px 0;border-bottom:1px solid var(--line)}
+.qimg{display:block;max-width:min(300px,100%);max-height:240px;margin:12px 0 4px;border-radius:var(--r-sm);border:1px solid var(--line);background:#fff}
 .q:last-child{border-bottom:0}
 .qn{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:400;font-size:12.5px;margin-right:10px;padding:0 8px;font-variant-numeric:tabular-nums}
 .q .opts{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
@@ -279,7 +280,7 @@ button.card .mode-ico{--mc:var(--c-read);--mcs:var(--c-read-soft);background:var
 .grid>button.card:nth-child(4) .mode-ico{--mc:var(--c-speak);--mcs:var(--c-speak-soft)}
 .grid>button.card:nth-child(5) .mode-ico{--mc:var(--accent);--mcs:var(--accent-soft)}
 .who .nm{display:none}@media (max-width:1440px){header.top .logo span{display:none}}
-:root.tch .wrap{max-width:1240px}:root.tch header.top .logo span{display:none}:root.tch nav.tabs button{padding:8px 9px}
+:root.tch .wrap{max-width:1320px}:root.tch header.top .logo span{display:none}:root.tch nav.tabs button{padding:8px 9px}
 @media (max-width:1180px){:root.tch .who .tag{display:none}}
 nav.tabs button[data-sk=reading],nav.tabs button[data-sk=t-reading]{--tc:var(--c-read)}nav.tabs button[data-sk=listening],nav.tabs button[data-sk=t-listening]{--tc:var(--c-listen)}nav.tabs button[data-sk=full],nav.tabs button[data-sk=t-full]{--tc:var(--accent)}nav.tabs button[data-sk=t-speaking]{--tc:var(--c-speak)}nav.tabs button[data-sk=t-writing]{--tc:var(--c-write)}
 /* vol sections */
@@ -656,6 +657,7 @@ mark.mk{background:color-mix(in srgb,var(--mark) 60%,transparent);color:inherit;
 <script src="data/ielts/vol08-reading.js"></script>
 <script src="data/ielts/vol09-listening.js"></script>
 <script src="data/ielts/vol09-reading.js"></script>
+<script src="data/thcs/thcs.js"></script>
 <!--/IELTS-DATA-->
 <script>
 /* =========================================================
@@ -722,6 +724,7 @@ SAMPLE_SETS.push(...READING_SETS);
 
 const SAMPLE_TESTS = []; /* đề mẫu tự viết đã bỏ, chỉ dùng đề theo Vol */
 SAMPLE_TESTS.push(...(window.IELTS_DATA||[])); /* đề IELTS theo Vol: data/ielts/*.js */
+SAMPLE_TESTS.push(...(window.THCS_DATA||[])); /* mục Đề tiếng Anh (THCS): data/thcs/thcs.js */
 
 /* =========================================================
    LƯU TRỮ
@@ -763,6 +766,7 @@ const wkey=(setId,w)=>setId+'::'+w.toLowerCase();
 const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Option letter for index i (0→A, 7→H, 25→Z, 26→AA...) — no fixed cap on option count.
 const optLetter=i=>{i=+i;if(!(i>=0))return '';let s='';do{s=String.fromCharCode(65+i%26)+s;i=Math.floor(i/26)-1}while(i>=0);return s};
+const qimg=q=>q.img?`<img class="qimg" src="${h(q.img)}" alt="Hình minh họa cho câu hỏi" loading="lazy">`:'';
 const fmt=s=>h(s).replace(/\{\{(.+?)\}\}/g,'<u>$1</u>').replace(/\n/g,'<br>');
 const $=s=>document.querySelector(s);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -861,8 +865,8 @@ function bestPct(sid,testId){const rs=P(sid).results.filter(r=>r.testId===testId
    ========================================================= */
 function myAssignments(sid){return D.assignments.filter(a=>a.to==='all'||(a.to||[]).includes(sid))}
 const KLAB={test:'Đề thi',set:'Bộ từ',writing:'Writing',speaking:'Speaking',full:'Thi 4 kỹ năng'};
-function asgLab(a){if(a.kind==='test'){const t=testById(a.ref);return t?(t.type==='thpt'?'Phổ thông':(t.skill||'Reading')):'Đề thi'}return KLAB[a.kind]}
-const ASK=()=>[['L','Listening'],['R','Reading'],['W','Writing'],['S','Speaking'],['full','Thi 4 kỹ năng'],['set','Bộ từ'],...(allTests().some(t=>t.type==='thpt')?[['thpt','Phổ thông']]:[])];
+function asgLab(a){if(a.kind==='test'){const t=testById(a.ref);return t?(t.type==='thpt'?'Đề tiếng Anh':(t.skill||'Reading')):'Đề thi'}return KLAB[a.kind]}
+const ASK=()=>[['L','Listening'],['R','Reading'],['W','Writing'],['S','Speaking'],['full','Thi 4 kỹ năng'],['set','Bộ từ'],['thpt','Đề tiếng Anh']];
 const ASK_DATA={L:'test',R:'test',thpt:'test',W:'writing',S:'speaking',set:'set',full:'full'};
 function asgItem(a){if(a.kind==='full'){const f=fullById(a.ref);return f&&{title:'Thi 4 kỹ năng · '+f.title}}if(a.kind==='test')return testById(a.ref);if(a.kind==='set')return setById(a.ref);if(a.kind==='writing'){const w=wById(a.ref);return w&&{title:'Writing Task '+w.task+' · '+w.title}}const t=spTopicById(a.ref);return t&&{title:'Speaking · '+(t.cue||t.title)}}
 function asgOpen(a){if(a.kind==='full')return `fullStart('${a.ref}')`;if(a.kind==='test')return `go('test',{id:'${a.ref}'})`;if(a.kind==='set')return `go('set',{id:'${a.ref}'})`;if(a.kind==='writing')return `go('writing');wStart('${a.ref}')`;return `go('speaking');skStart('${a.ref}')`}
@@ -903,12 +907,12 @@ syncTheme();
 
 function routeTestKey(){const t=R.v==='test'?testById(R.id):(()=>{const x=U&&P(R.sid||U.id).results.find(y=>y.id===R.rid);return x&&testById(x.testId)})();return t?testBack(t):null}
 function testBack(t){return t.type==='ielts'?(t.skill==='Listening'?'listening':'reading'):'exam'}
-const BACKLAB={reading:'Reading',listening:'Listening',exam:'Phổ thông'};
+const BACKLAB={reading:'Reading',listening:'Listening',exam:'Đề tiếng Anh'};
 function header(){
  const el=$('#hdr');
  if(!U){document.documentElement.classList.remove('tch');el.innerHTML=`<div class="wrap"><div class="logo"><b>A</b>${h(D.settings.className)}</div>${THM_BTN()}</div>`;return}
- const st=[['home','Trang chủ'],['vocab','Luyện từ'],['reading','Reading'],['listening','Listening'],['speaking','Speaking'],['writing','Writing'],['full','Thi 4 kỹ năng'],...(allTests().some(t=>t.type==='thpt')?[['exam','Phổ thông']]:[]),['history','Kết quả']];
- const tt=[['t-students','Học viên'],['t-grade','Chấm bài'],['t-stats','Thống kê'],['t-sets','Bộ từ'],['t-listening','Listening'],['t-reading','Reading'],['t-writing','Writing'],['t-speaking','Speaking'],['t-full','Thi 4 kỹ năng'],...(allTests().some(t=>t.type==='thpt')?[['t-exam','Phổ thông']]:[]),['t-assign','Giao bài'],['t-data','Dữ liệu']];
+ const st=[['home','Trang chủ'],['vocab','Luyện từ'],['reading','Reading'],['listening','Listening'],['speaking','Speaking'],['writing','Writing'],['full','Thi 4 kỹ năng'],['exam','Đề tiếng Anh'],['history','Kết quả']];
+ const tt=[['t-students','Học viên'],['t-grade','Chấm bài'],['t-stats','Thống kê'],['t-sets','Bộ từ'],['t-listening','Listening'],['t-reading','Reading'],['t-writing','Writing'],['t-speaking','Speaking'],['t-full','Thi 4 kỹ năng'],['t-exam','Đề tiếng Anh'],['t-assign','Giao bài'],['t-data','Dữ liệu']];
  const tabs=U.role==='teacher'?tt:st;document.documentElement.classList.toggle('tch',U.role==='teacher');
  const cur=R.v;
  const fx=(typeof WR!=='undefined'&&WR&&WR.full)||(typeof SK!=='undefined'&&SK&&SK.full);
@@ -1499,7 +1503,7 @@ function mtPick(side,i){const m=MT;if(m.done.has(i))return;m.bad=null;if(side===
    LUYỆN ĐỀ
    ========================================================= */
 function testCard(t,asg){const n=flatQs(t).length;const tries=P().results.filter(r=>r.testId===t.id).length;
- return `<div class="card tcard${tries?' done':''}" ${t.skill?`data-skill="${h(t.skill)}"`:''}><div class="row between"><span class="tag ${t.skill?'sk':t.type==='ielts'?'':'acc'}">${h(t.skill||(t.type==='ielts'?'IELTS':'THPT'))}</span><span class="row" style="gap:6px">${asg.has(t.id)?'<span class="tag warn">Được giao</span>':''}${tries?'<span class="tag ok done-tag">✓ Đã làm</span>':''}</span></div>
+ return `<div class="card tcard${tries?' done':''}" ${t.skill?`data-skill="${h(t.skill)}"`:''}><div class="row between"><span class="tag ${t.skill?'sk':t.type==='ielts'?'':'acc'}">${h(t.skill||(t.type==='ielts'?'IELTS':(t.level||'Tiếng Anh')))}</span><span class="row" style="gap:6px">${asg.has(t.id)?'<span class="tag warn">Được giao</span>':''}${tries?'<span class="tag ok done-tag">✓ Đã làm</span>':''}</span></div>
   <h3 class="mt" data-vt="${t.id}">${h(t.title)}</h3><p class="small muted" style="margin:0">${h(t.desc||'')}</p>
   <p class="small muted">${n} câu · ${t.minutes} phút</p>
   <button class="btn pri" onclick="go('test',{id:'${t.id}'})">${tries?'Làm lại':'Bắt đầu'}</button></div>`}
@@ -1521,10 +1525,20 @@ function skillTests(sk){
 }
 VIEWS.reading=()=>skillTests('Reading');
 VIEWS.listening=()=>skillTests('Listening');
+/* Mục "Đề tiếng Anh": đề THCS theo trường (data/thcs) + đề giáo viên tự soạn */
+function examGroups(){const ts=allTests().filter(t=>t.type==='thpt');const vs=[...new Set(ts.map(t=>t.vol||'Đề của giáo viên'))].sort((a,b)=>(a==='Đề của giáo viên')-(b==='Đề của giáo viên')||a.localeCompare(b,'vi'));return vs.map(v=>[v,ts.filter(t=>(t.vol||'Đề của giáo viên')===v)])}
+VOLSEL.exam='all';
 VIEWS.exam=()=>{
  const asg=new Set(myAssignments(U.id).filter(a=>a.kind==='test').map(a=>a.ref));
- const ts=allTests().filter(t=>t.type==='thpt');
- return `<h1>Tiếng Anh phổ thông</h1><p class="sub">Đề do giáo viên soạn, có tính giờ và chấm điểm ngay.</p><div class="grid g2">${ts.length?ts.map(t=>testCard(t,asg)).join(''):'<div class="card empty">Chưa có đề nào.</div>'}</div>`;
+ const doneIds=new Set(P().results.map(r=>r.testId));
+ const gs=examGroups();const vols=gs.map(g=>g[0]);
+ if(VOLSEL.exam!=='all'&&!vols.includes(VOLSEL.exam))VOLSEL.exam='all';
+ const show=gs.filter(g=>VOLSEL.exam==='all'||g[0]===VOLSEL.exam);
+ return `<h1>Đề tiếng Anh</h1><p class="sub">Đề ôn tập, kiểm tra tiếng Anh THCS theo từng trường: ngữ âm, từ vựng, ngữ pháp, đọc hiểu, viết lại câu. Có tính giờ, chấm điểm thang 10 và giải thích từng câu sau khi nộp.</p>
+ <div class="seg mb"><button class="${VOLSEL.exam==='all'?'on':''}" onclick="VOLSEL.exam='all';render()">Tất cả</button>${vols.map(v=>`<button class="${VOLSEL.exam===v?'on':''}" onclick="VOLSEL.exam=${h(JSON.stringify(v))};render()">${h(v)}</button>`).join('')}</div>
+ ${show.length?show.map(([v,ts])=>{const dn=ts.filter(t=>doneIds.has(t.id)).length;
+  return `<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề${dn?` · đã làm ${dn}`:''}</span></div><div class="grid g2">${ts.map(t=>testCard(t,asg)).join('')}</div>`}).join(''):'<div class="card empty">Chưa có đề nào.</div>'}
+ ${gs.some(g=>g[1].some(t=>t.builtin))?'<p class="small muted mt2">Phần nghe trong đề gốc chưa có file nghe nên chưa đưa vào; các câu còn lại được đánh số lại từ 1.</p>':''}`;
 };
 
 let EX=null;
@@ -1532,7 +1546,7 @@ VIEWS.test=()=>{
  const t=testById(R.id);if(!t)return '<div class="empty">Không tìm thấy đề.</div>';
  if(!R.running){
   const n=flatQs(t).length;
-  return `${R.full?`<div class="crumb" onclick="go('fullrun',{id:'${R.full}'})">← Bài thi 4 kỹ năng</div>`:`<div class="crumb" onclick="go('${testBack(t)}')">← ${BACKLAB[testBack(t)]}</div>`}<div class="card" style="max-width:560px"><span class="tag sk">${t.type==='ielts'?'IELTS':'THPT'} · ${h(t.skill||'')}</span><h1 class="mt" style="view-transition-name:hero">${h(t.title)}</h1><p class="muted">${h(t.desc||'')}</p>
+  return `${R.full?`<div class="crumb" onclick="go('fullrun',{id:'${R.full}'})">← Bài thi 4 kỹ năng</div>`:`<div class="crumb" onclick="go('${testBack(t)}')">← ${BACKLAB[testBack(t)]}</div>`}<div class="card" style="max-width:560px"><span class="tag sk">${t.type==='ielts'?'IELTS · '+h(t.skill||''):h(t.level||'Đề tiếng Anh')}</span><h1 class="mt" style="view-transition-name:hero">${h(t.title)}</h1><p class="muted">${h(t.desc||'')}</p>
   <p>⏱ <b>${t.minutes} phút</b> · 📝 <b>${n} câu</b></p>${t.sections.some(s=>s.audio||s.audioSrc)?'<p class="small muted">Đề có phần nghe. Hãy bật loa hoặc đeo tai nghe. Trong bài thi thật bạn chỉ được nghe một lần.</p>':''}
   <p class="small muted">Hết giờ hệ thống sẽ tự nộp bài.</p><button class="btn pri" onclick="startTest()">Bắt đầu làm bài</button></div>`;
  }
@@ -1544,9 +1558,9 @@ VIEWS.test=()=>{
   ${s.audioSrc?audioBox(s.audioSrc):''}${s.audio?`<div class="card mb row"><button class="btn acc" onclick="playAudio(${si})">▶ Phát bài nghe</button><button class="btn" onclick="speechSynthesis.cancel()">■ Dừng</button><span class="small muted" id="plays${si}">Đã phát ${EX.plays[si]||0} lần</span></div>`:''}
   ${s.passage?`<div class="split"><div class="passage mb" onmouseup="hlApply()" onclick="hlRemove(event)">${fmt(s.passage).replace(/<br>/g,'\n')}</div>`:''}
   <div class="card">${s.questions.map(q=>{n++;const k=n;
-   if(q.t==='mc')return `<div class="q" id="q${k}"><div><span class="qn">${k}</span>${fmt(q.q)}</div><div class="opts">${q.o.map((o,i)=>`<button class="opt" data-q="${k}" data-i="${i}" onclick="ansMC(${k},${i})"><span class="k">${optLetter(i)}</span><span>${fmt(o)}</span></button>`).join('')}</div></div>`;
-   if(q.t==='fill')return `<div class="q" id="q${k}"><div><span class="qn">${k}</span>${fmt(q.q)}</div><input type="text" class="fill" autocomplete="off" spellcheck="false" placeholder="Câu trả lời" oninput="ansFill(${k},this.value)"></div>`;
-   return `<div class="q" id="q${k}"><div><span class="qn">${k}</span>${fmt(q.q)}</div><textarea class="prose mt" oninput="ansFill(${k},this.value);$('#wc${k}').textContent=wc(this.value)" placeholder="Viết bài của bạn ở đây..."></textarea><div class="small muted">Số từ: <b id="wc${k}">0</b>${q.min?` / tối thiểu ${q.min}`:''}</div></div>`;
+   if(q.t==='mc')return `<div class="q" id="q${k}"><div><span class="qn">${k}</span>${fmt(q.q)}${qimg(q)}</div><div class="opts">${q.o.map((o,i)=>`<button class="opt" data-q="${k}" data-i="${i}" onclick="ansMC(${k},${i})"><span class="k">${optLetter(i)}</span><span>${fmt(o)}</span></button>`).join('')}</div></div>`;
+   if(q.t==='fill')return `<div class="q" id="q${k}"><div><span class="qn">${k}</span>${fmt(q.q)}${qimg(q)}</div><input type="text" class="fill" autocomplete="off" spellcheck="false" placeholder="Câu trả lời" oninput="ansFill(${k},this.value)"></div>`;
+   return `<div class="q" id="q${k}"><div><span class="qn">${k}</span>${fmt(q.q)}${qimg(q)}</div><textarea class="prose mt" oninput="ansFill(${k},this.value);$('#wc${k}').textContent=wc(this.value)" placeholder="Viết bài của bạn ở đây..."></textarea><div class="small muted">Số từ: <b id="wc${k}">0</b>${q.min?` / tối thiểu ${q.min}`:''}</div></div>`;
   }).join('')}</div>${s.passage?'</div>':''}`).join('')}
  <div class="row mt2" style="justify-content:flex-end"><button class="btn pri" onclick="submitTest()">Nộp bài</button></div>`;
 };
@@ -1645,7 +1659,7 @@ VIEWS.result=()=>{
  ${r.total?`<h2 class="mt2">Xem lại đáp án</h2><div class="card review">${qs.filter(q=>q.t!=='essay').map(q=>{const a=r.ans[q.n];const ok=isRight(q,a);
   const your=q.t==='mc'?(a!=null?`${optLetter(a)}. ${fmt(q.o[a])}`:'<i>bỏ trống</i>'):(a?h(a):'<i>bỏ trống</i>');
   const right=q.t==='mc'?`${optLetter(q.a)}. ${fmt(q.o[q.a])}`:h(q.a.join(' / '));
-  return `<div class="q"><div><span class="qn">${q.n}</span>${fmt(q.q)}</div><div class="mt small"><span class="${ok?'ok':'bad'}">${ok?'✓ Đúng':'✗ Sai'}</span> · Bạn chọn: ${your}${ok?'':` · Đáp án: <b>${right}</b>`}${U.role==='student'?` · <a href="#" class="rep-link" onclick="event.preventDefault();reportQ('${t.id}',${q.n})">${(P().reports||[]).some(x=>x.testId===t.id&&x.n===q.n)?'Đã báo lỗi':'Báo lỗi câu này'}</a>`:''}</div>${qExplainHTML(t,q)}</div>`}).join('')}</div>`:''}`;
+  return `<div class="q"><div><span class="qn">${q.n}</span>${fmt(q.q)}${qimg(q)}</div><div class="mt small"><span class="${ok?'ok':'bad'}">${ok?'✓ Đúng':'✗ Sai'}</span> · Bạn chọn: ${your}${ok?'':` · Đáp án: <b>${right}</b>`}${U.role==='student'?` · <a href="#" class="rep-link" onclick="event.preventDefault();reportQ('${t.id}',${q.n})">${(P().reports||[]).some(x=>x.testId===t.id&&x.n===q.n)?'Đã báo lỗi':'Báo lỗi câu này'}</a>`:''}</div>${qExplainHTML(t,q)}</div>`}).join('')}</div>`:''}`;
 };
 function saveGrade(sid,rid){const r=P(sid).results.find(x=>x.id===rid);const b=$('#eband').value;r.essay.band=b===''?null:+b;r.essay.comment=$('#ecom').value;r.essay.gradedAt=Date.now();save();toast('Đã lưu. Gửi lại gói dữ liệu cho học viên để họ thấy nhận xét.')}
 /* =========================================================
@@ -1703,7 +1717,7 @@ VIEWS['t-testview']=()=>{const t=testById(R.id);if(!t)return '<div class="empty"
  ${t.sections.map((s,si)=>{const sq=qs.filter(q=>q.si===si);const au=s.audioSrc||'';return `<div class="card mt"><h2>${h(s.title||'Phần '+(si+1))}</h2>
   ${au?`<p class="small">🎧 Bài nghe: <a href="${h(au)}" target="_blank" rel="noopener">mở file audio</a></p>`:''}${s.audio?`<details class="mb"><summary class="small"><b>Nội dung bài nghe</b></summary><div class="passage mt" style="max-width:none">${fmt(s.audio)}</div></details>`:''}
   ${s.passage?`<details class="mb"><summary class="small"><b>Bài đọc</b> (${wc(s.passage)} từ) · bấm để mở</summary><div class="passage mt" style="max-width:none;position:static;max-height:none">${fmt(s.passage).replace(/<br>/g,'\n')}</div></details>`:''}
-  <div class="review">${sq.map(q=>`<div class="q"><div><span class="qn">${q.n}</span>${fmt(q.q)}</div>${q.t==='mc'?`<div class="small mt">${q.o.map((o,i)=>`<div class="${i===q.a?'ok':''}">${i===q.a?'✓ ':''}${/^[A-Z]\./.test(o)?'':optLetter(i)+'. '}${fmt(o)}</div>`).join('')}</div>`:q.t==='fill'?`<div class="small mt">Đáp án: <b class="ok">${h(q.a.join(' / '))}</b></div>`:'<div class="small mt muted">Viết luận (giáo viên chấm)</div>'}${q.t==='essay'?'':qExplainHTML(t,q)}</div>`).join('')}</div></div>`}).join('')}`};
+  <div class="review">${sq.map(q=>`<div class="q"><div><span class="qn">${q.n}</span>${fmt(q.q)}${qimg(q)}</div>${q.t==='mc'?`<div class="small mt">${q.o.map((o,i)=>`<div class="${i===q.a?'ok':''}">${i===q.a?'✓ ':''}${/^[A-Z]\./.test(o)?'':optLetter(i)+'. '}${fmt(o)}</div>`).join('')}</div>`:q.t==='fill'?`<div class="small mt">Đáp án: <b class="ok">${h(q.a.join(' / '))}</b></div>`:'<div class="small mt muted">Viết luận (giáo viên chấm)</div>'}${q.t==='essay'?'':qExplainHTML(t,q)}</div>`).join('')}</div></div>`}).join('')}`};
 
 /* =========================================================
    SPEAKING & WRITING
@@ -2297,7 +2311,7 @@ VIEWS['t-stats']=()=>{
   const key=t.id+'#'+q.n;miss[key]=miss[key]||{t,q,n:0,bad:0};miss[key].n++;if(!ok)miss[key].bad++}));
  const kl=Object.entries(kinds).sort((a,b)=>b[1].bad/b[1].n-a[1].bad/a[1].n);
  const ml=Object.values(miss).filter(m=>m.n>=2&&m.bad>0).sort((a,b)=>b.bad/b.n-a.bad/a.n||b.n-a.n).slice(0,8);
- const skills={};res.forEach(({r,t})=>{const k=t.type==='ielts'?(t.skill||'IELTS'):'THPT';skills[k]=skills[k]||{n:0,s:0};skills[k].n++;skills[k].s+=r.score/r.total});
+ const skills={};res.forEach(({r,t})=>{const k=t.type==='ielts'?(t.skill||'IELTS'):'Đề tiếng Anh';skills[k]=skills[k]||{n:0,s:0};skills[k].n++;skills[k].s+=r.score/r.total});
  const reps=allReports().filter(x=>statSid==='all'||x.sid===statSid);const open=reps.filter(x=>!x.done);
  const avgAll=res.length?Math.round(res.reduce((a,o)=>a+o.r.score/o.r.total,0)/res.length*100):0;
  return `<div class="row between"><div><h1>Thống kê</h1><p class="sub">Từ các bài học viên đã nộp. Nhập file kết quả của học viên ở mục Học viên để số liệu cập nhật.</p></div>
@@ -2435,11 +2449,11 @@ function tSkillTests(sk){
  ${show.length?show.map(v=>{const ts=all.filter(t=>(t.vol||'Đề của giáo viên')===v);return `<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`}).join(''):'<div class="card empty">Chưa có đề nào.</div>'}`}
 VIEWS['t-listening']=()=>tSkillTests('Listening');
 VIEWS['t-reading']=()=>tSkillTests('Reading');
-VIEWS['t-exam']=()=>{const ts=allTests().filter(t=>t.type==='thpt');
- return `<div class="row between"><div><h1>Tiếng Anh phổ thông</h1><p class="sub">Đề bạn tự soạn cho chương trình phổ thông.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div><div class="card">${ts.map(tTestRow).join('')||'<div class="empty">Chưa có đề.</div>'}</div>`};
+VIEWS['t-exam']=()=>{const gs=examGroups();
+ return `<div class="row between"><div><h1>Đề tiếng Anh</h1><p class="sub">Đề THCS theo trường và đề bạn tự soạn. Bấm vào đề để xem đáp án, viết giải thích; giao đề ở mục <b>Giao bài</b>.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div>${gs.length?gs.map(([v,ts])=>`<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`).join(''):'<div class="card"><div class="empty">Chưa có đề.</div></div>'}`};
 VIEWS['t-tests']=()=>VIEWS['t-listening']();
 function tTestBack(){const t=R.id&&testById(R.id);const k=t?(t.type==='thpt'?'thpt':(t.skill||'Reading')):(R.sk||'Reading');return k==='thpt'?'t-exam':k==='Listening'?'t-listening':'t-reading'}
-const TBACKLAB={'t-exam':'Phổ thông','t-listening':'Listening','t-reading':'Reading'};
+const TBACKLAB={'t-exam':'Đề tiếng Anh','t-listening':'Listening','t-reading':'Reading'};
 const TEST_HELP=`## Tên phần (tùy chọn, mở phần mới)
 >> Dòng bắt đầu bằng >> là đoạn văn đọc hiểu (nhiều dòng được)
 )) Dòng bắt đầu bằng )) là nội dung bài nghe (máy sẽ đọc)
@@ -2489,7 +2503,7 @@ VIEWS['t-testedit']=()=>{
  return `<div class="crumb" onclick="go(tTestBack())">← ${TBACKLAB[tTestBack()]}</div><h1>${t?'Sửa đề':'Soạn đề mới'}</h1>
  <div class="grid g2"><div class="card">
   <label class="f">Tên đề</label><input type="text" id="te-t" value="${h(t?t.title:'')}" placeholder="Ví dụ: Kiểm tra 15 phút – Câu bị động">
-  <div class="grid g3" style="gap:10px;grid-template-columns:1fr 1fr 1fr"><div><label class="f">Mục</label><select id="te-ty"><option value="ielts" ${(t?t.type==='ielts':pre!=='thpt')?'selected':''}>IELTS</option><option value="thpt" ${(t?t.type==='thpt':pre==='thpt')?'selected':''}>Phổ thông</option></select></div>
+  <div class="grid g3" style="gap:10px;grid-template-columns:1fr 1fr 1fr"><div><label class="f">Mục</label><select id="te-ty"><option value="ielts" ${(t?t.type==='ielts':pre!=='thpt')?'selected':''}>IELTS</option><option value="thpt" ${(t?t.type==='thpt':pre==='thpt')?'selected':''}>Đề tiếng Anh</option></select></div>
   <div><label class="f">Kỹ năng</label><select id="te-sk">${['Reading','Listening','Tổng hợp','Đọc hiểu','Ngữ pháp'].map(x=>`<option ${(t?t.skill===x:pre===x)?'selected':''}>${x}</option>`).join('')}</select></div>
   <div><label class="f">Số phút</label><input type="number" id="te-m" value="${t?t.minutes:15}" min="1"></div></div>
   <label class="f">Vol / nhóm đề (tùy chọn)</label><input type="text" id="te-v" value="${h(t?t.vol||'':'')}" placeholder="Ví dụ: Vol 1">
@@ -2540,7 +2554,7 @@ VIEWS['t-assign']=()=>{
   <div class="grid g2" style="gap:10px;grid-template-columns:1fr 1fr"><div><label class="f">Hạn nộp</label><input type="date" id="a-due"></div><div><label class="f">Lời nhắn</label><input type="text" id="a-note" placeholder="Tùy chọn"></div></div>
   <button class="btn pri mt" onclick="saveAssign()">Giao bài</button>
  </div>
- <div class="card"><h2>Đã giao</h2>${D.assignments.length?(()=>{const ORD=['Listening','Reading','Writing','Speaking','Thi 4 kỹ năng','Bộ từ','Phổ thông','Đề thi'];const list=D.assignments.slice().reverse();const labs=[...new Set(list.map(asgLab))].sort((x,y)=>ORD.indexOf(x)-ORD.indexOf(y));
+ <div class="card"><h2>Đã giao</h2>${D.assignments.length?(()=>{const ORD=['Listening','Reading','Writing','Speaking','Thi 4 kỹ năng','Bộ từ','Đề tiếng Anh','Đề thi'];const list=D.assignments.slice().reverse();const labs=[...new Set(list.map(asgLab))].sort((x,y)=>ORD.indexOf(x)-ORD.indexOf(y));
   return labs.map(lb=>`<h3 class="mt" style="margin-bottom:0">${h(lb)}</h3>`+list.filter(a=>asgLab(a)===lb).map(a=>{const it=asgItem(a);const who=a.to==='all'?D.students:D.students.filter(s=>a.to.includes(s.id));const done=who.filter(s=>assignDone(a,s.id)).length;
   return `<div class="list-item"><div><b class="small">${h(it?it.title:'(đã xóa)')}</b><div class="small muted">${a.to==='all'?'Cả lớp':who.map(s=>h(s.name)).join(', ')}${a.due?' · hạn '+fdate(a.due):''}</div></div><div class="row"><span class="tag ${done===who.length&&who.length?'ok':'warn'}">${done}/${who.length} xong</span><button class="btn sm danger" onclick="delItem('assignments','${a.id}')">Xóa</button></div></div>`}).join('')).join('')})():'<div class="empty">Chưa giao bài nào.</div>'}</div></div>`;
 };
@@ -2550,7 +2564,7 @@ function asgKind(k){if(k==='test')k='L';if(!ASK().some(([x])=>x===k))k='L';aKind
  const byVol=sk=>{const ts=allTests().filter(t=>t.type==='ielts'&&(t.skill||'Reading')===sk);return [...new Set(ts.map(t=>t.vol||'Đề của giáo viên'))].sort(volSort).map(v=>[v,ts.filter(t=>(t.vol||'Đề của giáo viên')===v).map(t=>[t.id,t.title])])};
  if(k==='L')groups=byVol('Listening');
  else if(k==='R')groups=byVol('Reading');
- else if(k==='thpt')groups=[['',allTests().filter(t=>t.type==='thpt').map(t=>[t.id,t.title])]];
+ else if(k==='thpt')groups=examGroups().map(([v,ts])=>[v,ts.map(t=>[t.id,t.title])]);
  else if(k==='W')groups=[['Task 1',allW().filter(w=>w.task===1).map(w=>[w.id,w.title])],['Task 2',allW().filter(w=>w.task===2).map(w=>[w.id,w.title])]];
  else if(k==='S')groups=[['Part 1',allP1().map(t=>[t.id,t.title])],['Part 2 & 3',allP2().map(t=>[t.id,t.cue])]];
  else if(k==='set'){const ss=allSets();groups=[...new Set(ss.map(x=>x.cat))].map(c=>[c,ss.filter(x=>x.cat===c).map(x=>[x.id,x.title])])}

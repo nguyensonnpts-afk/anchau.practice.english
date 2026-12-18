@@ -1,0 +1,75 @@
+=== THCS Ba Đình | Đề 1 | 45 | THCS · Lớp 9 | Practice Test 9.1 · Đề cương ôn tập học kì I năm học 2026–2027
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 6 | Which word is pronounced differently? | compl{{e}}x ;; r{{e}}ligious ;; l{{e}}ftover ;; {{e}}ntertain | B | religious /rɪˈlɪdʒəs/: "e" đọc /ɪ/; các từ còn lại đọc /e/.
+m 7 | Which word is pronounced differently? | sand{{w}}ich ;; ans{{w}}er ;; for{{w}}ard ;; takea{{w}}ay | B | answer /ˈɑːnsə/: chữ "w" câm; các từ còn lại đọc /w/.
+> Choose the word that differs from the other three in the position of primary stress.
+m 8 | Which word has a different stress pattern? | structure ;; ancient ;; basic ;; appear | D | appear /əˈpɪə/ nhấn âm 2; các từ còn lại nhấn âm 1.
+m 9 | Which word has a different stress pattern? | performance ;; monument ;; communal ;; amazing | B | monument /ˈmɒnjumənt/ nhấn âm 1; các từ còn lại nhấn âm 2.
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 10 | Memories of childhood were vivid when we ___ homemade pizzas together. | were making ;; was making ;; are making ;; make | A | Quá khứ tiếp diễn diễn tả hành động đang diễn ra trong quá khứ; chủ ngữ "we" đi với "were".
+m 11 | I couldn't solve the maths problem, and I felt so ___ when our teacher said time was up. | helpless ;; helpful ;; pleasant ;; amazing | A | helpless = bất lực, phù hợp với việc không giải được bài.
+m 12 | Good ___ practices are essential to prevent the spread of diseases. | downtown ;; leftover ;; hygiene ;; construction | C | hygiene practices = thói quen vệ sinh, giúp ngăn bệnh lây lan.
+m 13 | Minh is apologizing to Duong for not remembering her birthday.\n- Minh: I am really sorry for forgetting your birthday yesterday.\n- Duong: ___. I appreciate the apology. Let's celebrate it today. | It's okay ;; I hope so, too ;; You mentioned it ;; I wish it happened | A | Đáp lại lời xin lỗi: "It's okay" (Không sao đâu).
+m 14 | Older people prefer reading printed newspapers while younger people get news from the Internet. That's an example of ___. | an attitude ;; mass communication ;; a conflict ;; a generation gap | D | Khác biệt thói quen giữa người già và người trẻ là "khoảng cách thế hệ" (generation gap).
+## Phần 3 · Thông báo: Spring Festival Invitation
+SPRING FESTIVAL INVITATION
+You are cordially invited to our (15) ___ Spring Festival! Join us on Saturday, April 15 for a day filled with fun and entertainment.
+Activities will include games, food stalls, and live music (16) ___ local artists. We encourage everyone to bring their family and friends (17) ___ the festivities together.
+Don't forget to visit (18) ___ craft market, where you can find unique handmade items for your loved ones!
+> Read the announcement and choose the option that best fits each of the numbered blanks.
+m 15 | Blank (15) | annual ;; annually ;; annuals ;; annuity | A | Trước danh từ "Spring Festival" cần tính từ: annual (hằng năm).
+m 16 | Blank (16) | by ;; to ;; at ;; for | A | live music by local artists = nhạc sống do nghệ sĩ địa phương biểu diễn.
+m 17 | Blank (17) | to enjoy ;; enjoyed ;; enjoy ;; enjoying | A | encourage sb to do sth: khuyến khích ai làm gì.
+m 18 | Blank (18) | the ;; No article ;; an ;; a | A | "craft market" đã xác định bằng mệnh đề "where you can find..." nên dùng "the".
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Teenagers may want to work part-time while they are in high school. Let's look at the advantages and disadvantages of having part-time jobs. Firstly, a part-time job provides students with extra pocket money. ___.
+m 19 | Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.\na. If teenagers fail to balance work and study, they may not be able to get good grades or may even drop out of school.\nb. On the other hand, working teens may become tired and stressed as they will have less time to rest and study.\nc. Secondly, they can learn to manage their time better. | c – b – a ;; b – a – c ;; a – c – b ;; b – c – a | A | Firstly → Secondly (c: lợi ích thứ hai) → On the other hand (b: mặt trái) → a (hậu quả cụ thể).
+m 20 | Choose the sentence that can end the text (in Question 19) most appropriately. | In addition, having a part-time job can provide students with more experience. ;; In the end, students should not look for part-time jobs. ;; In conclusion, teenagers should be aware of both the pros and cons of working part-time. ;; To begin with, students can gain and develop important skills that may be useful in their future careers. | C | Đoạn văn nói cả ưu và nhược điểm nên câu kết "In conclusion... both the pros and cons" là phù hợp nhất.
+## Phần 5 · Đọc điền từ
+One notable change is a change in communication patterns within families. (21) ___, face-to-face interactions and handwritten letters were more common for keeping in touch with relatives. (22) ___, with the advent of technology, communication has shifted to digital platforms such as social media, video calls, and messaging apps. This has altered the frequency and nature of family interactions, (23) ___ to stay connected despite geographical distances but also potentially reducing the intimacy of personal interactions. For example, in my own family, while my grandparents (24) ___ through letters and occasional visits, my parents rely more on phone calls and messaging apps to (25) ___ with relatives. Additionally, my family's structure has transitioned from an extended family setup to a nuclear family, leading to changes in how household responsibilities are shared among family members.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 21 | Blank (21) | Long time ago ;; For the past ;; Since then ;; In the past | D | "were more common" ở quá khứ → In the past (ngày trước).
+m 22 | Blank (22) | Even though ;; Besides ;; Moreover ;; However | D | Ý đối lập giữa quá khứ và hiện tại → However.
+m 23 | Blank (23) | making it easily ;; making it easier ;; making it more easy ;; making it more easily | B | make it + tính từ so sánh hơn + to V: making it easier to stay connected.
+m 24 | Blank (24) | are used to communicating ;; are used to communicate ;; used to communicate ;; used to communicating | C | used to + V nguyên mẫu: thói quen trong quá khứ của ông bà.
+m 25 | Blank (25) | cut down on ;; come down with ;; put up ;; stay in touch | D | stay in touch with = giữ liên lạc với.
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 26 | You should take the subway during rush hour, or you may be late for work. | You may take the subway if you are not late for work. ;; You may be late for work even though you take the subway. ;; If you don't take the subway, you may be late for work. ;; Unless you take the subway, you may not be late for work. | C | "..., or ..." = nếu không làm thì sẽ...: If you don't take the subway, you may be late.
+m 27 | My neighbors aren't friendly, and I don't like this. | I wish my neighbors were friendlier. ;; My neighbors wish I liked them. ;; My friendly neighbors wish I were friendlier to them. ;; I wish my neighbors are friendlier and like me. | A | Ước điều trái với hiện tại: wish + quá khứ đơn (were).
+> Choose the sentence that is made from the given cues.
+m 28 | The / easy / task / get /, / happy / students / become /. | The easier the task gets, the happier the students become. ;; The more easier the task gets, the happier the students become. ;; The more easy the task gets, the more happy the students become. ;; The easier the task get, the happier the students become. | A | So sánh kép: The + so sánh hơn..., the + so sánh hơn...; "the task" số ít → gets.
+m 29 | over/ past / 50 years / English / become / global means / communication /. | Over the past 50 years, English has become a global means of communication. ;; Over the past 50 years, English became a global means of communication. ;; Over the past 50 years, English became global means of communication. ;; Over the past 50 years, English has become global means of communication. | A | "Over the past 50 years" dùng hiện tại hoàn thành; "a global means of communication" cần mạo từ "a".
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign or notice and choose the correct answer.
+@img assets/thcs/bd1-q30.jpg
+m 30 | What does the sign say? | Parents are not allowed to enter the playground. ;; Children should be watched carefully at the playground. ;; Kids must leave the playground. ;; Only kids are allowed in the playground. | B | "Keep a close watch on your kids" = trông chừng con cẩn thận.
+@img assets/thcs/bd1-q31.jpg
+m 31 | According to the message, what should Rachel do? | Take some money to school tomorrow. ;; Send an email to Jo's mum. ;; Check the museum website for tickets. ;; Take a picture of the tickets and share it on Locket. | A | "Can you give me the money in class tomorrow?" → mang tiền đến lớp ngày mai.
+## Phần 8 · Đọc hiểu
+In 1945, Vietnam was undergoing a period of significant change and hardship. The country was still reeling from the effects of Japanese occupation during World War II. The people of Vietnam were experiencing tough times, {{struggling}} to find food and survive. Many wished they had been more prepared for the difficult circumstances. While Ho Chi Minh was working tirelessly to organize resistance groups and fight for the country's independence, the Vietnamese people remained united and hoped for a brighter future. They were enduring {{harsh}} conditions and facing numerous challenges. Despite these difficulties, they remained hopeful and wished they could have contributed more to the struggle for freedom.
+
+By the end of 1945, with the war nearing its conclusion, the people of Vietnam were eager to see their country liberated from foreign control. They looked back on the year with a mix of pride and regret, wishing they had been better equipped to face the challenges. Their resilience and determination were strong, and their dreams of independence were becoming more realistic.
+> Read the passage and choose the correct answer to each question.
+m 32 | According to the passage, which statement is NOT true about Vietnam in 1945? | The people were experiencing harsh conditions. ;; There was a strong desire for independence. ;; The Vietnamese people had modern technology. ;; The country suffered from the effects of Japanese occupation. | C | Bài không nhắc đến công nghệ hiện đại; các ý còn lại đều có trong bài.
+m 33 | According to the passage, how did Ho Chi Minh contribute to Vietnam in 1945? | By managing food supplies. ;; By improving education. ;; By negotiating with foreign powers. ;; By leading resistance groups. | D | "working tirelessly to organize resistance groups and fight for the country's independence".
+m 34 | The word "harsh" in the passage is OPPOSITE in meaning to ___. | bitter ;; sharp ;; severe ;; easy | D | harsh = khắc nghiệt, trái nghĩa với easy (dễ dàng).
+m 35 | The word "struggling" in the passage is CLOSEST in meaning to ___. | avoiding ;; fighting ;; relaxing ;; thriving | B | struggling = vật lộn, gần nghĩa với fighting.
+m 36 | What is the main idea of the passage? | The difficulties faced by Vietnam during 1945. ;; The improvements in Vietnamese education in 1945. ;; The technological advancements in Vietnam during World War II. ;; The cultural changes in Vietnam after 1945. | A | Cả bài nói về khó khăn, gian khổ của Việt Nam năm 1945.
+## Phần 9 · Điền câu vào đoạn văn
+The world is home to many amazing cities, each with its own special character. (37) ___. One city that stands out is Tokyo, the capital of Japan. Tokyo is known for its mix of modern technology and traditional culture. It is also very clean and safe, making it a great place to live.
+
+Another city that is often praised is Amsterdam in the Netherlands. Amsterdam is famous for its beautiful canals, bike-friendly streets, and rich history. It is also (38) ___.
+
+Singapore is another city that many people admire. Located in Southeast Asia, Singapore is known for its strict laws, clean streets, and excellent public transportation. (39) ___.
+
+Lastly, New York City, in the United States, is one of the most exciting cities in the world, with (40) ___. New York is a top destination for tourists. Moreover, it is also a fast-paced city with many job opportunities.
+
+These cities offer a mix of culture, safety, and opportunities that make them great places to live or visit.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | It is also a great place for business and education ;; Some cities are known for their beauty, while others are famous for the quality of life they offer ;; one of the most environmentally friendly cities in the world ;; its world-class museums, restaurants, and shopping | B | Câu mở đầu giới thiệu chung về các thành phố trước khi nói từng nơi.
+m 38 | Blank (38) | It is also a great place for business and education ;; Some cities are known for their beauty, while others are famous for the quality of life they offer ;; one of the most environmentally friendly cities in the world ;; its world-class museums, restaurants, and shopping | C | "It is also + cụm danh từ": Amsterdam là một trong những thành phố thân thiện với môi trường nhất (xe đạp).
+m 39 | Blank (39) | It is also a great place for business and education ;; Some cities are known for their beauty, while others are famous for the quality of life they offer ;; one of the most environmentally friendly cities in the world ;; its world-class museums, restaurants, and shopping | A | Chỗ trống là một câu hoàn chỉnh nói thêm về Singapore.
+m 40 | Blank (40) | It is also a great place for business and education ;; Some cities are known for their beauty, while others are famous for the quality of life they offer ;; one of the most environmentally friendly cities in the world ;; its world-class museums, restaurants, and shopping | D | "with + cụm danh từ": with its world-class museums, restaurants, and shopping.
