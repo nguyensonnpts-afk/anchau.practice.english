@@ -163,12 +163,53 @@ th{color:var(--muted);font-weight:400;font-size:12.5px}
 hr{border:0;border-top:1px solid var(--line)}
 
 /* login */
-.login{max-width:420px;margin:7vh auto 0}
-.login .hero{text-align:center;margin-bottom:26px}
-.login .hero b{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;border:1px solid var(--ink);color:var(--ink);font-family:var(--serif);font-style:italic;font-weight:400;font-size:28px;margin-bottom:18px}
-.login .hero h1{font-size:clamp(30px,5vw,40px)}
-.login .hero .sub{margin:0 auto}
-.login .card{padding:26px}
+.login{max-width:980px;margin:6vh auto 0;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,420px);gap:clamp(32px,6vw,84px);align-items:center}
+.login .hero{text-align:left}
+.login .hero .logo{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:18px;background:var(--brand);color:var(--brand-ink);font-family:var(--serif);font-style:italic;font-weight:500;font-size:26px;margin-bottom:22px;box-shadow:0 12px 30px -12px var(--brand)}
+.login .hero h1{font-size:clamp(34px,4.6vw,50px);line-height:1.08;margin-bottom:12px}
+.login .hero .sub{margin:0;font-size:16.5px;max-width:40ch}
+.login .skills{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 0;padding:0;list-style:none}
+.login .skills li{display:inline-flex;align-items:center;gap:6px;padding:5px 11px 5px 9px;border-radius:99px;font-size:12.5px;color:var(--ink2);background:color-mix(in srgb,var(--card) 70%,transparent);border:1px solid var(--line)}
+.login .skills li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k)}
+.login .quote{margin:30px 0 0;padding:2px 0 2px 18px;border-left:2px solid var(--brand);text-align:left;max-width:40ch}
+.login .card{padding:30px;border-radius:22px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.login .card h2{font-size:24px;margin:0 0 4px}
+.login .card .lead{color:var(--muted);font-size:14px;margin:0 0 20px}
+.login .seg{display:flex;width:100%;margin-bottom:6px}
+.login .seg button{flex:1;padding:9px 12px;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.login .seg svg,.lfield svg,.login .btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lfield{position:relative}
+.lfield svg{position:absolute;left:14px;top:50%;translate:0 -50%;color:var(--muted);pointer-events:none;width:18px;height:18px}
+.lfield input[type=text],.lfield input[type=password]{padding:13px 14px 13px 44px;font-size:16px;border-radius:13px}
+.lfield input#lcode{text-transform:uppercase;letter-spacing:.06em}
+.lfield input#lcode::placeholder{text-transform:none;letter-spacing:0}
+.login .btn.go{width:100%;margin-top:14px;padding:13px 18px;font-size:15.5px;font-weight:500}
+.login .btn.go svg{transition:translate .25s var(--ease)}
+.login .btn.go:hover svg{translate:3px 0}
+.login .recent{margin-top:18px}
+.login .recent p{margin:0 0 8px}
+.login .or{display:flex;align-items:center;gap:12px;margin:24px 0 16px;color:var(--muted);font-size:12.5px}
+.login .or::before,.login .or::after{content:"";flex:1;height:1px;background:var(--line)}
+.login .newp{display:flex;gap:8px}
+.login .newp .lfield{flex:1;min-width:0}
+.login .newp .btn{border-radius:13px;padding:0 18px}
+.login .foot-note{margin:20px -30px -30px;padding:14px 30px;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg2) 55%,transparent);border-radius:0 0 22px 22px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.login .foot-note svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.login .hint{margin-top:14px;font-size:13px;color:var(--muted)}
+@media (max-width:860px){
+  .login{grid-template-columns:1fr;max-width:440px;margin-top:2vh;gap:24px}
+  .login .hero{text-align:center}
+  .login .hero .logo{width:48px;height:48px;font-size:22px;border-radius:15px;margin-bottom:14px}
+  .login .hero h1{font-size:clamp(28px,8vw,36px);margin-bottom:6px}
+  .login .hero .sub{margin:0 auto;font-size:15px}
+  .login .skills{justify-content:center;margin-top:14px}
+  .login .quote{display:none}
+}
+@media (max-width:640px){
+  .login .card{padding:22px}
+  .login .foot-note{margin:18px -22px -22px;padding:13px 22px}
+  .login .skills li{font-size:12px;padding:4px 10px 4px 8px}
+}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{border:1px solid var(--line2);background:var(--card);border-radius:99px;padding:5px 13px;cursor:pointer;font-size:13px;transition:border-color .2s,background .2s}
 .chip:hover{border-color:var(--ink);background:var(--bg)}
@@ -1020,22 +1061,26 @@ const VIEWS={},AFTER={};
 let loginTab='stu';
 const QUOTES=[["The limits of my language mean the limits of my world.", "Ludwig Wittgenstein"], ["To have another language is to possess a second soul.", "Charlemagne"], ["One language sets you in a corridor for life. Two languages open every door along the way.", "Frank Smith"], ["Learning is a treasure that will follow its owner everywhere.", "Chinese proverb"], ["A different language is a different vision of life.", "Federico Fellini"], ["The beautiful thing about learning is that no one can take it away from you.", "B.B. King"], ["Language is the road map of a culture.", "Rita Mae Brown"], ["Live as if you were to die tomorrow. Learn as if you were to live forever.", "Mahatma Gandhi"], ["If you talk to a man in his own language, that goes to his heart.", "Nelson Mandela"], ["Words are, in my not-so-humble opinion, our most inexhaustible source of magic.", "J.K. Rowling"], ["Education is not the filling of a pail, but the lighting of a fire.", "attributed to W.B. Yeats"], ["You can never understand one language until you understand at least two.", "Geoffrey Willans"]];
 function dailyQuote(){const d=Math.floor(Date.now()/86400000);const [q,a]=QUOTES[d%QUOTES.length];return `<p class="quote">${q.split(' ').map((w,i)=>`<span style="animation-delay:${(.25+i*.06).toFixed(2)}s">${h(w)}</span>`).join(' ')}<small>— ${h(a)}</small></p>`}
+const LI={"user": "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21c0-4 4-6 8-6s8 2 8 6\"/></svg>", "cap": "<svg viewBox=\"0 0 24 24\"><path d=\"M2 9l10-5 10 5-10 5z\"/><path d=\"M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5\"/></svg>", "board": "<svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 20l4-4 4 4\"/></svg>", "id": "<svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.5\"/><circle cx=\"9\" cy=\"11\" r=\"2\"/><path d=\"M6 16c.6-1.4 1.8-2 3-2s2.4.6 3 2M15 10h3M15 13h3\"/></svg>", "lock": "<svg viewBox=\"0 0 24 24\"><rect x=\"4\" y=\"10\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/></svg>", "arrow": "<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg>", "plus": "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21c0-4 4-6 8-6 1 0 2 .1 3 .4M19 15v6M16 18h6\"/></svg>", "file": "<svg viewBox=\"0 0 24 24\"><path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M12 11v6M9 14l3 3 3-3\"/></svg>"};
 VIEWS.login=()=>{
- const recent=recentIds().map(stuById).filter(Boolean);
- return `<div class="login-bg" aria-hidden="true"></div><div class="login"><div class="hero"><b>A</b><h1>${h(D.settings.className)}</h1><p class="sub">Luyện từ vựng và luyện đề IELTS, THPT</p>${dailyQuote()}</div>
- <div class="card"><div class="row" style="justify-content:center"><div class="seg"><button class="${loginTab==='stu'?'on':''}" onclick="loginTab='stu';render()">Học viên</button><button class="${loginTab==='tea'?'on':''}" onclick="loginTab='tea';render()">Giáo viên</button></div></div>
- ${loginTab==='stu'?`
-  <label class="f">Mã học viên</label><input type="text" id="lcode" placeholder="Ví dụ: HV1234" onkeydown="if(event.key==='Enter')stuLogin()">
-  <button class="btn pri mt" style="width:100%" onclick="stuLogin()">Vào học</button>
-  ${recent.length?`<p class="small muted mt">Hồ sơ đã dùng trên máy này:</p><div class="chips">${recent.map(s=>`<span class="chip rchip" onclick="$('#lcode').value='${h(s.code)}';stuLogin()">${h(s.name)}<button class="rx" title="Bỏ khỏi máy này" onclick="event.stopPropagation();recentDel('${s.id}')">×</button></span>`).join('')}</div>`:''}
-  ${D.settings.selfReg?`<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
-  <p class="small muted" style="margin:0">Chưa có mã? Tạo hồ sơ mới:</p>
-  <div class="row mt" style="flex-wrap:nowrap"><input type="text" id="lname" placeholder="Họ và tên" onkeydown="if(event.key==='Enter')stuRegister()"><button class="btn" onclick="stuRegister()">Tạo</button></div>`:'<p class="small muted mt">Chưa có mã? Hãy hỏi giáo viên của bạn.</p>'}
-  <p class="small muted mt">Giáo viên gửi file bài học? <a href="#" onclick="event.preventDefault();importPack()">Nhập file từ giáo viên</a></p>
+ const recent=recentIds().map(stuById).filter(Boolean);const stu=loginTab==='stu';
+ return `<div class="login-bg" aria-hidden="true"></div><div class="login">
+ <div class="hero"><span class="logo" aria-hidden="true">A</span><h1>${h(D.settings.className)}</h1><p class="sub">Luyện từ vựng và luyện đề IELTS, THPT mỗi ngày, có chấm điểm và nhận xét của giáo viên.</p>
+  <ul class="skills"><li style="--k:var(--c-read)">Reading</li><li style="--k:var(--c-listen)">Listening</li><li style="--k:var(--c-write)">Writing</li><li style="--k:var(--c-speak)">Speaking</li><li style="--k:var(--accent)">Từ vựng</li></ul>
+  ${dailyQuote()}</div>
+ <div class="card"><h2>${stu?'Vào lớp học':'Trang giáo viên'}</h2><p class="lead">${stu?'Nhập mã học viên của bạn để tiếp tục.':'Nhập mã PIN để quản lý lớp, bộ từ và đề.'}</p>
+ <div class="seg" role="tablist"><button role="tab" aria-selected="${stu}" class="${stu?'on':''}" onclick="loginTab='stu';render()">${LI.cap}Học viên</button><button role="tab" aria-selected="${!stu}" class="${stu?'':'on'}" onclick="loginTab='tea';render()">${LI.board}Giáo viên</button></div>
+ ${stu?`
+  <label class="f" for="lcode">Mã học viên</label><div class="lfield">${LI.id}<input type="text" id="lcode" placeholder="Ví dụ: HV1234" autocomplete="username" autocapitalize="characters" spellcheck="false" onkeydown="if(event.key==='Enter')stuLogin()"></div>
+  <button class="btn pri go" onclick="stuLogin()">Vào học ${LI.arrow}</button>
+  ${recent.length?`<div class="recent"><p class="small muted">Hồ sơ đã dùng trên máy này:</p><div class="chips">${recent.map(s=>`<span class="chip rchip" onclick="$('#lcode').value='${h(s.code)}';stuLogin()">${h(s.name)}<button class="rx" title="Bỏ khỏi máy này" onclick="event.stopPropagation();recentDel('${s.id}')">×</button></span>`).join('')}</div></div>`:''}
+  ${D.settings.selfReg?`<div class="or">Chưa có mã? Tạo hồ sơ mới</div>
+  <div class="newp"><div class="lfield">${LI.user}<input type="text" id="lname" placeholder="Họ và tên" autocomplete="name" onkeydown="if(event.key==='Enter')stuRegister()"></div><button class="btn" onclick="stuRegister()">Tạo</button></div>`:'<p class="hint">Chưa có mã? Hãy hỏi giáo viên của bạn.</p>'}
+  <p class="foot-note">${LI.file}<span>Giáo viên gửi file bài học? <a href="#" onclick="event.preventDefault();importPack()">Nhập file từ giáo viên</a></span></p>
  `:`
-  <label class="f">Mã PIN giáo viên</label><input type="password" id="lpin" placeholder="••••" onkeydown="if(event.key==='Enter')teaLogin()">
-  <button class="btn pri mt" style="width:100%" onclick="teaLogin()">Vào trang giáo viên</button>
-  ${D.teacherPin==='1234'?'<p class="small muted mt">PIN mặc định là <b>1234</b>. Hãy đổi trong mục Dữ liệu sau khi vào.</p>':''}
+  <label class="f" for="lpin">Mã PIN giáo viên</label><div class="lfield">${LI.lock}<input type="password" id="lpin" placeholder="••••" autocomplete="current-password" onkeydown="if(event.key==='Enter')teaLogin()"></div>
+  <button class="btn pri go" onclick="teaLogin()">Vào trang giáo viên ${LI.arrow}</button>
+  ${D.teacherPin==='1234'?'<p class="hint">PIN mặc định là <b>1234</b>. Hãy đổi trong mục Dữ liệu sau khi vào.</p>':''}
  `}</div></div>`;
 };
 function genCode(){let c;do{c='HV'+Math.floor(1000+Math.random()*9000)}while(D.students.some(s=>s.code===c));return c}
