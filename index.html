@@ -351,11 +351,11 @@ footer.foot .wrap::after{background:linear-gradient(90deg,var(--line2),transpare
 footer.foot b{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--brand);margin-right:6px}
 footer.foot span{font-family:var(--serif);font-style:italic;white-space:nowrap}
 .lc{display:block;width:1.3em;height:1.3em}
-.lc-a,.lc-c{stroke-dasharray:1 2}
-.hero b .lc-a{animation:lcDraw .5s ease-out .2s both}.hero b .lc-c{animation:lcDraw 1.2s ease-in-out .7s both}
-.logo:hover b .lc-a{animation:lcDraw .4s ease-out both}.logo:hover b .lc-c{animation:lcDraw .9s ease-in-out .35s both}
+.lc-a,.lc-s,.lc-c{stroke-dasharray:1 2}
+.hero b .lc-a{animation:lcDraw .55s ease-out .2s both}.hero b .lc-s{animation:lcDraw .25s ease-in .7s both}.hero b .lc-c{animation:lcDraw 1s ease-in-out .95s both}
+.logo:hover b .lc-a{animation:lcDraw .4s ease-out both}.logo:hover b .lc-s{animation:lcDraw .2s ease-in .4s both}.logo:hover b .lc-c{animation:lcDraw .8s ease-in-out .6s both}
 @keyframes lcDraw{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.lc-a,.lc-c{animation:none!important}}.foot b .lc{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.28em}
+@media (prefers-reduced-motion:reduce){.lc-a,.lc-s,.lc-c{animation:none!important}}.foot b .lc{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.28em}
 :root.focus footer.foot,:root[data-view=test] footer.foot,:root[data-view=login] footer.foot{display:none}
 
 /* skill colours */
@@ -639,7 +639,7 @@ mark.mk{background:color-mix(in srgb,var(--mark) 60%,transparent);color:inherit;
 <body>
 <header class="top" id="hdr"></header>
 <main><div class="wrap" id="app"></div></main>
-<footer class="foot"><div class="wrap"><span><b><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="lc-a" pathLength="1" d="M14.14 11.47A2.8 2.9 0 1 0 14.14 13.93"/><path class="lc-c" pathLength="1" d="M14.4 15.5V11C14.4 6.9 12.9 4.6 11.2 4.6C7.2 4.6 4.2 8.2 4.2 12.4C4.2 16.6 7.6 20 11.6 20C14.6 20 17.2 18.2 18.6 15.8C18.9 15.3 19.3 15 19.8 14.9"/></svg></b>Mỗi ngày một chút</span></div></footer>
+<footer class="foot"><div class="wrap"><span><b><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="lc-a" pathLength="1" cx="5.5" cy="15.1" r="3.3" transform="rotate(-90 5.5 15.1)"/><path class="lc-s" pathLength="1" d="M8.8 12V18.6"/><path class="lc-c" pathLength="1" d="M20 7.4A6.6 6.6 0 1 0 20 16.6"/></svg></b>Mỗi ngày một chút</span></div></footer>
 <div id="modal"></div>
 <script src="data/extra/writing.js"></script>
 <script src="data/dict.js"></script>
@@ -897,7 +897,7 @@ function go(v,extra){if(typeof REC!=='undefined'&&REC.on)recStop();if(v!=='speak
   _vt=true;try{const vt=document.startViewTransition(()=>{try{upd()}finally{_vt=false}});[vt.ready,vt.finished,vt.updateCallbackDone].forEach(x=>x&&x.catch(()=>{}))}catch(e){_vt=false;upd()}
  }else upd()}
 let _vt=false;
-const LOGO_C='<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="lc-a" pathLength="1" d="M14.14 11.47A2.8 2.9 0 1 0 14.14 13.93"/><path class="lc-c" pathLength="1" d="M14.4 15.5V11C14.4 6.9 12.9 4.6 11.2 4.6C7.2 4.6 4.2 8.2 4.2 12.4C4.2 16.6 7.6 20 11.6 20C14.6 20 17.2 18.2 18.6 15.8C18.9 15.3 19.3 15 19.8 14.9"/></svg>';
+const LOGO_C='<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="lc-a" pathLength="1" cx="5.5" cy="15.1" r="3.3" transform="rotate(-90 5.5 15.1)"/><path class="lc-s" pathLength="1" d="M8.8 12V18.6"/><path class="lc-c" pathLength="1" d="M20 7.4A6.6 6.6 0 1 0 20 16.6"/></svg>';
 function logout(){if(R.v==='test'&&R.running&&!confirm('Thoát khi đang làm bài?'))return;R.running=false;U=null;loginTab='stu';setSession(null);go('login')}
 
 const THM_BTN=()=>`<button class="thm" onclick="toggleTheme()" title="${isDark()?'Chuyển sang giao diện sáng':'Chuyển sang giao diện tối'}" aria-label="${isDark()?'Chuyển sang giao diện sáng':'Chuyển sang giao diện tối'}"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>`;
