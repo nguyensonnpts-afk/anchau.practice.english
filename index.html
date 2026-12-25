@@ -284,6 +284,12 @@ button.card .mode-ico{--mc:var(--c-read);--mcs:var(--c-read-soft);background:var
 @media (max-width:1180px){:root.tch .who .tag{display:none}}
 nav.tabs button[data-sk=reading],nav.tabs button[data-sk=t-reading]{--tc:var(--c-read)}nav.tabs button[data-sk=listening],nav.tabs button[data-sk=t-listening]{--tc:var(--c-listen)}nav.tabs button[data-sk=full],nav.tabs button[data-sk=t-full]{--tc:var(--accent)}nav.tabs button[data-sk=t-speaking]{--tc:var(--c-speak)}nav.tabs button[data-sk=t-writing]{--tc:var(--c-write)}
 /* vol sections */
+.subnav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.subnav .crumb{margin:0;font-weight:500}.subnav .crumb::after{content:"›";margin-left:6px;opacity:.6}
+@media (max-width:640px){.subnav .seg{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}.subnav .seg button{flex:none;padding:7px 12px}}
+.hub h2{margin:0 0 6px}.hub .btn{align-self:flex-start}
+.gram{display:grid;gap:12px}.gcard summary{display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;list-style:none}.gcard summary::-webkit-details-marker{display:none}
+.gcard .gt{font-weight:500;font-size:17px}.gcard summary::before{content:"+";width:22px;flex:none;color:var(--muted);font-size:18px}.gcard[open] summary::before{content:"–"}.gcard summary{justify-content:flex-start}.gcard summary .row{margin-left:auto}
+.gcard h3{font-size:14px;margin:16px 0 6px;color:var(--muted);font-weight:500}.gcard ul{margin:0;padding-left:20px}.gcard li{margin:3px 0}.gcard p{margin:0}.gcard ul.ex li{font-style:italic}
 .volhead{display:flex;align-items:baseline;gap:12px;margin:30px 0 12px}
 .volhead h2{margin:0}
 .volhead .vm{color:var(--muted);font-size:13px}
@@ -730,7 +736,7 @@ SAMPLE_SETS.push(...READING_SETS);
 
 const SAMPLE_TESTS = []; /* đề mẫu tự viết đã bỏ, chỉ dùng đề theo Vol */
 SAMPLE_TESTS.push(...(window.IELTS_DATA||[])); /* đề IELTS theo Vol: data/ielts/*.js */
-SAMPLE_TESTS.push(...(window.THCS_DATA||[])); /* mục Đề tiếng Anh (THCS): data/thcs/thcs.js */
+SAMPLE_TESTS.push(...(window.THCS_DATA||[])); /* mục THPT (THCS): data/thcs/thcs.js */
 
 /* =========================================================
    LƯU TRỮ
@@ -759,7 +765,7 @@ const setById=id=>(typeof id==='string'&&id.startsWith('my-'))?mySet(id.slice(3)
 const myWords=sid=>(P(sid).my||[]).filter(x=>!x.del);
 function mySet(sid){sid=sid||(U&&U.id);return {id:'my-'+sid,title:'Từ của tôi',cat:'Từ của tôi',my:true,words:myWords(sid)}}
 const myFind=(w,sid)=>myWords(sid).find(x=>norm(x.w)===norm(w));
-const testById=id=>allTests().find(t=>t.id===id);
+const testById=id=>allTests().find(t=>t.id===id)||(typeof virtTests==='function'?virtTests().find(t=>t.id===id):undefined);
 const stuById=id=>D.students.find(s=>s.id===id);
 function P(sid){sid=sid||U.id;if(!D.progress[sid])D.progress[sid]={words:{},results:[],activity:{}};const p=D.progress[sid];p.writings=p.writings||[];p.speaking=p.speaking||[];p.fullruns=p.fullruns||[];return p}
 const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
@@ -871,8 +877,8 @@ function bestPct(sid,testId){const rs=P(sid).results.filter(r=>r.testId===testId
    ========================================================= */
 function myAssignments(sid){return D.assignments.filter(a=>a.to==='all'||(a.to||[]).includes(sid))}
 const KLAB={test:'Đề thi',set:'Bộ từ',writing:'Writing',speaking:'Speaking',full:'Thi 4 kỹ năng'};
-function asgLab(a){if(a.kind==='test'){const t=testById(a.ref);return t?(t.type==='thpt'?'Đề tiếng Anh':(t.skill||'Reading')):'Đề thi'}return KLAB[a.kind]}
-const ASK=()=>[['L','Listening'],['R','Reading'],['W','Writing'],['S','Speaking'],['full','Thi 4 kỹ năng'],['set','Bộ từ'],['thpt','Đề tiếng Anh']];
+function asgLab(a){if(a.kind==='test'){const t=testById(a.ref);return t?(t.type==='thpt'?'THPT':(t.skill||'Reading')):'Đề thi'}return KLAB[a.kind]}
+const ASK=()=>[['L','Listening'],['R','Reading'],['W','Writing'],['S','Speaking'],['full','Thi 4 kỹ năng'],['set','Bộ từ'],['thpt','THPT']];
 const ASK_DATA={L:'test',R:'test',thpt:'test',W:'writing',S:'speaking',set:'set',full:'full'};
 function asgItem(a){if(a.kind==='full'){const f=fullById(a.ref);return f&&{title:'Thi 4 kỹ năng · '+f.title}}if(a.kind==='test')return testById(a.ref);if(a.kind==='set')return setById(a.ref);if(a.kind==='writing'){const w=wById(a.ref);return w&&{title:'Writing Task '+w.task+' · '+w.title}}const t=spTopicById(a.ref);return t&&{title:'Speaking · '+(t.cue||t.title)}}
 function asgOpen(a){if(a.kind==='full')return `fullStart('${a.ref}')`;if(a.kind==='test')return `go('test',{id:'${a.ref}'})`;if(a.kind==='set')return `go('set',{id:'${a.ref}'})`;if(a.kind==='writing')return `go('writing');wStart('${a.ref}')`;return `go('speaking');skStart('${a.ref}')`}
@@ -913,17 +919,18 @@ DARK_MQ.addEventListener&&DARK_MQ.addEventListener('change',syncTheme);
 syncTheme();
 
 function routeTestKey(){const t=R.v==='test'?testById(R.id):(()=>{const x=U&&P(R.sid||U.id).results.find(y=>y.id===R.rid);return x&&testById(x.testId)})();return t?testBack(t):null}
-function testBack(t){return t.type==='ielts'?(t.skill==='Listening'?'listening':'reading'):'exam'}
-const BACKLAB={reading:'Reading',listening:'Listening',exam:'Đề tiếng Anh'};
+function testBack(t){return t.type==='ielts'?(t.skill==='Listening'?'listening':'reading'):t.back||'exam'}
+const BACKLAB={reading:'Reading',listening:'Listening',exam:'Luyện đề THPT',grammar:'Ngữ pháp',dang:'Dạng bài'};
 function header(){
  const el=$('#hdr');
  if(!U){document.documentElement.classList.remove('tch');el.innerHTML=`<div class="wrap"><div class="logo"><b>${LOGO_C}</b>${h(D.settings.className)}</div>${THM_BTN()}</div>`;return}
- const st=[['home','Trang chủ'],['vocab','Luyện từ'],['reading','Reading'],['listening','Listening'],['speaking','Speaking'],['writing','Writing'],['full','Thi 4 kỹ năng'],['exam','Đề tiếng Anh'],['history','Kết quả']];
- const tt=[['t-students','Học viên'],['t-grade','Chấm bài'],['t-stats','Thống kê'],['t-sets','Bộ từ'],['t-listening','Listening'],['t-reading','Reading'],['t-writing','Writing'],['t-speaking','Speaking'],['t-full','Thi 4 kỹ năng'],['t-exam','Đề tiếng Anh'],['t-assign','Giao bài'],['t-data','Dữ liệu']];
- const tabs=U.role==='teacher'?tt:st;document.documentElement.classList.toggle('tch',U.role==='teacher');
+ const stNav=[['home','Trang chủ'],['vocab','Luyện từ'],['ielts','IELTS'],['thpt','THPT'],['history','Kết quả']];
+ const tt=[['t-students','Học viên'],['t-grade','Chấm bài'],['t-stats','Thống kê'],['t-sets','Bộ từ'],['t-listening','Listening'],['t-reading','Reading'],['t-writing','Writing'],['t-speaking','Speaking'],['t-full','Thi 4 kỹ năng'],['t-exam','THPT'],['t-assign','Giao bài'],['t-data','Dữ liệu']];
+ const tabs=U.role==='teacher'?tt:stNav;document.documentElement.classList.toggle('tch',U.role==='teacher');
  const cur=R.v;
  const fx=(typeof WR!=='undefined'&&WR&&WR.full)||(typeof SK!=='undefined'&&SK&&SK.full);
- const isOn=k=>R.from==='history'?k==='history':(cur===k&&!(fx&&(k==='writing'||k==='speaking')))||(k==='vocab'&&['set','flash','quiz','spell','match','review','mixed','learn','dict'].includes(cur))||(['reading','listening','exam'].includes(k)&&!R.full&&['test','result'].includes(cur)&&routeTestKey()===k)||(k==='full'&&(cur==='fullrun'||!!R.full||!!fx))||(k==='t-students'&&cur==='t-student'&&!R.tf)||(k==='t-full'&&(cur==='t-fullrun'||!!R.tf))||((cur==='t-testedit'||cur==='t-testview')&&k===tTestBack())||(k==='speaking'&&cur==='skres'&&!R.full)||(k==='writing'&&cur==='wres'&&!R.full)||(k==='t-grade'&&cur==='t-review'&&!R.tf);
+ const isOn0=k=>R.from==='history'?k==='history':(cur===k&&!(fx&&(k==='writing'||k==='speaking')))||(k==='vocab'&&['set','flash','quiz','spell','match','review','mixed','learn','dict'].includes(cur))||(['reading','listening','exam','grammar','dang'].includes(k)&&!R.full&&['test','result'].includes(cur)&&routeTestKey()===k)||(k==='full'&&(cur==='fullrun'||!!R.full||!!fx))||(k==='t-students'&&cur==='t-student'&&!R.tf)||(k==='t-full'&&(cur==='t-fullrun'||!!R.tf))||((cur==='t-testedit'||cur==='t-testview')&&k===tTestBack())||(k==='speaking'&&cur==='skres'&&!R.full)||(k==='writing'&&cur==='wres'&&!R.full)||(k==='t-grade'&&cur==='t-review'&&!R.tf);
+ const isOn=k=>k==='ielts'?(cur==='ielts'||IELTS_SUB.some(([x])=>isOn0(x))):k==='thpt'?(cur==='thpt'||THPT_SUB.some(([x])=>isOn0(x))):isOn0(k);
  el.innerHTML=`<div class="wrap"><div class="logo" onclick="go('${tabs[0][0]}')"><b>${LOGO_C}</b><span>${h(D.settings.className)}</span></div>
  <nav class="tabs">${tabs.map(([k,l])=>`<button class="${isOn(k)?'on':''}" data-sk="${k}" onclick="go('${k}')">${l}${k==='vocab'&&U.role==='student'?(()=>{try{const pl=todayPlan(U.id,'all'),n=pl.rev.length+pl.fresh.length;return n?`<span class="nb" title="${pl.rev.length} lượt ôn · ${pl.fresh.length} từ mới hôm nay">${n}</span>`:''}catch(e){return ''}})():''}${isOn(k)?'<i class="tl"></i>':''}</button>`).join('')}</nav>
  <div class="who">${U.role==='teacher'?'<span class="tag acc">Giáo viên</span>':`<span class="nm">${h(U.name)}</span><span class="tag gray">${h(U.code)}</span>`}${THM_BTN()}<button class="thm" onclick="logout()" title="Đăng xuất" aria-label="Đăng xuất"><svg viewBox="0 0 24 24"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M14 8l4 4-4 4M18 12H8"/></svg></button></div></div>`;
@@ -939,7 +946,7 @@ function render(){
  app.classList.remove('enter');
  app.dataset.v=R.v;const sk=viewSkill();if(sk)app.dataset.skill=sk;else delete app.dataset.skill;
  document.documentElement.dataset.view=R.v;if(R.v!=='test'||!R.running)document.documentElement.classList.remove('focus','hl-on');
- app.innerHTML=f();
+ app.innerHTML=subNav()+f();
  if(fresh){if(!_vt){void app.offsetWidth;app.classList.add('enter')}if(window.scrollY>80){const de=document.documentElement;de.style.scrollBehavior='auto';scrollTo(0,0);de.style.scrollBehavior=''}}
  scrollFx(app,fresh);if(fresh)countUp(app);
  if(AFTER[R.v])AFTER[R.v]();
@@ -1532,7 +1539,7 @@ function skillTests(sk){
 }
 VIEWS.reading=()=>skillTests('Reading');
 VIEWS.listening=()=>skillTests('Listening');
-/* Mục "Đề tiếng Anh": đề THCS theo trường (data/thcs) + đề giáo viên tự soạn */
+/* Mục "THPT": đề THCS theo trường (data/thcs) + đề giáo viên tự soạn */
 function examGroups(){const ts=allTests().filter(t=>t.type==='thpt');const vs=[...new Set(ts.map(t=>t.vol||'Đề của giáo viên'))].sort((a,b)=>(a==='Đề của giáo viên')-(b==='Đề của giáo viên')||a.localeCompare(b,'vi'));return vs.map(v=>[v,ts.filter(t=>(t.vol||'Đề của giáo viên')===v)])}
 VOLSEL.exam='all';
 VIEWS.exam=()=>{
@@ -1541,11 +1548,114 @@ VIEWS.exam=()=>{
  const gs=examGroups();const vols=gs.map(g=>g[0]);
  if(VOLSEL.exam!=='all'&&!vols.includes(VOLSEL.exam))VOLSEL.exam='all';
  const show=gs.filter(g=>VOLSEL.exam==='all'||g[0]===VOLSEL.exam);
- return `<h1>Đề tiếng Anh</h1><p class="sub">Đề ôn tập, kiểm tra tiếng Anh THCS theo từng trường: ngữ âm, từ vựng, ngữ pháp, đọc hiểu, viết lại câu. Có tính giờ, chấm điểm thang 10 và giải thích từng câu sau khi nộp.</p>
+ return `<h1>Luyện đề THPT</h1><p class="sub">Đề ôn tập, kiểm tra tiếng Anh THCS theo từng trường: ngữ âm, từ vựng, ngữ pháp, đọc hiểu, viết lại câu. Có tính giờ, chấm điểm thang 10 và giải thích từng câu sau khi nộp.</p>
  <div class="seg mb"><button class="${VOLSEL.exam==='all'?'on':''}" onclick="VOLSEL.exam='all';render()">Tất cả</button>${vols.map(v=>`<button class="${VOLSEL.exam===v?'on':''}" onclick="VOLSEL.exam=${h(JSON.stringify(v))};render()">${h(v)}</button>`).join('')}</div>
  ${show.length?show.map(([v,ts])=>{const dn=ts.filter(t=>doneIds.has(t.id)).length;
   return `<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề${dn?` · đã làm ${dn}`:''}</span></div><div class="grid g2">${ts.map(t=>testCard(t,asg)).join('')}</div>`}).join(''):'<div class="card empty">Chưa có đề nào.</div>'}
  ${gs.some(g=>g[1].some(t=>t.builtin))?'<p class="small muted mt2">Phần nghe trong đề gốc chưa có file nghe nên chưa đưa vào; các câu còn lại được đánh số lại từ 1.</p>':''}`;
+};
+
+/* =========================================================
+   TAB IELTS & TAB THPT (trang gom nhóm + Ngữ pháp, Dạng bài)
+   ========================================================= */
+const IELTS_SUB=[['reading','Reading'],['listening','Listening'],['writing','Writing'],['speaking','Speaking'],['full','Thi 4 kỹ năng']];
+const THPT_SUB=[['exam','Luyện đề'],['grammar','Ngữ pháp'],['dang','Dạng bài']];
+function subNav(){
+ if(!U||U.role!=='student'||R.from==='history')return '';
+ const v=R.v;let g=null,lab='',home='';
+ if(IELTS_SUB.some(x=>x[0]===v)){if((v==='writing'&&typeof WR!=='undefined'&&WR)||(v==='speaking'&&typeof SK!=='undefined'&&SK))return '';g=IELTS_SUB;lab='IELTS';home='ielts'}
+ else if(THPT_SUB.some(x=>x[0]===v)){g=THPT_SUB;lab='THPT';home='thpt'}
+ if(!g)return '';
+ return `<div class="subnav"><span class="crumb" onclick="go('${home}')">${lab}</span><div class="seg">${g.map(([k,l])=>`<button class="${k===v?'on':''}" onclick="go('${k}')">${l}</button>`).join('')}</div></div>`;
+}
+function hubCard(o){return `<div class="card tcard hub"${o.skill?` data-skill="${o.skill}"`:''}${o.style?` style="${o.style}"`:''}><span class="tag sk">${o.tag}</span><h2 class="mt">${o.title}</h2><p class="small muted" style="margin:0">${o.desc}</p><p class="small muted">${o.stat}</p><button class="btn pri" onclick="go('${o.go}')">${o.btn||'Vào luyện'}</button></div>`}
+const ACC_STYLE='--sk:var(--accent);--sk-soft:var(--accent-soft)',BRAND_STYLE='--sk:var(--brand);--sk-soft:var(--brand-soft)';
+VIEWS.ielts=()=>{
+ const p=P(),done=new Set(p.results.map(r=>r.testId));
+ const tst=sk=>{const a=allTests().filter(t=>t.type==='ielts'&&(t.skill||'Reading')===sk);const d=a.filter(t=>done.has(t.id)).length;return `${a.length} đề${d?` · đã làm ${d}`:''}`};
+ const nw=(p.writings||[]).length,ns=(p.speaking||[]).length,nf=(p.fullruns||[]).length;
+ return `<h1>IELTS</h1><p class="sub">Luyện từng kỹ năng Reading, Listening, Writing, Speaking hoặc thi thử đủ 4 kỹ năng như thi thật.</p>
+ <div class="grid g3">
+ ${hubCard({skill:'Reading',tag:'Reading',title:'Reading',desc:'Đọc hiểu theo bộ đề Vol: True/False/Not Given, trắc nghiệm, điền từ.',stat:tst('Reading'),go:'reading'})}
+ ${hubCard({skill:'Listening',tag:'Listening',title:'Listening',desc:'Nghe theo bộ đề Vol, 4 section và 40 câu mỗi đề.',stat:tst('Listening'),go:'listening'})}
+ ${hubCard({skill:'Writing',tag:'Writing',title:'Writing',desc:'Viết Task 1 và Task 2 có tính giờ, nhận xét tự động và giáo viên chấm band.',stat:`${allW().length} đề${nw?` · đã viết ${nw} bài`:''}`,go:'writing'})}
+ ${hubCard({skill:'Speaking',tag:'Speaking',title:'Speaking',desc:'Ghi âm trả lời Part 1, 2, 3, thi thử Speaking đầy đủ khoảng 12 phút.',stat:`${allP1().length+allP2().length} chủ đề${ns?` · đã luyện ${ns} lượt`:''}`,go:'speaking'})}
+ ${hubCard({style:ACC_STYLE,tag:'4 kỹ năng',title:'Thi 4 kỹ năng',desc:'Ghép đề đủ Listening, Reading, Writing, Speaking, có band từng kỹ năng và band tổng.',stat:nf?`Đã thi ${nf} lần`:'Chưa thi lần nào',go:'full',btn:'Vào thi'})}
+ </div>`;
+};
+VIEWS.thpt=()=>{
+ const ne=examGroups().reduce((s,g)=>s+g[1].length,0);
+ const ng=grammarTests().filter(t=>t.n).length,nd=dangTests().length;
+ return `<h1>THPT</h1><p class="sub">Ôn thi tiếng Anh vào lớp 10 và THPT: làm đề theo trường, ôn chủ điểm ngữ pháp, luyện riêng từng dạng bài.</p>
+ <div class="grid g3">
+ ${hubCard({style:ACC_STYLE,tag:'Luyện đề',title:'Luyện đề',desc:'Đề ôn tập theo từng trường, tính giờ, chấm điểm thang 10 và giải thích từng câu.',stat:`${ne} đề`,go:'exam'})}
+ ${hubCard({style:BRAND_STYLE,tag:'Ngữ pháp',title:'Ngữ pháp',desc:'Tóm tắt công thức, cách dùng, dấu hiệu nhận biết của từng chủ điểm, kèm câu luyện tập lấy từ đề thật.',stat:`${GRAMMAR.length} chủ điểm · ${ng} chủ điểm có bài luyện`,go:'grammar'})}
+ ${hubCard({skill:'Reading',tag:'Dạng bài',title:'Dạng bài',desc:'Gom câu hỏi cùng dạng từ mọi đề (ngữ âm, đọc điền từ, đọc hiểu, viết lại câu...) để luyện riêng, kèm mẹo làm bài.',stat:`${nd} dạng bài`,go:'dang'})}
+ </div>`;
+};
+
+/* Ngữ pháp: nội dung tóm tắt + câu luyện lọc từ phần giải thích của đề THCS */
+const GRAMMAR=[
+ {id:'present-perfect',t:'Thì hiện tại hoàn thành',f:['(+) S + have/has + V3/ed','(–) S + haven\'t/hasn\'t + V3/ed','(?) Have/Has + S + V3/ed?'],u:['Hành động bắt đầu trong quá khứ, kéo dài đến hiện tại.','Trải nghiệm, kinh nghiệm (ever, never, before).','Hành động vừa mới xảy ra, còn ảnh hưởng đến hiện tại.'],s:'since + mốc thời gian, for + khoảng thời gian, so far, up to now, already, yet, just, recently, ever, never',x:['The last time I saw him was in 2021. = I haven\'t seen him since 2021.','She started learning English 3 years ago. = She has learnt English for 3 years.','It\'s two years since I last visited Hue. = I haven\'t visited Hue for two years.'],re:/hiện tại hoàn thành|since|so far|V3/i},
+ {id:'past',t:'Quá khứ đơn và quá khứ tiếp diễn',f:['Quá khứ đơn: S + V2/ed; S + didn\'t + V','Quá khứ tiếp diễn: S + was/were + V-ing'],u:['Quá khứ đơn: hành động đã xảy ra và kết thúc tại thời điểm xác định trong quá khứ.','Quá khứ tiếp diễn: hành động đang diễn ra tại một thời điểm trong quá khứ.','Hành động đang diễn ra (QKTD) thì hành động khác xen vào (QKĐ): When/While...'],s:'yesterday, last week/year, ago, in + năm quá khứ, at that time, at 8 p.m. yesterday, while, when',x:['I was doing my homework when the phone rang.','While we were making pizza, it started to rain.'],re:/quá khứ (đơn|tiếp diễn)|In the past|"last/i,no:/wish|If only|Ước/i},
+ {id:'wish',t:'Câu ước (wish, if only)',f:['Ước ở hiện tại: S + wish(es) / If only + S + V2/ed (be → were)','Ước ở quá khứ: S + wish / If only + S + had + V3/ed','Phàn nàn, mong điều khác đi: S + wish + S + would/wouldn\'t + V'],u:['Diễn tả điều trái với thực tế ở hiện tại hoặc quá khứ.','If only nhấn mạnh hơn I wish.'],s:'wish, if only; thường viết lại từ câu "I\'m sorry/It\'s a pity that..."',x:['I don\'t have a bike. → I wish I had a bike.','I wish my brother wouldn\'t play music so loudly.'],re:/wish|If only|Ước/i},
+ {id:'conditional',t:'Câu điều kiện và unless',f:['Loại 1: If + S + V(s/es), S + will/can/may + V','Loại 2: If + S + V2/ed (were), S + would/could + V','Loại 3: If + S + had + V3, S + would have + V3','Unless = If ... not'],u:['Loại 1: có thể xảy ra ở hiện tại/tương lai.','Loại 2: trái với hiện tại.','Loại 3: trái với quá khứ.'],s:'if, unless, provided that, as long as; "..., or ..." (nếu không thì...)',x:['If you don\'t hurry, you will miss the bus. = Unless you hurry, you will miss the bus.','Take the subway, or you may be late. = If you don\'t take the subway, you may be late.'],re:/điều kiện|unless|or \.\.\./i},
+ {id:'comparison',t:'So sánh (hơn, nhất, kép)',f:['So sánh hơn: adj-er / more + adj + than','So sánh nhất: the adj-est / the most + adj','So sánh bằng: as + adj/adv + as','So sánh kép: The + so sánh hơn + S + V, the + so sánh hơn + S + V'],u:['Tính từ ngắn thêm -er/-est; tính từ dài dùng more/most.','Bất quy tắc: good → better → best; bad → worse → worst; many/much → more → most; little → less → least.'],s:'than, the most, as ... as, the more ... the ...',x:['The more you practise, the better you speak.','The busier he is, the less time he spends with his family.'],re:/so sánh/i},
+ {id:'passive',t:'Câu bị động',f:['S + be + V3/ed (+ by O)','Hiện tại đơn: am/is/are + V3; Quá khứ đơn: was/were + V3','Hiện tại hoàn thành: have/has been + V3; Khuyết thiếu: can/must/should + be + V3','Bị động khách quan: It is said/believed that + mệnh đề = S + is said/believed + to V'],u:['Nhấn mạnh đối tượng chịu tác động của hành động.','Thì của động từ "be" theo thì của câu chủ động.'],s:'by + tác nhân; câu chủ động có tân ngữ',x:['People believe that the temple was built in the 11th century. → It is believed that the temple was built in the 11th century.'],re:/bị động/i},
+ {id:'used-to',t:'Used to, be/get used to',f:['S + used to + V: đã từng (nay không còn)','S + didn\'t use to + V; Did + S + use to + V?','S + be/get used to + V-ing: quen/dần quen với'],u:['Thói quen, trạng thái trong quá khứ nay không còn.'],s:'in the past, when I was a child',x:['I used to ride a bike to school.','My grandparents didn\'t use to have a TV.'],re:/use(d)? to/i},
+ {id:'verb-pattern',t:'Động từ đi với to V và V-ing',f:['+ to V: decide, plan, want, hope, agree, refuse, learn, manage, promise, advise sb, ask sb, would like','+ V-ing: enjoy, mind, avoid, finish, practise, suggest, fancy, keep, consider, be interested in','Từ để hỏi + to V: what/where/how + to V'],u:['Sau giới từ luôn dùng V-ing.','stop/remember/forget/try + to V và + V-ing mang nghĩa khác nhau.'],s:'động từ đứng trước chỗ trống',x:['We decided to go camping last weekend.','Would you mind opening the window?','I don\'t know what to give her.'],re:/to V\b|V-ing/},
+ {id:'word-form',t:'Từ loại (danh từ, tính từ, trạng từ)',f:['Danh từ: sau mạo từ (a/an/the), tính từ sở hữu, tính từ; hậu tố -tion, -ment, -ness, -ity, -er/-or','Tính từ: trước danh từ, sau be/become/feel/look; hậu tố -ful, -less, -ous, -al, -ive, -able','Trạng từ: bổ nghĩa cho động từ, tính từ; thường có đuôi -ly'],u:['Xác định vị trí chỗ trống trước, sau đó chọn đúng từ loại và nghĩa (khẳng định/phủ định).'],s:'từ đứng ngay trước và sau chỗ trống',x:['His contribution was valuable. (sau tính từ sở hữu → danh từ)','an unpleasant time (trước danh từ → tính từ)'],re:/cần (danh từ|tính từ|trạng từ|động từ)/i},
+ {id:'preposition',t:'Giới từ chỉ thời gian và cụm giới từ',f:['at + giờ, at night, at the weekend','on + thứ, ngày cụ thể (on Monday, on Christmas Eve)','in + tháng, năm, mùa, thế kỷ, buổi trong ngày (in the morning)'],u:['Học kèm cụm cố định: depend on, be different from, be good at, be interested in, related to, take part in.'],s:'danh từ chỉ thời gian ngay sau chỗ trống',x:['The festival is held on the 15th of August.','It was built in the 11th century.'],re:/giới từ|Dùng "(in|on|at)"/i},
+ {id:'conjunction',t:'Liên từ và mệnh đề',f:['Although/Though/Even though + mệnh đề: mặc dù','Despite/In spite of + N/V-ing: mặc dù','Because/As/Since + mệnh đề; Because of + N/V-ing: vì','so, but, however, therefore'],u:['Sau chỗ trống là mệnh đề hay cụm danh từ quyết định chọn liên từ hay giới từ.'],s:'hai vế tương phản hoặc nguyên nhân – kết quả',x:['Although it rained heavily, we went out. = Despite the heavy rain, we went out.'],re:/Although|Though|because|tương phản/i},
+ {id:'communication',t:'Tình huống giao tiếp',f:['Cảm ơn → You\'re welcome. / It\'s my pleasure.','Xin lỗi → It\'s okay. / Never mind. / Don\'t worry.','Lời mời → I\'d love to. / Sorry, I can\'t.','Lời khen → Thank you. / I\'m glad you like it.'],u:['Đọc kỹ người nói và ngữ cảnh, chọn câu đáp phù hợp và lịch sự.'],s:'hội thoại hai người, chỗ trống ở câu đáp',x:['- Thanks for your help. - You\'re welcome.'],re:/Đáp lại|xin lỗi|cảm ơn/i}
+];
+let _gramT=null,_dangT=null;
+function thcsSections(){const out=[];(window.THCS_DATA||[]).forEach(t=>t.sections.forEach(s=>out.push({t,s})));return out}
+function grammarTests(){
+ if(_gramT)return _gramT;
+ const pool=[];thcsSections().forEach(({t,s})=>{if(s.passage||/Ngữ âm|Biển báo/.test(s.title))return;s.questions.forEach(q=>{if(q.t==='mc')pool.push({q,src:t.title})})});
+ _gramT=GRAMMAR.map(g=>{const qs=pool.filter(({q})=>g.re.test(q.e||'')&&!(g.no&&g.no.test(q.e||''))).map(x=>x.q);
+  return {id:'np-'+g.id,type:'thpt',back:'grammar',virt:true,level:'Ngữ pháp',title:'Ngữ pháp · '+g.t,minutes:Math.max(5,Math.ceil(qs.length*1.2)),desc:'Câu luyện chọn từ các đề THCS theo trường.',sections:[{title:g.t,passage:'',questions:qs}],n:qs.length,g}});
+ return _gramT;
+}
+const DANG=[
+ {k:'Ngữ âm',t:'Ngữ âm (phát âm, trọng âm)',m:'Đọc to từng từ, gạch phần được hỏi. Nhớ quy tắc đuôi -ed (/t/, /d/, /ɪd/), -s/es (/s/, /z/, /ɪz/); trọng âm: danh từ, tính từ 2 âm tiết thường nhấn âm 1, động từ 2 âm tiết thường nhấn âm 2.'},
+ {k:'Từ vựng và ngữ pháp',t:'Từ vựng và ngữ pháp',m:'Xác định từ loại và thì cần điền trước khi xem nghĩa đáp án. Gạch chân dấu hiệu thời gian, giới từ đi kèm và cụm từ cố định.'},
+ {k:'Thông báo',t:'Đọc thông báo',m:'Đọc câu hỏi trước, gạch từ khóa (thời gian, địa điểm, số tiền), rồi dò trong thông báo. Chú ý các từ chỉ điều kiện như only, must, not allowed.'},
+ {k:'Biển báo',t:'Biển báo và tin nhắn ngắn',m:'Tìm ý chính: cấm, cho phép, cảnh báo hay hướng dẫn. Đáp án đúng thường diễn đạt lại ý biển báo bằng từ khác.'},
+ {k:'Sắp xếp câu thành đoạn văn',t:'Sắp xếp câu thành đoạn văn',m:'Tìm câu mở đầu (giới thiệu chủ đề, không có đại từ thay thế), rồi nối các câu bằng từ nối (First, Then, However, Finally) và đại từ (it, they, this).'},
+ {k:'Đọc điền từ',t:'Đọc điền từ',m:'Đọc cả câu chứa chỗ trống và câu sau. Xét từ loại, giới từ đi kèm, collocation (make a difference, take part in) và nghĩa của đoạn.'},
+ {k:'Điền',t:'Điền câu, cụm từ vào đoạn văn',m:'Xem câu trước và sau chỗ trống để nắm mạch ý. Kiểm tra từ nối và đại từ ở đầu phương án có khớp với câu trước không.'},
+ {k:'Đọc hiểu',t:'Đọc hiểu',m:'Đọc câu hỏi trước, gạch từ khóa, dò vị trí trong bài. Câu hỏi ý chính: đọc câu đầu mỗi đoạn. Câu hỏi NOT TRUE: loại dần các phương án có trong bài.'},
+ {k:'Viết lại câu và sắp xếp từ',t:'Viết lại câu và sắp xếp từ',m:'Xác định cấu trúc tương đương (hiện tại hoàn thành ↔ quá khứ đơn, câu ước, điều kiện, so sánh, bị động). Câu đúng phải giữ nguyên nghĩa và đúng ngữ pháp.'}
+];
+function dangTests(){
+ if(_dangT)return _dangT;
+ const by={};thcsSections().forEach(({t,s})=>{const raw=s.title.replace(/^Phần \d+ · /,'');const d=DANG.find(x=>raw.startsWith(x.k));if(!d)return;const sub=raw.includes(':')?raw.slice(raw.indexOf(':')+1).trim():'';
+  (by[d.k]=by[d.k]||[]).push({...s,title:t.title+(sub?' · '+sub:'')})});
+ _dangT=DANG.filter(d=>by[d.k]).map((d,i)=>{const secs=by[d.k],n=secs.reduce((a,s)=>a+s.questions.length,0);
+  return {id:'dang-'+(i+1),type:'thpt',back:'dang',virt:true,level:'Dạng bài',title:'Dạng bài · '+d.t,minutes:Math.max(5,Math.ceil(n*1.2)),desc:d.m,sections:secs,n,d}});
+ return _dangT;
+}
+function virtTests(){return [...grammarTests(),...dangTests()]}
+function virtTries(id){return P().results.filter(r=>r.testId===id).length}
+function virtLast(id){const r=P().results.filter(x=>x.testId===id).slice(-1)[0];return r&&r.total?` · lần gần nhất ${r.score}/${r.total}`:''}
+VIEWS.grammar=()=>{
+ const ts=grammarTests();
+ return `<h1>Ngữ pháp</h1><p class="sub">Các chủ điểm ngữ pháp hay gặp trong đề thi vào lớp 10 và THPT. Mỗi chủ điểm có công thức, cách dùng, dấu hiệu nhận biết, ví dụ và câu luyện lấy từ đề thật.</p>
+ <div class="gram">${ts.map(t=>{const g=t.g,tr=virtTries(t.id);return `<details class="card gcard"><summary><span class="gt">${h(g.t)}</span><span class="row" style="gap:6px">${tr?'<span class="tag ok">✓ Đã luyện</span>':''}<span class="tag">${t.n?t.n+' câu luyện':'Lý thuyết'}</span></span></summary>
+  <h3>Công thức</h3><ul>${g.f.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
+  <h3>Cách dùng</h3><ul>${g.u.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
+  <h3>Dấu hiệu nhận biết</h3><p>${h(g.s)}</p>
+  <h3>Ví dụ</h3><ul class="ex">${g.x.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
+  ${t.n?`<button class="btn pri mt" onclick="go('test',{id:'${t.id}'})">${tr?'Luyện lại':'Luyện'} ${t.n} câu</button><span class="small muted"> ${virtLast(t.id)}</span>`:''}</details>`}).join('')}</div>`;
+};
+VIEWS.dang=()=>{
+ const ts=dangTests();
+ return `<h1>Dạng bài</h1><p class="sub">Câu hỏi cùng dạng được gom từ tất cả các đề theo trường để bạn luyện riêng từng dạng. Có mẹo làm bài, chấm điểm và giải thích từng câu.</p>
+ <div class="grid g2">${ts.map(t=>{const tr=virtTries(t.id);return `<div class="card tcard${tr?' done':''}"><div class="row between"><span class="tag acc">Dạng bài</span>${tr?'<span class="tag ok done-tag">✓ Đã làm</span>':''}</div>
+  <h3 class="mt">${h(t.d.t)}</h3><p class="small muted" style="margin:0"><b>Mẹo:</b> ${h(t.d.m)}</p><p class="small muted">${t.n} câu · ${t.sections.length} đề nguồn${virtLast(t.id)}</p>
+  <button class="btn pri" onclick="go('test',{id:'${t.id}'})">${tr?'Làm lại':'Bắt đầu'}</button></div>`}).join('')}</div>`;
 };
 
 let EX=null;
@@ -1553,7 +1663,7 @@ VIEWS.test=()=>{
  const t=testById(R.id);if(!t)return '<div class="empty">Không tìm thấy đề.</div>';
  if(!R.running){
   const n=flatQs(t).length;
-  return `${R.full?`<div class="crumb" onclick="go('fullrun',{id:'${R.full}'})">← Bài thi 4 kỹ năng</div>`:`<div class="crumb" onclick="go('${testBack(t)}')">← ${BACKLAB[testBack(t)]}</div>`}<div class="card" style="max-width:560px"><span class="tag sk">${t.type==='ielts'?'IELTS · '+h(t.skill||''):h(t.level||'Đề tiếng Anh')}</span><h1 class="mt" style="view-transition-name:hero">${h(t.title)}</h1><p class="muted">${h(t.desc||'')}</p>
+  return `${R.full?`<div class="crumb" onclick="go('fullrun',{id:'${R.full}'})">← Bài thi 4 kỹ năng</div>`:`<div class="crumb" onclick="go('${testBack(t)}')">← ${BACKLAB[testBack(t)]}</div>`}<div class="card" style="max-width:560px"><span class="tag sk">${t.type==='ielts'?'IELTS · '+h(t.skill||''):h(t.level||'THPT')}</span><h1 class="mt" style="view-transition-name:hero">${h(t.title)}</h1><p class="muted">${h(t.desc||'')}</p>
   <p>⏱ <b>${t.minutes} phút</b> · 📝 <b>${n} câu</b></p>${t.sections.some(s=>s.audio||s.audioSrc)?'<p class="small muted">Đề có phần nghe. Hãy bật loa hoặc đeo tai nghe. Trong bài thi thật bạn chỉ được nghe một lần.</p>':''}
   <p class="small muted">Hết giờ hệ thống sẽ tự nộp bài.</p><button class="btn pri" onclick="startTest()">Bắt đầu làm bài</button></div>`;
  }
@@ -2318,7 +2428,7 @@ VIEWS['t-stats']=()=>{
   const key=t.id+'#'+q.n;miss[key]=miss[key]||{t,q,n:0,bad:0};miss[key].n++;if(!ok)miss[key].bad++}));
  const kl=Object.entries(kinds).sort((a,b)=>b[1].bad/b[1].n-a[1].bad/a[1].n);
  const ml=Object.values(miss).filter(m=>m.n>=2&&m.bad>0).sort((a,b)=>b.bad/b.n-a.bad/a.n||b.n-a.n).slice(0,8);
- const skills={};res.forEach(({r,t})=>{const k=t.type==='ielts'?(t.skill||'IELTS'):'Đề tiếng Anh';skills[k]=skills[k]||{n:0,s:0};skills[k].n++;skills[k].s+=r.score/r.total});
+ const skills={};res.forEach(({r,t})=>{const k=t.type==='ielts'?(t.skill||'IELTS'):'THPT';skills[k]=skills[k]||{n:0,s:0};skills[k].n++;skills[k].s+=r.score/r.total});
  const reps=allReports().filter(x=>statSid==='all'||x.sid===statSid);const open=reps.filter(x=>!x.done);
  const avgAll=res.length?Math.round(res.reduce((a,o)=>a+o.r.score/o.r.total,0)/res.length*100):0;
  return `<div class="row between"><div><h1>Thống kê</h1><p class="sub">Từ các bài học viên đã nộp. Nhập file kết quả của học viên ở mục Học viên để số liệu cập nhật.</p></div>
@@ -2457,10 +2567,10 @@ function tSkillTests(sk){
 VIEWS['t-listening']=()=>tSkillTests('Listening');
 VIEWS['t-reading']=()=>tSkillTests('Reading');
 VIEWS['t-exam']=()=>{const gs=examGroups();
- return `<div class="row between"><div><h1>Đề tiếng Anh</h1><p class="sub">Đề THCS theo trường và đề bạn tự soạn. Bấm vào đề để xem đáp án, viết giải thích; giao đề ở mục <b>Giao bài</b>.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div>${gs.length?gs.map(([v,ts])=>`<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`).join(''):'<div class="card"><div class="empty">Chưa có đề.</div></div>'}`};
+ return `<div class="row between"><div><h1>THPT</h1><p class="sub">Đề THCS theo trường và đề bạn tự soạn. Bấm vào đề để xem đáp án, viết giải thích; giao đề ở mục <b>Giao bài</b>.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div>${gs.length?gs.map(([v,ts])=>`<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`).join(''):'<div class="card"><div class="empty">Chưa có đề.</div></div>'}`};
 VIEWS['t-tests']=()=>VIEWS['t-listening']();
 function tTestBack(){const t=R.id&&testById(R.id);const k=t?(t.type==='thpt'?'thpt':(t.skill||'Reading')):(R.sk||'Reading');return k==='thpt'?'t-exam':k==='Listening'?'t-listening':'t-reading'}
-const TBACKLAB={'t-exam':'Đề tiếng Anh','t-listening':'Listening','t-reading':'Reading'};
+const TBACKLAB={'t-exam':'THPT','t-listening':'Listening','t-reading':'Reading'};
 const TEST_HELP=`## Tên phần (tùy chọn, mở phần mới)
 >> Dòng bắt đầu bằng >> là đoạn văn đọc hiểu (nhiều dòng được)
 )) Dòng bắt đầu bằng )) là nội dung bài nghe (máy sẽ đọc)
@@ -2510,7 +2620,7 @@ VIEWS['t-testedit']=()=>{
  return `<div class="crumb" onclick="go(tTestBack())">← ${TBACKLAB[tTestBack()]}</div><h1>${t?'Sửa đề':'Soạn đề mới'}</h1>
  <div class="grid g2"><div class="card">
   <label class="f">Tên đề</label><input type="text" id="te-t" value="${h(t?t.title:'')}" placeholder="Ví dụ: Kiểm tra 15 phút – Câu bị động">
-  <div class="grid g3" style="gap:10px;grid-template-columns:1fr 1fr 1fr"><div><label class="f">Mục</label><select id="te-ty"><option value="ielts" ${(t?t.type==='ielts':pre!=='thpt')?'selected':''}>IELTS</option><option value="thpt" ${(t?t.type==='thpt':pre==='thpt')?'selected':''}>Đề tiếng Anh</option></select></div>
+  <div class="grid g3" style="gap:10px;grid-template-columns:1fr 1fr 1fr"><div><label class="f">Mục</label><select id="te-ty"><option value="ielts" ${(t?t.type==='ielts':pre!=='thpt')?'selected':''}>IELTS</option><option value="thpt" ${(t?t.type==='thpt':pre==='thpt')?'selected':''}>THPT</option></select></div>
   <div><label class="f">Kỹ năng</label><select id="te-sk">${['Reading','Listening','Tổng hợp','Đọc hiểu','Ngữ pháp'].map(x=>`<option ${(t?t.skill===x:pre===x)?'selected':''}>${x}</option>`).join('')}</select></div>
   <div><label class="f">Số phút</label><input type="number" id="te-m" value="${t?t.minutes:15}" min="1"></div></div>
   <label class="f">Vol / nhóm đề (tùy chọn)</label><input type="text" id="te-v" value="${h(t?t.vol||'':'')}" placeholder="Ví dụ: Vol 1">
@@ -2561,7 +2671,7 @@ VIEWS['t-assign']=()=>{
   <div class="grid g2" style="gap:10px;grid-template-columns:1fr 1fr"><div><label class="f">Hạn nộp</label><input type="date" id="a-due"></div><div><label class="f">Lời nhắn</label><input type="text" id="a-note" placeholder="Tùy chọn"></div></div>
   <button class="btn pri mt" onclick="saveAssign()">Giao bài</button>
  </div>
- <div class="card"><h2>Đã giao</h2>${D.assignments.length?(()=>{const ORD=['Listening','Reading','Writing','Speaking','Thi 4 kỹ năng','Bộ từ','Đề tiếng Anh','Đề thi'];const list=D.assignments.slice().reverse();const labs=[...new Set(list.map(asgLab))].sort((x,y)=>ORD.indexOf(x)-ORD.indexOf(y));
+ <div class="card"><h2>Đã giao</h2>${D.assignments.length?(()=>{const ORD=['Listening','Reading','Writing','Speaking','Thi 4 kỹ năng','Bộ từ','THPT','Đề thi'];const list=D.assignments.slice().reverse();const labs=[...new Set(list.map(asgLab))].sort((x,y)=>ORD.indexOf(x)-ORD.indexOf(y));
   return labs.map(lb=>`<h3 class="mt" style="margin-bottom:0">${h(lb)}</h3>`+list.filter(a=>asgLab(a)===lb).map(a=>{const it=asgItem(a);const who=a.to==='all'?D.students:D.students.filter(s=>a.to.includes(s.id));const done=who.filter(s=>assignDone(a,s.id)).length;
   return `<div class="list-item"><div><b class="small">${h(it?it.title:'(đã xóa)')}</b><div class="small muted">${a.to==='all'?'Cả lớp':who.map(s=>h(s.name)).join(', ')}${a.due?' · hạn '+fdate(a.due):''}</div></div><div class="row"><span class="tag ${done===who.length&&who.length?'ok':'warn'}">${done}/${who.length} xong</span><button class="btn sm danger" onclick="delItem('assignments','${a.id}')">Xóa</button></div></div>`}).join('')).join('')})():'<div class="empty">Chưa giao bài nào.</div>'}</div></div>`;
 };
