@@ -1541,18 +1541,34 @@ function skillTests(sk){
 VIEWS.reading=()=>skillTests('Reading');
 VIEWS.listening=()=>skillTests('Listening');
 /* Mục "THCS" (key thpt): đề THCS theo trường (data/thcs) + đề giáo viên tự soạn */
-function examGroups(){const ts=allTests().filter(t=>t.type==='thpt');const vs=[...new Set(ts.map(t=>t.vol||'Đề của giáo viên'))].sort((a,b)=>(a==='Đề của giáo viên')-(b==='Đề của giáo viên')||a.localeCompare(b,'vi'));return vs.map(v=>[v,ts.filter(t=>(t.vol||'Đề của giáo viên')===v)])}
-VOLSEL.exam='all';
+const EXCAT=[['vao10','Ôn thi vào 10'],['lop9','Lớp 9']];
+const EXKY=[['gk1','Giữa kì 1'],['hk1','Học kì 1'],['gk2','Giữa kì 2'],['hk2','Học kì 2']];
+/* Phân loại đề: t.cat ('vao10'|'lop9') và t.ky (kì thi của lớp 9); đề cũ chưa có thì suy ra từ mô tả */
+function exCat(t){if(t.cat)return t.cat;const x=((t.level||'')+' '+(t.desc||'')+' '+(t.title||'')).toLowerCase();return /vào 10|vao 10|tuyển sinh|thi vào lớp 10/.test(x)?'vao10':'lop9'}
+function exKy(t){if(t.ky)return t.ky;const x=((t.desc||'')+' '+(t.title||'')).toLowerCase();const mid=/giữa (học )?kì|giữa kỳ|mid-?term|midterm/.test(x);const two=/(kì|kỳ) (ii|2)\b|2nd term|second (semester|term)|semester 2|term 2/.test(x);return (mid?'gk':'hk')+(two?'2':'1')}
+const exKyLab=k=>(EXKY.find(x=>x[0]===k)||[,''])[1];
+function examGroups(f){const ts=allTests().filter(t=>t.type==='thpt'&&(!f||f(t)));const vs=[...new Set(ts.map(t=>t.vol||'Đề của giáo viên'))].sort((a,b)=>(a==='Đề của giáo viên')-(b==='Đề của giáo viên')||a.localeCompare(b,'vi'));return vs.map(v=>[v,ts.filter(t=>(t.vol||'Đề của giáo viên')===v)])}
+/* Nhóm theo mục: Ôn thi vào 10, Lớp 9 · Giữa kì 1 … (dùng cho giáo viên và Giao bài) */
+function examCatGroups(){const ts=allTests().filter(t=>t.type==='thpt');const out=[];
+ const v10=ts.filter(t=>exCat(t)==='vao10');if(v10.length)out.push(['Ôn thi vào 10',v10]);
+ EXKY.forEach(([k,l])=>{const a=ts.filter(t=>exCat(t)==='lop9'&&exKy(t)===k);if(a.length)out.push(['Lớp 9 · '+l,a])});return out}
+let EXTAB=null;VOLSEL.exam='all';
 VIEWS.exam=()=>{
  const asg=new Set(myAssignments(U.id).filter(a=>a.kind==='test').map(a=>a.ref));
  const doneIds=new Set(P().results.map(r=>r.testId));
- const gs=examGroups();const vols=gs.map(g=>g[0]);
- if(VOLSEL.exam!=='all'&&!vols.includes(VOLSEL.exam))VOLSEL.exam='all';
- const show=gs.filter(g=>VOLSEL.exam==='all'||g[0]===VOLSEL.exam);
- return `<h1>Luyện đề THCS</h1><p class="sub">Đề ôn tập, kiểm tra tiếng Anh THCS theo từng trường: ngữ âm, từ vựng, ngữ pháp, đọc hiểu, viết lại câu. Có tính giờ, chấm điểm thang 10 và giải thích từng câu sau khi nộp.</p>
- <div class="seg mb"><button class="${VOLSEL.exam==='all'?'on':''}" onclick="VOLSEL.exam='all';render()">Tất cả</button>${vols.map(v=>`<button class="${VOLSEL.exam===v?'on':''}" onclick="VOLSEL.exam=${h(JSON.stringify(v))};render()">${h(v)}</button>`).join('')}</div>
- ${show.length?show.map(([v,ts])=>{const dn=ts.filter(t=>doneIds.has(t.id)).length;
-  return `<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề${dn?` · đã làm ${dn}`:''}</span></div><div class="grid g2">${ts.map(t=>testCard(t,asg)).join('')}</div>`}).join(''):'<div class="card empty">Chưa có đề nào.</div>'}
+ const all=allTests().filter(t=>t.type==='thpt');
+ const cnt=c=>all.filter(t=>exCat(t)===c).length;
+ if(!EXTAB)EXTAB=cnt('vao10')?'vao10':'lop9';
+ const tab=EXTAB;
+ let f,ky=VOLSEL.exam;
+ if(tab==='lop9'){if(ky!=='all'&&!EXKY.some(x=>x[0]===ky))ky=VOLSEL.exam='all';f=t=>exCat(t)==='lop9'&&(ky==='all'||exKy(t)===ky)}else f=t=>exCat(t)==='vao10';
+ const gs=examGroups(f);
+ const kyN=k=>all.filter(t=>exCat(t)==='lop9'&&exKy(t)===k).length;
+ return `<h1>Luyện đề THCS</h1><p class="sub">${tab==='vao10'?'Đề ôn thi tuyển sinh vào lớp 10 môn tiếng Anh: ngữ âm, từ vựng, ngữ pháp, đọc hiểu, viết lại câu.':'Đề kiểm tra tiếng Anh lớp 9 theo từng kì: giữa kì 1, học kì 1, giữa kì 2, học kì 2.'} Có tính giờ, chấm điểm thang 10 và giải thích từng câu sau khi nộp.</p>
+ <div class="seg mb wcats">${EXCAT.map(([k,l])=>`<button class="${tab===k?'on':''}" onclick="EXTAB='${k}';VOLSEL.exam='all';render()">${l} <span class="cnt">${cnt(k)}</span></button>`).join('')}</div>
+ ${tab==='lop9'?`<div class="mb"><div class="seg wcats"><button class="${ky==='all'?'on':''}" onclick="VOLSEL.exam='all';render()">Tất cả</button>${EXKY.map(([k,l])=>`<button class="${ky===k?'on':''}${kyN(k)?'':' zero'}" onclick="VOLSEL.exam='${k}';render()">${l} <span class="cnt">${kyN(k)}</span></button>`).join('')}</div></div>`:''}
+ ${gs.length?gs.map(([v,ts])=>{const dn=ts.filter(t=>doneIds.has(t.id)).length;
+  return `<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề${dn?` · đã làm ${dn}`:''}</span></div><div class="grid g2">${ts.map(t=>testCard(t,asg)).join('')}</div>`}).join(''):`<div class="card empty">${tab==='vao10'?'Chưa có đề ôn thi vào 10. Trong lúc chờ, bạn có thể luyện theo dạng bài ở mục <a href="#" onclick="go(\'dang\');return false">Dạng bài</a>.':`Chưa có đề ${ky==='all'?'lớp 9':h(exKyLab(ky).toLowerCase())} nào.`}</div>`}
  ${gs.some(g=>g[1].some(t=>t.builtin))?'<p class="small muted mt2">Phần nghe trong đề gốc chưa có file nghe nên chưa đưa vào; các câu còn lại được đánh số lại từ 1.</p>':''}`;
 };
 
@@ -2579,8 +2595,8 @@ function tSkillTests(sk){
  ${show.length?show.map(v=>{const ts=all.filter(t=>(t.vol||'Đề của giáo viên')===v);return `<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`}).join(''):'<div class="card empty">Chưa có đề nào.</div>'}`}
 VIEWS['t-listening']=()=>tSkillTests('Listening');
 VIEWS['t-reading']=()=>tSkillTests('Reading');
-VIEWS['t-exam']=()=>{const gs=examGroups();
- return `<div class="row between"><div><h1>THCS</h1><p class="sub">Đề THCS theo trường và đề bạn tự soạn. Bấm vào đề để xem đáp án, viết giải thích; giao đề ở mục <b>Giao bài</b>.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div>${gs.length?gs.map(([v,ts])=>`<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`).join(''):'<div class="card"><div class="empty">Chưa có đề.</div></div>'}`};
+VIEWS['t-exam']=()=>{const gs=examCatGroups();
+ return `<div class="row between"><div><h1>THCS</h1><p class="sub">Đề chia theo Ôn thi vào 10 và Lớp 9 (giữa kì 1, học kì 1, giữa kì 2, học kì 2). Bấm vào đề để xem đáp án, viết giải thích; giao đề ở mục <b>Giao bài</b>.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div>${gs.length?gs.map(([v,ts])=>`<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`).join(''):'<div class="card"><div class="empty">Chưa có đề.</div></div>'}`};
 VIEWS['t-tests']=()=>VIEWS['t-listening']();
 function tTestBack(){const t=R.id&&testById(R.id);const k=t?(t.type==='thpt'?'thpt':(t.skill||'Reading')):(R.sk||'Reading');return k==='thpt'?'t-exam':k==='Listening'?'t-listening':'t-reading'}
 const TBACKLAB={'t-exam':'THCS','t-listening':'Listening','t-reading':'Reading'};
@@ -2636,7 +2652,9 @@ VIEWS['t-testedit']=()=>{
   <div class="grid g3" style="gap:10px;grid-template-columns:1fr 1fr 1fr"><div><label class="f">Mục</label><select id="te-ty"><option value="ielts" ${(t?t.type==='ielts':pre!=='thpt')?'selected':''}>IELTS</option><option value="thpt" ${(t?t.type==='thpt':pre==='thpt')?'selected':''}>THCS</option></select></div>
   <div><label class="f">Kỹ năng</label><select id="te-sk">${['Reading','Listening','Tổng hợp','Đọc hiểu','Ngữ pháp'].map(x=>`<option ${(t?t.skill===x:pre===x)?'selected':''}>${x}</option>`).join('')}</select></div>
   <div><label class="f">Số phút</label><input type="number" id="te-m" value="${t?t.minutes:15}" min="1"></div></div>
-  <label class="f">Vol / nhóm đề (tùy chọn)</label><input type="text" id="te-v" value="${h(t?t.vol||'':'')}" placeholder="Ví dụ: Vol 1">
+  <div class="grid g2" style="gap:10px;grid-template-columns:1fr 1fr" id="te-thcs"><div><label class="f">Phần (THCS)</label><select id="te-cat" onchange="$('#te-ky').disabled=this.value!=='lop9'">${EXCAT.map(([k,l])=>`<option value="${k}" ${(t?exCat(t):'lop9')===k?'selected':''}>${l}</option>`).join('')}</select></div>
+  <div><label class="f">Kì thi (lớp 9)</label><select id="te-ky" ${t&&exCat(t)==='vao10'?'disabled':''}>${EXKY.map(([k,l])=>`<option value="${k}" ${(t?exKy(t):'hk1')===k?'selected':''}>${l}</option>`).join('')}</select></div></div>
+  <label class="f">Vol / trường (tùy chọn)</label><input type="text" id="te-v" value="${h(t?t.vol||'':'')}" placeholder="Ví dụ: Vol 1">
   <label class="f">Mô tả ngắn</label><input type="text" id="te-d" value="${h(t?t.desc||'':'')}">
   <label class="f">Nội dung đề</label><textarea id="te-src" style="min-height:360px" oninput="previewTest()">${h(t?t.src||'':'')}</textarea>
   <div class="row mt"><button class="btn pri" onclick="saveTest('${t?t.id:''}')">Lưu đề</button><button class="btn ghost" onclick="go(tTestBack())">Hủy</button></div>
@@ -2668,7 +2686,7 @@ function previewTest(){const el=$('#te-prev');if(!el)return;const src=$('#te-src
  el.innerHTML=`<h3>Xem trước</h3><p class="small">${r.n} câu · ${r.sections.length} phần</p>${r.errs.length?`<div class="explain" style="background:var(--bad-soft)">${r.errs.map(h).join('<br>')}</div>`:'<span class="tag ok">Hợp lệ</span>'}
  <div class="small mt">${r.sections.map(s=>`<div class="mt"><b>${h(s.title||'Phần')}</b>${s.passage?' · có đoạn văn':''}${s.audio?' · có bài nghe':''}<br>${s.questions.map(q=>q.t==='mc'?`MC (${q.o.length} phương án)`:q.t==='fill'?`Điền: ${h(q.a.join('/'))}`:'Viết luận').join(' · ')}</div>`).join('')}</div>`}
 function saveTest(id){const title=$('#te-t').value.trim();if(!title){toast('Nhập tên đề');return}const src=$('#te-src').value;const r=parseTest(src);if(r.errs.length){toast('Đề còn lỗi, xem phần Xem trước');return}
- const o={id:id||uid('t'),title,type:$('#te-ty').value,skill:$('#te-sk').value.trim(),vol:$('#te-v').value.trim(),minutes:Math.max(1,+$('#te-m').value||15),desc:$('#te-d').value.trim(),src,sections:r.sections,updated:Date.now()};
+ const o={id:id||uid('t'),title,type:$('#te-ty').value,skill:$('#te-sk').value.trim(),vol:$('#te-v').value.trim(),minutes:Math.max(1,+$('#te-m').value||15),desc:$('#te-d').value.trim(),...($('#te-ty').value==='thpt'?{cat:$('#te-cat').value,ky:$('#te-cat').value==='lop9'?$('#te-ky').value:''}:{}),src,sections:r.sections,updated:Date.now()};
  const i=D.tests.findIndex(x=>x.id===o.id);if(i>=0)D.tests[i]=o;else D.tests.push(o);save();toast('Đã lưu đề');go(o.type==='thpt'?'t-exam':o.skill==='Listening'?'t-listening':'t-reading')}
 
 /* --- Giao bài --- */
@@ -2694,7 +2712,7 @@ function asgKind(k){if(k==='test')k='L';if(!ASK().some(([x])=>x===k))k='L';aKind
  const byVol=sk=>{const ts=allTests().filter(t=>t.type==='ielts'&&(t.skill||'Reading')===sk);return [...new Set(ts.map(t=>t.vol||'Đề của giáo viên'))].sort(volSort).map(v=>[v,ts.filter(t=>(t.vol||'Đề của giáo viên')===v).map(t=>[t.id,t.title])])};
  if(k==='L')groups=byVol('Listening');
  else if(k==='R')groups=byVol('Reading');
- else if(k==='thpt')groups=examGroups().map(([v,ts])=>[v,ts.map(t=>[t.id,t.title])]);
+ else if(k==='thpt')groups=examCatGroups().map(([v,ts])=>[v,ts.map(t=>[t.id,t.title])]);
  else if(k==='W')groups=[['Task 1',allW().filter(w=>w.task===1).map(w=>[w.id,w.title])],['Task 2',allW().filter(w=>w.task===2).map(w=>[w.id,w.title])]];
  else if(k==='S')groups=[['Part 1',allP1().map(t=>[t.id,t.title])],['Part 2 & 3',allP2().map(t=>[t.id,t.cue])]];
  else if(k==='set'){const ss=allSets();groups=[...new Set(ss.map(x=>x.cat))].map(c=>[c,ss.filter(x=>x.cat===c).map(x=>[x.id,x.title])])}
