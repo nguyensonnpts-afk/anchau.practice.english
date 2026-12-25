@@ -355,3 +355,946 @@ m 37 | Blank (37) | build a positive environment at home ;; this is why many peo
 m 38 | Blank (38) | build a positive environment at home ;; this is why many people look up to their mothers ;; They work hard both inside and outside the home ;; They are always ready to listen and give advice | C
 m 39 | Blank (39) | build a positive environment at home ;; this is why many people look up to their mothers ;; They work hard both inside and outside the home ;; They are always ready to listen and give advice | A
 m 40 | Blank (40) | build a positive environment at home ;; this is why many people look up to their mothers ;; They work hard both inside and outside the home ;; They are always ready to listen and give advice | B
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 1 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | tr{{i}}bal ;; pr{{i}}cey ;; l{{i}}veable ;; pr{{i}}ority | C
+m 2 | Which word is pronounced differently? | ma{{ture}} ;; na{{ture}} ;; struc{{ture}} ;; cul{{ture}} | A
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | disappear ;; historic ;; overheat ;; engineer | B
+m 4 | Which word has a different stress pattern? | assemble ;; assignment ;; confusing ;; vehicle | D
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | His parents encouraged him _ for a scholarship to support his education abroad. | apply ;; to apply ;; to applying ;; applying | B
+m 6 | If they had the correct map, they ________ lost in the forest. | will not get ;; will get ;; would not get ;; would get | C
+m 7 | There is ________ information available online, so researching for the project won't be a problem. | a large number of ;; a lot of ;; a small bit ;; a little bit | B
+m 8 | Recently, she ________ all her assignments and is ready for her final exams. | has completed ;; is completing ;; completes ;; will complete | A
+m 9 | To ________ fit, it's beneficial to begin stretching exercises every morning before starting your daily activities. | begin ;; stay ;; start ;; practise | B
+m 10 | Mark: What's your opinion on taking evening classes to improve my language skills? John: ________ | That sounds like a good idea. ;; Evening classes are too much effort. ;; If you were sure, you could balance it. ;; Evening classes are exhausting. | A
+m 11 | He has a keen interest ________ history and spends hours reading about ancient civilisations. | with ;; on ;; in ;; for | C
+m 12 | Drinking enough water every day is one of the important ________ for maintaining good health. | requirements ;; advantages ;; benefits ;; difficulties | A
+## Phần 3 · Đọc điền từ
+How to Make an Omelette
+Ingredients: 2-3 eggs, salt, pepper, a little butter or oil, and your choice of (13) ________ (cheese, vegetables, ham, etc.)
+1. Crack the eggs into a bowl and (14) __ them with a fork. Add a pinch of salt and pepper.
+2. Heat a(n) (15) ________ pan over medium heat and add butter or oil.
+3. Pour the beaten eggs into the pan and let them cook for 1-2 minutes.
+4. Add your fillings to one side of the omelette.
+5. Gently (16) ________ the omelette in half with a spatula.
+6. Cook for another minute, then serve hot!
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | fillings ;; recipes ;; flavours ;; seasoning | A
+m 14 | Blank (14) | beat ;; mix ;; crush ;; shake | A
+m 15 | Blank (15) | iron ;; large ;; non-stick ;; sticky | C
+m 16 | Blank (16) | strike ;; roll ;; stir ;; fold | D
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Last summer, I went on a trip to the mountains with my friends. It was a memorable experience filled with adventure and laughter. We hiked trails, camped under the stars, and shared stories around the campfire. (17) ________ (18) ________
+m 17 | Put the sentences (a - c) in the correct order, then fill in the blank to make a logical text.\na. As we enjoyed this beautiful scenery one night, we saw a shooting star that lit up the sky, and we made wishes together.\nb. The beauty of nature surrounded us, making every moment special\nc. We also faced challenges, like sudden rain, which made our journey even more exciting. | a - b - c ;; b - a - c ;; b - c - a ;; c - a - b | B
+m 18 | Choose the sentence that can END the text most appropriately. | This trip reminded us of how meaningful friendship and shared experiences can be. ;; In conclusion, we learned a lot about hiking and camping. ;; Overall, it was just another trip, but we had a lot of fun together. ;; Finally, we returned home with lots of photos and knowledge about animals. | A
+## Phần 5 · Đọc điền từ
+In many industries, robots and human workers have different strengths and weaknesses. Robots excel in tasks that require precision and repetition. For instance, in manufacturing, robots can assemble products with (19) __ and speed, reducing errors and increasing efficiency. On the other hand, human workers bring creativity and (20) ____ that robots currently cannot copy. In jobs that require adaptability, like customer service or arts, humans excel because they can understand emotions and context (21) _____ than robots. Moreover, robots are often used in dangerous environments, such as construction sites or hazardous waste clean-up, where human safety is a concern. They can perform risky tasks
+(22) ____ putting human lives at risk. However, humans possess the ability to think critically and make quick decisions, which is essential in emergencies. While robots can (23) _____ without breaks, humans need rest and social interaction to maintain their well-being. In conclusion, while robots enhance productivity and safety in many settings,
+(24) ______ provide essential skills that machines cannot replace.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | accurate ;; accuracy ;; inaccurate ;; inaccuracy | B
+m 20 | Blank (20) | problem-solving skills ;; solving-problem skills ;; skills problem-solving ;; problem-solved skills | A
+m 21 | Blank (21) | worse ;; worst ;; better ;; best | C
+m 22 | Blank (22) | with ;; without ;; for ;; including | B
+m 23 | Blank (23) | working continuous ;; working continuously ;; work continuous ;; work continuously | D
+m 24 | Blank (24) | human workers ;; humans worker ;; workers human ;; worker humans | A
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | She enjoys painting landscapes more than any other genres. | She prefers to paint landscapes more than other types of art. ;; Painting landscapes is the only thing that she enjoys. ;; She enjoys painting landscapes, but not as much as other genres. ;; She likes painting landscapes, although she also enjoys other genres. | A
+m 26 | The teacher said that if we studied hard, we would pass the exam. | Passing the exam is impossible if we study hard, according to the teacher. ;; The teacher told us we might pass the exam without studying hard. ;; The teacher believed we would pass the exam if we studied hard. ;; The teacher said we would pass the exam regardless of our study habits. | C
+> Choose the sentence that is made from the given cues.
+m 27 | need / finish / homework / before dinner | I need to finish my homework before dinner. ;; He is needing to finish homework before dinner. ;; He needs finishing his homework before dinner. ;; I need finish my homework before dinner. | A
+m 28 | wish / can travel / the world / without / financial constraints | They wish they can travel around the world without any financial constraints. ;; They wish they could travel around the world without any financial constraints. ;; Their wish is to travel around the world without any financial constraints. ;; They wish they have money to travel around the world without financial constraints. | B
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt1-q29.jpg
+m 29 | What does the sign say? | Do not go faster than 90 km/h ;; Do not go slower than 90 km/h ;; Do not turn left ;; Do not go opposite the direction | A
+@img assets/thcs/v10/pt1-q30.jpg
+m 30 | What does the notice say? | Children cannot use their ID cards on weekends. ;; Adults with children pay 30% of full fare every day. ;; With a bus ID card, travel is cheaper for children going to and from school. ;; Children going to and from school may pay 30% cheaper for bus fare. | C
+## Phần 8 · Đọc hiểu
+In 2010, a terrible earthquake hit Haiti. The earthquake happened on January 12 and lasted for about 35 seconds. Many buildings collapsed during the shaking. People were very scared, and they ran outside to find safety. While the ground shook, some families were trapped inside their homes. The earthquake caused a lot of damage in the capital city, Port-au-Prince.
+Many people lost their lives, and thousands were injured. Hospitals were full, and doctors worked very hard to help the injured. Aid workers from around the world arrived quickly. They brought food, water, and medical supplies. During this time, people in Haiti worked together to help each other. Neighbours shared what little food they had, and volunteers helped to search for survivors.
+After the earthquake, the recovery process began. Many countries sent money and supplies to help rebuild Haiti. Schools and hospitals were made stronger to survive future earthquakes. People remembered the tragedy and wanted to prepare better for the next time. The earthquake showed how important it is to have plans for emergencies. In conclusion, the 2010 earthquake in Haiti was a tragic event that changed many lives. It taught people the value of helping one another and being prepared for natural disasters.
+> Read the passage and choose the correct answer to each question.
+m 31 | What is the main idea of the passage? | Earthquakes are very common in Haiti. ;; Many people enjoyed living in Haiti despite earthquakes. ;; An earthquake occurred in Haiti in 2010. ;; Hospitals were ready for disasters in Haiti in 2010. | C
+m 32 | The word "collapsed" in the text nearly means ________. | fell down suddenly ;; built up quickly ;; stayed strong ;; grew taller | A
+m 33 | Which of the following statements is NOT true, according to the passage? | The earthquake lasted for less than a minute. ;; There was little damage in the capital city of Haiti. ;; There were heavy casualties during the earthquake. ;; Many countries helped Haiti after the earthquake. | B
+m 34 | Aid workers brought ________ to Haiti. | clothes, food, and toys ;; books and computers ;; money and supplies ;; food, water, and medical supplies | D
+m 35 | Which began after the earthquake? | The building of more homes ;; The celebration of the event ;; The closing of hospitals ;; The recovery process | D
+m 36 | The word "that" in the last paragraph refers to ________. | earthquake ;; Haiti ;; event ;; lives | C
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Water is very important for our bodies. It helps us stay healthy and feel good. Every day, we lose water when we sweat, breathe, and go to the bathroom. (37) _____ to replace what we lose.
+Doctors say that people should drink about 6 to 8 glasses of water daily. Drinking water helps your body in many ways. (38) __. Water also helps your body digest food and remove waste. Sometimes, people drink soda or juice instead of water. These drinks may taste good, but they often have a lot of sugar, which is not healthy. Water is the best choice because it has no sugar and is good for your body.
+(39) ________ when it is hot or when you exercise. This is because your body loses more water in these situations. If you don't drink enough water, you might feel tired, get a headache, or find it hard to focus.
+Remember, drinking water is a simple and healthy habit. (40) ________.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | Keep a bottle of water with you to make sure you stay hydrated throughout the day ;; That is why we need to drink water every day ;; It is important to drink more water ;; It keeps your skin soft, helps you stay focused, and gives you energy | B
+m 38 | Blank (38) | Keep a bottle of water with you to make sure you stay hydrated throughout the day ;; That is why we need to drink water every day ;; It is important to drink more water ;; It keeps your skin soft, helps you stay focused, and gives you energy | D
+m 39 | Blank (39) | Keep a bottle of water with you to make sure you stay hydrated throughout the day ;; That is why we need to drink water every day ;; It is important to drink more water ;; It keeps your skin soft, helps you stay focused, and gives you energy | C
+m 40 | Blank (40) | Keep a bottle of water with you to make sure you stay hydrated throughout the day ;; That is why we need to drink water every day ;; It is important to drink more water ;; It keeps your skin soft, helps you stay focused, and gives you energy | A
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 2 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | c{{oa}}st ;; fl{{oa}}t ;; abr{{oa}}d ;; thr{{oa}}t | C
+m 2 | Which word is pronounced differently? | involv{{ed}} ;; sustain{{ed}} ;; believ{{ed}} ;; notic{{ed}} | D
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | renew ;; frighten ;; preserve ;; digest | B
+m 4 | Which word has a different stress pattern? | ecosystem ;; appreciate ;; inhabitant ;; compulsory | A
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | The coach told the team to stay focused; doing so would be crucial ________ their success. | with ;; on ;; for ;; in | C
+m 6 | The man to whom we handed the forms said that they had not been ___ filled in. | consequently ;; regularly ;; comprehensively ;; properly | D
+m 7 | As everyone knows, the first and last ______ of the shuttle mission were both remarkable events in space exploration history. | journeys ;; trips ;; travels ;; outings | A
+m 8 | If the sun shines brightly, you can ____ your sunglasses to protect your eyes from the glare. | keep on ;; put on ;; take off ;; get along | B
+m 9 | He ________ his homework before dinner yesterday so that he could relax and enjoy the evening with his family. | finishes ;; finished ;; was finishing ;; is finishing | B
+m 10 | ________ my mother gets home, I will go to the party. | During ;; As soon as ;; Until ;; Whenever | B
+m 11 | Where do you get the news from? Does it come from a ________ source? | depending ;; dependent ;; dependable ;; depended | C
+m 12 | - "It was wonderful to meet you at the concert last week."\n● "________" | I was so happy too. ;; Yes, why not? ;; So am I. ;; I do, too. | A
+## Phần 3 · Thông báo
+The annual school science fair is an excellent opportunity for students to showcase their (13) ________. This year, the event will take place on May 15th in the school auditorium. Participants are encouraged to create projects that demonstrate creativity, scientific thinking, and practical application. (14) ________, all submissions must follow the official guidelines, which include a detailed report and a display board. Prizes will be (15) ________ for the top three projects, with judges evaluating based on originality, effort, and presentation. Interested students should register by May 5th to ensure their spot in this (16) ________ event.
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | knowledge ;; possibility ;; curiosity ;; imagination | A
+m 14 | Blank (14) | Therefore ;; Moreover ;; However ;; Additionally | C
+m 15 | Blank (15) | contributed ;; offered ;; awarded ;; rewarded | C
+m 16 | Blank (16) | reasonable ;; annual ;; historical ;; optional | B
+## Phần 4 · Sắp xếp câu thành đoạn văn
+(17) ________ The country has experienced periods of independence and colonial rule, as well as wars that shaped its modern identity. (18) ________ Overall, understanding Viet Nam's history helps to appreciate its diverse culture today.
+m 17 | Choose the TOPIC SENTENCE that can BEGIN the text most appropriately. | Viet Nam's history is marked by a determination to fight against foreign invaders. ;; The nation's past is marked by tales of struggle, yet it now fosters peace and prosperity. ;; To begin with, Viet Nam's past has greatly influenced its present and future. ;; Viet Nam has a rich and complex history that spans thousands of years. | D
+m 18 | Put the sentences (a - c) in the correct order, then fill in the blank to make a logical text.\na. The struggle for independence from foreign powers, particularly during the 20th century, was a significant period in Vietnamese history.\nb. After achieving independence, Viet Nam has worked to rebuild its economy and society, focusing on education and infrastructure.\nc. Today, Viet Nam is known for its vibrant culture and rapidly growing economy, attracting tourists and investors alike. | a - b - c ;; a - c - b ;; c - b - a ;; b - c - a | A
+## Phần 5 · Đọc điền từ
+Littering poses a significant threat to our environment, affecting ecosystems, wildlife, and public health. To combat this issue, a multifaceted approach is essential. First, education (19) ________ a crucial role. Awareness campaigns can inform communities about the harmful effects of littering and promote responsible behaviour. Schools can incorporate environmental education into their curricula, teaching students the importance of (20) ________. Second, providing adequate waste disposal options is vital. Installing more trash bins and (21) ________ in parks, streets, and public areas encourages people to dispose of their waste properly. Third, community involvement promotes a (22) ________. Organising clean-up events and encouraging volunteer groups can empower citizens to take (23) ________ in their neighbourhoods. Finally, enforcing stricter penalties for littering can deter potential offenders. By combining education, accessibility, community efforts, and regulation, we can (24) ________ reduce littering and create a cleaner, healthier environment for all.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | takes ;; plays ;; features ;; directs | B
+m 20 | Blank (20) | keeping public spaces clean ;; keeping spaces public clean ;; keeping clean public spaces ;; public spaces clean keeping | A
+m 21 | Blank (21) | recycle station ;; recyclable station ;; recycling station ;; recycling stations | D
+m 22 | Blank (22) | responsibility of sense ;; sense of responsibility ;; sense responsibility ;; responsibility sense | B
+m 23 | Blank (23) | power ;; control ;; action ;; model | C
+m 24 | Blank (24) | significance ;; significant ;; insignificant ;; significantly | D
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | The new restaurant serves delicious food, but the prices are too high. | The new restaurant's food is not delicious, but the prices are high. ;; The new restaurant has high prices, so the food is not delicious. ;; While the new restaurant's food is delicious, it is expensive. ;; The new restaurant has both delicious food and reasonable prices. | C
+m 26 | Our team played very well in the first half, but we lost the game in the end. | Our team played poorly in the first half, which led to us losing the game. ;; Our team played well in the first half, but we couldn't maintain that performance. ;; We won because our team played exceptionally well throughout the game. ;; Our team played the first half well, and our good performance continued in the second half. | B
+> Choose the sentence that is made from the given cues.
+m 27 | read / fascinating book / last week / enjoy / very much | I read a fascinating book last week and I enjoyed it very much. ;; Last week, I have read a fascinating book that I enjoyed very much. ;; I was reading a fascinating book last week but enjoyed it very much. ;; I read a fascinating book last week when I enjoyed very much. | A
+m 28 | if / know / the meeting / prepare better / for it | If I know about the meeting, I would prepare better for it. ;; If I had known for the meeting, I prepared better for it. ;; If I was knowing for the meeting, I would prepare better for it. ;; If I knew about the meeting, I would prepare better for it. | D
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt2-q29.jpg
+m 29 | What does the sign say? | Stop and turn right ;; Turn right ;; No turning left ;; No U-turn | D
+@img assets/thcs/v10/pt2-q30.jpg
+m 30 | What does the notice say? | Shop is undergoing renovations and it is closed. ;; Shop is undergoing renovations but is still open. ;; Shop is permanently closed. ;; Shop will open later that day | A
+## Phần 8 · Đọc hiểu
+Recycling is the process of turning old or used materials into new products. It is important because it helps protect the environment by reducing the use of natural resources such as trees, water, and metals. When we recycle, we save energy as producing items from recycled materials often requires less energy than making them from raw resources. Recycling also reduces the amount of waste sent to landfills, which take up a lot of space and can harm the environment. Common materials that can be recycled include paper, glass, plastic, and metal. For example, old newspapers can be made into new paper, and empty soda cans can be turned into aluminium products. Since recycling uses fewer resources and less energy, it also helps reduce pollution. Everyone can take part in recycling by sorting waste at home, using recycling bins, and encouraging others to recycle. Schools and communities often organise recycling programmes to raise awareness and make recycling easier. By working together, we can contribute to a cleaner and more sustainable future for generations to come.
+> Read the passage and choose the correct answer to each question.
+m 31 | What is the topic of the passage? | How to save money ;; How to create landfills ;; Types of garbage ;; The benefits of recycling | D
+m 32 | The word "landfills" in the passage probably means ________. | places where trash is buried ;; recycling factories ;; large fields for farming ;; natural parks | A
+m 33 | The material mentioned in the passage as recyclable is ________. | wood ;; metal ;; food ;; clothes | B
+m 34 | Why is recycling important? | Because it increases landfill space. ;; Because it protects the environment. ;; Because it uses more energy. ;; Because it reduces the need for factories. | B
+m 35 | The word "reduce" in the passage is OPPOSITE in meaning to ________. | increase ;; decrease ;; change ;; add | A
+m 36 | What can people do to recycle at home? | Throw all trash together ;; Burn waste ;; Separate waste at home ;; Use only plastic bags | C
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Learning English is an important skill in today's world. Many people study English to travel, work, or communicate with friends from different countries. (37) ________. You can take classes at school, use online courses, or practise with friends. Listening to music, watching movies, and reading books in English (38) ________. It is important to practise speaking and writing regularly. Starting with simple conversations is a good way to build confidence. (39) ________. Don't be afraid to ask questions or seek help when needed. With patience and practice, anyone can improve their English skills and enjoy (40) ________.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | Many learners find that making mistakes is part of the process ;; the benefits of being able to communicate in a global language ;; There are many ways to learn English ;; can also help improve your skills | C
+m 38 | Blank (38) | Many learners find that making mistakes is part of the process ;; the benefits of being able to communicate in a global language ;; There are many ways to learn English ;; can also help improve your skills | D
+m 39 | Blank (39) | Many learners find that making mistakes is part of the process ;; the benefits of being able to communicate in a global language ;; There are many ways to learn English ;; can also help improve your skills | A
+m 40 | Blank (40) | Many learners find that making mistakes is part of the process ;; the benefits of being able to communicate in a global language ;; There are many ways to learn English ;; can also help improve your skills | B
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 3 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | ameni{{t}}ies ;; {{t}}ouching ;; {{t}}ension ;; lis{{t}}en | D
+m 2 | Which word is pronounced differently? | {{e}}pidemic ;; m{{e}}morise ;; m{{e}}chanic ;; h{{e}}sitate | C
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | rainfall ;; suburb ;; mental ;; machine | D
+m 4 | Which word has a different stress pattern? | generation ;; recovery ;; embarrassing ;; relationship | A
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | Many trees ________ in the park every year to maintain the environment. | are planted ;; were planted ;; are planting ;; have planted | A
+m 6 | Video classes give students the opportunity to ________ their speaking skills. | perform ;; act ;; practise ;; apply | C
+m 7 | This is the school ________ advertisement you watched on TV yesterday. | whose ;; of which ;; which ;; for which | A
+m 8 | Books are expensive now. I wish they ________ cheaper. | are ;; were ;; will be ;; have been | B
+m 9 | He was very ___ about his ideas during the meeting, which impressed everyone. | shy ;; confident ;; quiet ;; nervous | B
+m 10 | The gallery has a fascinating ___ on modern art that I really want to visit. | presentation ;; showcase ;; competition ;; exhibition | D
+m 11 | I'm not used to ________ in front of large audiences. | speak ;; speaking ;; spoke ;; spoken | B
+m 12 | - "Did Mark pass the exam?""________" | I'm hopeful! ;; I don't hope so. ;; He would not. ;; I hope so! | D
+## Phần 3 · Thông báo
+Attention Students!
+All students are required to follow the new library rules to ensure an orderly environment for study and research. First, students must (13) ________ their student ID cards at the entrance. This measure helps us monitor library usage and maintain security. Second, food and drinks (14) ________ strictly prohibited inside the library to protect books and equipment. In addition, all borrowed materials should be returned on time to avoid late (15) ________, which will be added automatically to your account. Lastly, group study rooms can only be reserved (16) ________ the library website or mobile app.
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | show ;; bring ;; display ;; leave | A
+m 14 | Blank (14) | is ;; are ;; will ;; have | B
+m 15 | Blank (15) | money ;; accounts ;; fees ;; cash | C
+m 16 | Blank (16) | for ;; with ;; by ;; on | D
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Hobbies play an important role in our lives, providing a break from daily routines and a chance to explore our interests. People engage in various activities, such as painting, reading, or gardening. Some people like enjoying the nature, breathing the fresh air in a park or along a river. (17) ________ (18) ________
+m 17 | Put the sentences (a - c) in the correct order, then fill in the blank to make a logical text.\na. These activities can help relieve stress and foster creativity.\nb. Many individuals also join clubs or groups to share their hobbies with others.\nc. Finding a hobby that suits your personality can greatly enhance your well-being. | a - b - c ;; b - a - c ;; c - a - b ;; c - b - a | A
+m 18 | Choose the sentence that can END the text most appropriately. | Ultimately, having a hobby is a way to pass the time without any real benefit. ;; Hobbies can sometimes be expensive, but the enjoyment they bring is worth it. ;; In conclusion, everyone should find a hobby that brings them joy and satisfaction. ;; Many people find that their hobbies can turn into successful careers. | C
+## Phần 5 · Đọc điền từ
+A healthy lifestyle is essential for a long-term health, and one of the most important aspects of maintaining a healthy lifestyle is ensuring that you (19) ________ a balanced diet. This means consuming a variety of foods that provide the necessary nutrients your body needs (20) ________. Fruits, vegetables, lean proteins, and whole grains should form a significant portion of your meals. (21) ________, it's crucial to stay hydrated by drinking plenty of water throughout the day. Regular physical activity is another key component. Whether it's walking, running, or engaging (22) ________ sports, exercise helps improve your physical and mental well-being. Sleep is equally vital, as it allows your body (23) ________ and heal for the next day. Finally, managing stress through relaxation techniques such as meditation or yoga can have (24) ________ on your overall health.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | follow ;; include ;; skip ;; avoid | A
+m 20 | Blank (20) | function proper ;; functioning proper ;; to function properly ;; functioning properly | C
+m 21 | Blank (21) | Negatively ;; Additionally ;; Therefore ;; However | B
+m 22 | Blank (22) | of ;; from ;; on ;; in | D
+m 23 | Blank (23) | rest ;; to rest ;; rested ;; resting | B
+m 24 | Blank (24) | positive an impact ;; a positive impact ;; an impact positive ;; positive impact a | B
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | Although he was tired, he continued to work on his project. | He was too tired to continue working on his project. ;; Being tired didn't stop him from working on his project. ;; He was tired and decided to take a break from his project. ;; He continued to work on his project because he was not tired. | B
+m 26 | It is a shame that the museum is closed for renovations during the summer months when most people visit. | When it is busiest during summer, the museum's renovations are impossible. ;; The museum's renovations are well-timed to avoid disrupting the busy summer season. ;; It's good that the museum is closed for renovations when fewer people visit. ;; The museum should not be closed for renovations in the busy summer months. | D
+> Choose the sentence that is made from the given cues.
+m 27 | plan / visit / relatives / next month / have / time | We have planned to visit our relatives next month. ;; We are planning to visit our relatives next month if we have time. ;; Next month, we will have a plan to visit our relatives. ;; We will visit our relatives next month unless we have time. | B
+m 28 | despite / heavy / rain / we / decide / go hiking / the mountains / yesterday | Despite of the heavy rain, we decided to go hiking in the mountains yesterday. ;; Although it was raining heavily, we decided to go hiking in the mountains yesterday. ;; Despite the heavy rain, we decided to go hiking in the mountains yesterday. ;; As the rain was heavy, we have decided to go hiking in the mountains yesterday. | C
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt3-q29.jpg
+m 29 | What does the sign say? | Mind your steps and use handrail ;; Go upstairs by staircase ;; Use staircase; no elevator ;; Stairs closed for maintenance | A
+@img assets/thcs/v10/pt3-q30.jpg
+m 30 | What does the notice say? | A new system update is available. ;; The system will be unavailable for a period of time. ;; The system has been permanently shut down. ;; Users must change their passwords immediately | B
+## Phần 8 · Đọc hiểu
+Eating and drinking in Viet Nam is quite different from what many foreign students may be used to. The dishes and beverages have a distinct flavour profile compared to Western cuisine. For example, the popular Vietnamese dish pho is a savoury noodle soup, quite different from the creamy pasta dishes common in Europe. Likewise, the Vietnamese love for strong, sweet iced coffee is very different from the mild, milky coffee drinks enjoyed in North America. Another key difference is the prominence of fresh herbs and vegetables in Vietnamese meals. While salads are common in the West, they often contain just a few leaves. In contrast, Vietnamese dishes like bun cha are piled high with an assortment of fresh herbs, greens, and vegetables that are meant to be mixed into the main dish. This makes Vietnamese food feel much lighter and healthier compared to the heavy, meat-focused meals of Europe and North America. The prominence of fish and seafood in the Vietnamese diet is another major distinction. As a coastal country, fish and shrimp feature regularly, whether in stir-fries, soups, or as the main protein. This is quite unlike the beef and chicken that dominate Western diets. Overall, the cuisine of Viet Nam offers a delightfully fresh and flavourful alternative to the fare that international students may be more accustomed to.
+> Read the passage and choose the correct answer to each question.
+m 31 | The word "mild" in the passage is OPPOSITE in meaning to ________. | different ;; healthy ;; strong ;; spicy | C
+m 32 | Vietnamese coffee is ________ compared to Western coffee. | less sweet and more flavoured ;; stronger and sweeter ;; milder and more milky ;; much more expensive | B
+m 33 | Which of the following statements is NOT true about Vietnamese cuisine? | It features more heavy, meat-focused meals compared to Western cuisine. ;; It often includes an assortment of fresh herbs, greens, and vegetables. ;; It prominently features fish and seafood. ;; It has a distinct flavour profile compared to Western cuisine. | A
+m 34 | Which Vietnamese dish is described as being "piled high with an assortment of fresh herbs, greens, and vegetables"? | Pho ;; Bun cha ;; Stir-fries ;; Soups | B
+m 35 | A synonym for "prominence" as used in the passage is ________. | scarcity ;; alternative ;; rarity ;; importance | D
+m 36 | What is the main protein found in Western diets, according to the passage? | Beef and chicken ;; Herbs and leaves ;; Fish and shrimp ;; Savoury foods | A
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+The practice of meditation has become increasingly popular over the past few years. Many people are turning to meditation as a way to relax, reduce stress, and improve their overall well-being. (37) ________. One of the key benefits of meditation is that it helps individuals to focus and concentrate better. It is not only a way to clear the mind,
+(38) ________. For instance, studies have shown that regular meditators experience less anxiety and can manage their emotions more effectively. (39) ________. People also report feeling more connected to themselves and others after a session of deep meditation. (40) ________ over their thoughts and emotions. It is clear that meditation can have a positive impact on mental and physical health.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | Meditation allows individuals to gain greater control ;; Furthermore, it encourages deep thinking and self-reflection ;; but it also enhances cognitive function ;; Many people find it beneficial for overcoming various emotional struggles | D
+m 38 | Blank (38) | Meditation allows individuals to gain greater control ;; Furthermore, it encourages deep thinking and self-reflection ;; but it also enhances cognitive function ;; Many people find it beneficial for overcoming various emotional struggles | C
+m 39 | Blank (39) | Meditation allows individuals to gain greater control ;; Furthermore, it encourages deep thinking and self-reflection ;; but it also enhances cognitive function ;; Many people find it beneficial for overcoming various emotional struggles | B
+m 40 | Blank (40) | Meditation allows individuals to gain greater control ;; Furthermore, it encourages deep thinking and self-reflection ;; but it also enhances cognitive function ;; Many people find it beneficial for overcoming various emotional struggles | A
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 4 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | rhy{{th}}m ;; mara{{th}}on ;; {{th}}ermal ;; {{th}}erapy | A
+m 2 | Which word is pronounced differently? | d{{ear}} ;; be{{ar}} ;; cl{{ear}} ;; y{{ear}} | B
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | enjoy ;; protect ;; reason ;; escape | C
+m 4 | Which word has a different stress pattern? | employer ;; agreement ;; decision ;; personal | D
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | Practising good posture can _____ reduce back pain and improve your overall well-being. | significantly ;; narrowly ;; rarely ;; especially | A
+m 6 | "We're sorry we haven't completed the research ________." | already ;; yet ;; just ;; ever | B
+m 7 | If I ________ more time, I would join the painting class. | had ;; have ;; will have ;; am having | A
+m 8 | The film "Red Rain" was so ____ that everyone was talking about it for weeks. | excite ;; excited ;; exciting ;; excitingly | C
+m 9 | The restaurant is quite popular; even so, we were able to get a table without a(n) ___. | organisation ;; arrangement ;; booking ;; reservation | D
+m 10 | She's the person ________ I told you about yesterday. | that ;; whom ;; which ;; whose | B
+m 11 | She promised to send the report to her manager ________ it was finished. | during ;; whenever ;; until ;; as soon as | D
+m 12 | - "Is Tom going to join us for dinner this Saturday?" "________" | I hope not ;; I don't think so ;; I don't want it ;; No, he might come | B
+## Phần 3 · Đọc điền từ
+Safety Tips for Cyclists in Cities
+1. Wear a properly fitted helmet – This is the single most important safety measure to protect your (13) ________ in case of a crash.
+2. Follow traffic laws and signals – Obey all traffic (14) ________, stop signs, and give way to pedestrians.
+3. Ride defensively – Assume drivers don't see you and be prepared to (15) ________. Ride assertively but not aggressively.
+4. Avoid riding on the sidewalk – It's generally safer to ride on the road with (16) ________, as drivers are less likely to expect you on the sidewalk.
+5. Use hand signals – Signal turns and lane changes so drivers know your intentions.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | hands ;; feet ;; head ;; body | C
+m 14 | Blank (14) | lamps ;; roads ;; paths ;; rules | D
+m 15 | Blank (15) | stop ;; react ;; avoid ;; overtake | B
+m 16 | Blank (16) | traffic ;; bicycles ;; pedestrians ;; signals | A
+## Phần 4 · Sắp xếp câu thành đoạn văn
+(17) ________ It begins with a captivating script, which sets the foundation for the story. The next stage is casting, where talented actors are chosen to bring characters to life. During filming, directors guide the cast and crew, ensuring every scene is shot perfectly. The editing process is crucial, as it shapes the final product, blending visuals and sound to create an engaging experience. (18) ________ In summary, the movie-making journey is a collaborative effort that showcases the artistry and dedication of everyone involved.
+m 17 | Choose the TOPIC SENTENCE that can BEGIN the text most appropriately. | Making films requires a lot of hard work and dedication from the entire team. ;; Making movies is a fascinating and creative process that involves many steps. ;; Many film-makers choose to collaborate with skilled professionals to improve their work. ;; The field of film-making is both very financially beneficial and truly exciting. | B
+m 18 | Put the sentences (a – c) in the correct order, then fill in the blank to make a logical text.\na. Finally, marketing the film helps attract audiences.\nb. Ultimately, the ability to transport viewers is the true mark of a successful production.\nc. The entire journey, from script to screen, is both challenging and rewarding, making the world of film-making truly exciting. | a - b - c ;; b - a - c ;; b - c - a ;; a - c - b | A
+## Phần 5 · Đọc điền từ
+The Earth is a unique planet in our solar system. Unlike other planets, such as Mars, which is dry and cold, Earth is (19) ________ water and has a mild climate. About 71% of the Earth's surface is water, making it look blue from space. This is (20) ________ we call it the "Blue Planet." The Earth has many different environments. In some areas, like the Amazon rainforest, there are many plants and animals. This area is very wet and warm. (21) ________, places like the Sahara Desert are very hot and dry. The diversity of environments on Earth is one of the reasons why it is home to (22) ________. Another interesting fact is that Earth has a protective atmosphere. This atmosphere keeps us
+(23) ________ from harmful rays from the sun, unlike the thin atmosphere of Mars. Earth's atmosphere also helps to maintain a suitable temperature for life. In conclusion, Earth is special because it has water, diverse environments, and a protective atmosphere. These (24) ________ make it a perfect home for all living things.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | covering with ;; covered with ;; covering from ;; covered from | B
+m 20 | Blank (20) | why ;; which ;; what ;; how | A
+m 21 | Blank (21) | In conclusion ;; In contrast ;; Differing from ;; By comparison | B
+m 22 | Blank (22) | millions of species ;; millions species ;; species millions ;; species of millions | A
+m 23 | Blank (23) | free ;; independent ;; safe ;; available | C
+m 24 | Blank (24) | causes ;; diversities ;; specialities ;; features | D
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | She saved money for a year, allowing her to take a dream vacation. | Taking a vacation prompted her to save money. ;; Saving money for a year led to her dream vacation. ;; Her vacation had no connection to her savings. ;; She took the vacation because she gained financial freedom. | B
+m 26 | I can't wait to see the new movie this weekend. | I am excited to watch the new movie this weekend. ;; I don't want to see the new movie this weekend. ;; I have already seen the new movie this weekend. ;; I will wait to see the new movie next weekend. | A
+> Choose the sentence that is made from the given cues.
+m 27 | wish / can travel / Europe / next summer / but / lack / of funds | They wish they could travel to Europe next summer, but they lack the funds. ;; Their wish is that they can travel Europe next summer, but they lack the funds. ;; They wish they had travelled to Europe next summer, but they have a lack of funds. ;; Their wish that they could travel to Europe next summer hindered by lack of funds. | A
+m 28 | not only / enjoy / reading novels / also / write / stories / my spare time | Not only I enjoy reading novels, but also write stories during my spare time. ;; I do not enjoy reading novels but I also write stories in my spare time. ;; I not only enjoy reading novels, but also write stories in my spare time. ;; I also write stories in my spare time and not only enjoy reading novels. | C
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt4-q29.jpg
+m 29 | What does the sign say? | Go this way in case of emergency. ;; Sorry. No emergency exit. ;; Run out of here through this way. ;; Stay here in an emergency. | A
+@img assets/thcs/v10/pt4-q30.jpg
+m 30 | What does the notice say? | It provides instructions for a safe and healthy lifestyle. ;; It gives a warning about traffic rules and regulations. ;; It explains the steps to take in an emergency situation. ;; It offers advice on how to take care of the environment. | D
+## Phần 8 · Đọc hiểu
+The Future of Electric Cars
+Electric cars are becoming more and more popular around the world. In the past, many people preferred gasoline cars because they were cheaper and easier to find. However, electric cars have many benefits that make them a better choice for the future. First, electric cars are better for the environment. They produce no exhaust gases, which means they do not pollute the air like gasoline cars. This is essential because cleaner air leads to better health for everyone. Also, electric cars can be charged using renewable energy sources, such as wind or solar power. Second, electric cars can save money in the long run. While they may cost more to buy than gasoline cars, they are cheaper to maintain and fuel. Electricity is often less expensive than gasoline, so drivers can save money over time. Lastly, many countries are investing in electric cars. Governments are offering incentives, such as tax credits, to encourage people to buy them. This support shows that electric cars are a priority for the future. In conclusion, electric cars offer many advantages compared to traditional gasoline cars. They are better for the environment, can save money, and are supported by governments. As technology improves, electric cars will become even more popular and accessible.
+> Read the passage and choose the correct answer to each question.
+m 31 | What is the main idea of the passage? | Electric cars are better for the environment and save money. ;; Gasoline cars will always be preferred in the future. ;; Electric cars are too expensive for most people at present. ;; Certainly governments do not support electric cars. | A
+m 32 | The word "essential" in the passage is OPPOSITE in meaning to ________. | inconvenient ;; impossible ;; unnecessary ;; disagreeable | C
+m 33 | Which of the following statements is TRUE? | Electric cars are cheaper to buy than gasoline cars. ;; Electric cars do not produce exhaust gases. ;; All governments are against electric cars. ;; Electric cars require more maintenance than gasoline cars. | B
+m 34 | What can be inferred about the future of electric cars? | They will become less popular over time. ;; More people will choose electric cars because of their benefits. ;; Governments will stop supporting electric cars. ;; Electric cars will only be available in some countries. | B
+m 35 | Why are governments offering incentives for electric cars? | To encourage people to choose electric cars ;; To make gasoline cars more popular ;; To reduce the price of gasoline ;; To limit the use of cars in cities | A
+m 36 | The word "improves" in the passage is CLOSEST in meaning to ________. | becomes worse ;; goes faster ;; comes closer ;; gets better | D
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Climate change poses one of the greatest challenges of our time, leading to severe impacts like rising sea levels and extreme weather. However, there are effective solutions to mitigate these effects. Renewable energy sources, such as solar and wind power, are crucial. Transitioning from fossil fuels to clean energy
+(37) _____. Additionally, improving energy efficiency in buildings and transportation helps cut emissions without hindering economic growth. (38) ____. Techniques can sequester carbon in healthy soils, while protecting natural ecosystems like forests serves as effective carbon sinks.
+(39) ____, supportive policies are essential. Carbon pricing and renewable energy mandates can drive the transition to a low-carbon economy. Individual actions, such as reducing energy consumption and adopting sustainable diets, are equally important. (40) _____. Now is the time to act.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | By implementing these solutions, we can create a more sustainable future ;; can significantly reduce greenhouse gas emissions ;; Agriculture and land management also offer solutions ;; For these technological solutions to succeed | B
+m 38 | Blank (38) | By implementing these solutions, we can create a more sustainable future ;; can significantly reduce greenhouse gas emissions ;; Agriculture and land management also offer solutions ;; For these technological solutions to succeed | C
+m 39 | Blank (39) | By implementing these solutions, we can create a more sustainable future ;; can significantly reduce greenhouse gas emissions ;; Agriculture and land management also offer solutions ;; For these technological solutions to succeed | D
+m 40 | Blank (40) | By implementing these solutions, we can create a more sustainable future ;; can significantly reduce greenhouse gas emissions ;; Agriculture and land management also offer solutions ;; For these technological solutions to succeed | A
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 5 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word that differs from the other three in the position of primary stress.
+m 1 | Which word has a different stress pattern? | calculator ;; biology ;; geography ;; activity | A
+m 2 | Which word has a different stress pattern? | computer ;; musician ;; photograph ;; belonging | C
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 3 | Which word is pronounced differently? | eyebr{{ow}} ;; elb{{ow}} ;; p{{ow}}der ;; f{{ow}}l | B
+m 4 | Which word is pronounced differently? | tricy{{cle}} ;; arti{{cle}} ;; vehi{{cle}} ;; mus{{cle}} | D
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | I was so tired that I could hardly ________ awake during the meeting. | stay ;; keep ;; hold ;; remain | A
+m 6 | Mary doesn't seem to like horror movies, ________? | has she ;; didn't she ;; is she ;; does she | D
+m 7 | The team celebrated their ________ success after winning the championship. | tremendous ;; less tremendous ;; tremendously ;; more tremendous | A
+m 8 | The manager was impressed by her ________ attitude during the interview. | professional ;; profession ;; professionally ;; professor | A
+m 9 | We need to ________ a solution to this problem before it gets worse. | come up with ;; put up with ;; get away ;; look down | A
+m 10 | Public transport in the city is very __, with buses and trains running frequently. | limited ;; convenient ;; difficult ;; expensive | B
+m 11 | The book, ________ cover is red, contains many interesting stories. | who ;; whose ;; which ;; that | B
+m 12 | - "Hi, Alex! Did you see the game last night?""________" | Games are always exciting. ;; I don't like staying out late. ;; Yes, it was amazing! ;; Why do you ask me? | C
+## Phần 3 · Đọc điền từ
+Hello! My name is Michelle, and I am fifteen years old. I live in a small town near the coast with my family. Because we live close to the sea, we often spend our free time at the beach, especially during the summer. My school is only a 15-minute (13) ________ from my house, so I usually go there on foot every morning. My favourite subjects are chemistry and English. I like doing experiments in the lab and learning how different substances react with each other. I enjoy learning new words and (14) ________ stories in English. In my free time, I love painting and listening to music. I also enjoy hiking in the nearby hills with my friends on weekends. (15) ________ your hobbies? Do you like sports, art, or music? Are you a member of any school clubs? Please write and (16) ________ me more about yourself.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | run ;; ride ;; walk ;; way | C
+m 14 | Blank (14) | writing ;; listening ;; arranging ;; hearing | A
+m 15 | Blank (15) | What about ;; How are ;; Which of ;; What from | A
+m 16 | Blank (16) | speak ;; talk ;; tell ;; explain | C
+## Phần 4 · Sắp xếp câu thành đoạn văn
+(17) ________ Many individuals engage in various forms of service, which not only benefits those in need but also enriches the lives of the volunteers. (18) ________ In conclusion, community service is essential for building a compassionate and resilient society.
+m 17 | Choose the TOPIC SENTENCE that can BEGIN the text most appropriately. | Understanding the importance of community service helps to appreciate the values of our lives. ;; Community service plays a crucial role in fostering a sense of community and belonging. ;; The impact of community service extends beyond immediate help, fostering long-term relationships. ;; Community services are often supported by the local and central governments. | B
+m 18 | Put the sentences (a - c) in the correct order, then fill in the blank to make a logical text.\na. Volunteering at local shelters, for instance, allows individuals to connect with their community while providing essential support to vulnerable populations.\nb. As people contribute their time and skills, they often discover new passions and develop a deeper understanding of social issues.\nc. Ultimately, community service cultivates empathy and strengthens social ties, which are vital for a healthy society. | a - b - c ;; a - c - b ;; c - b - a ;; b - c - a | A
+## Phần 5 · Đọc điền từ
+Cities in the modern world are very different from one another. For example, New York is known for its tall buildings and (19) ________ streets. People walk quickly and often use the subway to get around. Meanwhile, Tokyo is famous for its advanced technology and bright city lights. Many people there use trains, (20) ________ are very clean and efficient. In addition, cities like Paris are known for their art and rich history. In Paris, you can see (21) ________ like the Eiffel Tower. People often sit in cafes and enjoy a slower pace of life. Furthermore, cities in developing countries, such as Nairobi, are (22) ________. They have many new buildings, but they also face challenges like heavy traffic and pollution. Overall, every city has its (23) ________ and attractions. Some cities are busy and modern, while others are calm and historical. This variety makes (24) ________ about cities around the world both exciting and interesting!
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | free ;; busy ;; engaged ;; involved | B
+m 20 | Blank (20) | which ;; how ;; whether ;; whose | A
+m 21 | Blank (21) | old beautiful landmarks ;; landmarks beautiful old ;; landmarks old beautiful ;; beautiful old landmarks | D
+m 22 | Blank (22) | growing rapidly ;; growing rapid ;; rapid growing ;; rapid grown | A
+m 23 | Blank (23) | unique own character ;; unique character own ;; own unique character ;; character own unique | C
+m 24 | Blank (24) | discovering ;; inventing ;; learning ;; exploring | C
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | She didn't want to go to the party, but she went anyway. | She didn't feel like going to the party, so she stayed home. ;; Despite not wanting to go to the party, she decided to attend. ;; She wanted to go to the party, but she didn't have time. ;; She refused to go to the party because she didn't want to. | B
+m 26 | You must not enter the laboratory without a supervisor. | It's unnecessary to enter the laboratory with a supervisor. ;; Entering the laboratory without a supervisor is sometimes allowed. ;; You are not allowed to enter the laboratory unless a supervisor is present. ;; You must wait for a supervisor before entering the laboratory. | C
+> Choose the sentence that is made from the given cues.
+m 27 | finally / excited / receive / the acceptance letter / my dream university | I was excited finally to receive the acceptance letter for my dream university. ;; Finally, I am excited to have received the acceptance letter for my dream university. ;; I am excited to have received finally the acceptance letter for my dream university. ;; Finally I was excited receiving the acceptance letter from my dream university. | B
+m 28 | go / to the party / if / finish / my homework / earlier | I would go to the party if I finished my homework earlier. ;; If I will finish my homework earlier, I will go to the party. ;; I will go to the party if I would finish my homework earlier. ;; If I had finished my homework earlier, I would go to the party. | A
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt5-q29.jpg
+m 29 | What does the sign say? | High voltage but safe levels ;; High voltage and danger upon entry ;; Not high voltage but caution advised ;; Safe voltage but high danger level | B
+@img assets/thcs/v10/pt5-q30.jpg
+m 30 | What does the notice say? | Only adults can use the playground. ;; Children are allowed to run and push. ;; Children must go with adults. ;; No safe equipment is allowed | C
+## Phần 8 · Đọc hiểu
+Science and technology are often used together, but they are not exactly the same. Science focuses on understanding the world around us through observation and experimentation. Scientists ask questions and conduct experiments to learn how things work. For example, a scientist might study how plants grow, how diseases spread, or how the human body functions. The primary goal of science is to gain knowledge and to discover new information that can explain the natural world. On the other hand, technology is about applying that scientific knowledge to create new tools and solve practical problems. Engineers use technology to design and build a variety of items such as computers, cars, and bridges. Technology takes the discoveries of science and turns them into useful applications that improve our daily lives. In this way, science serves as the foundation, while technology is the structure built upon that foundation. Science provides the knowledge needed to innovate, and technology helps implement that knowledge to enhance our quality of life. Both science and technology are crucial for progress and development in society. They work hand in hand to help us understand complex issues and create solutions. Just as a car requires both an engine and wheels to function, progress relies on the combined efforts of science and technology to drive our world forward, improving our understanding and making life easier and more efficient for everyone.
+> Read the passage and choose the correct answer to each question.
+m 31 | According to the passage, what is the goal of science? | To create new technologies ;; To gain knowledge about the natural world ;; To solve practical problems ;; To develop new tools for technology | B
+m 32 | What does the word "applications" mean in the context of the passage? | uses ;; theories ;; discoveries ;; questions | A
+m 33 | Which of the following statements is TRUE according to the passage? | Science only focuses on practical problems. ;; Science and technology are completely unrelated. ;; Engineers do not need to understand science. ;; Technology cannot exist without scientific knowledge. | D
+m 34 | What can be inferred about the relationship between science and technology? | Technology always comes before science. ;; Science is unimportant for technological advancements. ;; They both contribute to understanding and improving lives. ;; Technology is only for engineers. | C
+m 35 | The word "complex" in the passage is OPPOSITE in meaning to ________. | complicated ;; difficult ;; simple ;; essential | C
+m 36 | What is the main idea of the passage? | Science and technology are nearly the same. ;; Science studies the world, while technology applies that knowledge. ;; Scientists do not need technology to observe the world. ;; Technology is more important than science in improving our life. | B
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+The playground is a space where children can explore and play safely. (37) _____ to ensure their safety. Additionally, certain rules must be followed to prevent injuries. (38) _____, as these actions may lead to accidents. Children are encouraged to make use of the most of the playground equipment, but they should use it responsibly. (39) ________. Finally, the most important rule is to enjoy the experience. (40) ________.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | Running and pushing are strictly prohibited ;; Adults must supervise children at all times ;; After all, the playground is a place to have fun and create happy memories ;; For instance, slides should be used one at a time, and swings should not be twisted or jumped off | B
+m 38 | Blank (38) | Running and pushing are strictly prohibited ;; Adults must supervise children at all times ;; After all, the playground is a place to have fun and create happy memories ;; For instance, slides should be used one at a time, and swings should not be twisted or jumped off | A
+m 39 | Blank (39) | Running and pushing are strictly prohibited ;; Adults must supervise children at all times ;; After all, the playground is a place to have fun and create happy memories ;; For instance, slides should be used one at a time, and swings should not be twisted or jumped off | D
+m 40 | Blank (40) | Running and pushing are strictly prohibited ;; Adults must supervise children at all times ;; After all, the playground is a place to have fun and create happy memories ;; For instance, slides should be used one at a time, and swings should not be twisted or jumped off | C
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 6 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word that differs from the other three in the position of primary stress.
+m 1 | Which word has a different stress pattern? | educate ;; concentrate ;; telephone ;; contribute | D
+m 2 | Which word has a different stress pattern? | university ;; economical ;; examination ;; unidentified | C
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 3 | Which word is pronounced differently? | p{{ar}}ticipate ;; p{{ar}}tner ;; h{{ar}}vest ;; stand{{ar}}d | D
+m 4 | Which word is pronounced differently? | connect{{s}} ;; upload{{s}} ;; admire{{s}} ;; revive{{s}} | A
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | You\n____ forget your passport if you're travelling internationally. | shouldn't ;; mustn't ;; couldn't ;; wouldn't | B
+m 6 | The new bridge ________ next month, which will greatly improve traffic flow. | complete ;; will complete ;; will be completed ;; has been completed | C
+m 7 | The company is offering a special discount to ________ customers. | loyal ;; loyalty ;; loyalist ;; loyally | A
+m 8 | The athlete trained hard every day to ________ her dream of competing at the Olympics. | carry ;; achieve ;; gain ;; receive | B
+m 9 | Learning a new language can be _ at first, but it's very rewarding in the long run. | bored ;; challenging ;; relaxed ;; easy | B
+m 10 | She ________ her chores before going to school yesterday so that she wouldn't have to worry later. | finishes ;; was finishing ;; finished ;; is finishing | C
+m 11 | He is a talented designer ________ work has been featured in many magazines. | who ;; which ;; that ;; whose | D
+m 12 | - "I'm really struggling with this essay."________" | That's too bad. ;; You should work harder. ;; No, don't worry about it. ;; Would you like some help? | D
+## Phần 3 · Đọc điền từ
+Here's some advice for getting lost during a field trip:
+1. Stay Calm: Take a deep breath. Panicking will only make things (13) ________.
+2. Assess Your Surroundings: Look for landmarks or signs that can help orient you.
+3. Retrace Your Steps: If possible, go back the way you came to (14) ________ your group.
+4. Use Your Phone: If you have service, call a friend or teacher for help.
+5. Stop (15) ________: If you're truly lost, staying in one place can make it easier for others to find you.
+6. Make Noise: If you hear your group (16) ________, call out to them. Stay safe and alert!
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | worse ;; better ;; clearer ;; smarter | A
+m 14 | Blank (14) | locate ;; search ;; find ;; look | C
+m 15 | Blank (15) | Shouting ;; Running ;; Jumping ;; Moving | D
+m 16 | Blank (16) | nearly ;; nearby ;; surrounding ;; next | B
+## Phần 4 · Sắp xếp câu thành đoạn văn
+(17) ___ Throughout history, there have been numerous events that have shaped the world as we know it today. (18) ____
+m 17 | Put the sentences (a - c) in the correct order, then fill in the blank to make a logical text.\na. The signing of the Magna Carta in 1215 was a pivotal moment in establishing the rule of law, yet its impact was felt for centuries to come.\nb. Similarly, the Industrial Revolution transformed societies, as it introduced new technologies and changed the way people lived and worked.\nc. World War II, which occurred in the mid-20th century, brought significant changes to international relations and led to the formation of the United Nations. | a - b - c ;; b - a - c ;; c - b - a ;; a - c - b | A
+m 18 | Choose the sentence that can END the text most appropriately. | Understanding historical events helps students comprehend the complexities of modern society. ;; Each of these events, although distinct, contributed to the evolution of political and social systems worldwide. ;; In conclusion, history is filled with events that continue to influence our lives today. ;; Ultimately, the lessons learned from these significant moments can guide future generations. | B
+## Phần 5 · Đọc điền từ
+The development of artificial intelligence (AI) in Viet Nam is growing rapidly. In recent years, the government has recognized the importance of AI (19) ________ the economy and society. As a result, many universities and companies are now focusing on AI research and education. Students are studying (20) ________, robotics, and data analysis in their classes. Viet Nam has many talented young people who are (21) ________ about technology. Startups are emerging, creating innovative AI solutions for various fields, such as healthcare, agriculture, and finance. For example, some companies are using AI to help farmers improve their crops and (22) ________. International partnerships play an important role in AI development in Viet Nam. Many Vietnamese researchers collaborate with experts from other countries to (23) ________ knowledge and skills. Overall, AI has great potential to improve life in Viet Nam, making tasks easier and (24) ________ in the digital age. The future of AI in Viet Nam looks bright, with many opportunities for innovation and progress.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | with ;; of ;; for ;; into | C
+m 20 | Blank (20) | machine learning ;; machine learned ;; learning machine ;; learned machine | A
+m 21 | Blank (21) | ignorant ;; excited ;; attentive ;; optimistic | B
+m 22 | Blank (22) | waste reduction ;; reduce waste ;; increase waste ;; waste increase | B
+m 23 | Blank (23) | spread ;; show ;; develop ;; share | D
+m 24 | Blank (24) | help the country grow ;; grow the country help ;; growing the country help ;; helping the country grow | D
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | The teacher encouraged her students to think critically about the material. | The students were not allowed to question the material. ;; The teacher wanted the students to memorize the material. ;; The students were so confused about the material. ;; The teacher urged her students to analyze the material deeply. | D
+m 26 | Although the task was challenging, he managed to complete it on time. | He failed to complete the task because it was challenging. ;; The task was far from difficult, so he finished it quickly. ;; He found the task difficult but finished it before the deadline. ;; He completed the task late because it was not easy for him. | C
+> Choose the sentence that is made from the given cues.
+m 27 | not only / excel / academics / but / participate / sports | He did not excel in academics, but he participated in sports. ;; He not only excelled in academics, but he also participated in sports. ;; He excelled in academics, as well as participating in sports. ;; He participated in sports, but he did not excel in academics. | B
+m 28 | she / not / attend / the meeting / because / she / feel / unwell | She did not attend the meeting because she feels unwell. ;; She will not attend the meeting because she felt unwell. ;; She did not attend the meeting because she felt unwell. ;; Because she felt unwell, she will not attend the meeting. | C
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt6-q29.jpg
+m 29 | What does the sign say? | The floor is clean and safe to walk on. ;; The floor is wet; proceed with caution. ;; Keep off the floor to avoid accidents. ;; The floor is dry and slippery | B
+@img assets/thcs/v10/pt6-q30.jpg
+m 30 | What does the notice say? | Do not enter the room if the lights are turned off. ;; Keep the lights on at all times. ;; Don't go out without turning off the lights. ;; The lights in the room are not working. | C
+## Phần 8 · Đọc hiểu
+Typhoon Yagi in Viet Nam
+In September, Typhoon Yagi hit parts of Viet Nam, bringing heavy rain, strong winds, and causing significant damage in central and northern areas. This storm caused rivers to overflow, which led to flooding in many places. In mountainous regions, the rain also caused landslides, which made it dangerous for people living there. Many people had to leave their homes to stay safe. Schools and offices closed for a few days, and travel became difficult. In some areas, trees and mud blocked the roads, making it hard for people to move around or get help. The local government helped by setting up shelters and providing food and water to those affected. Rescue teams and volunteers worked hard to help people trapped in flooded areas and to clean up after the storm. In some towns, there were power cuts, but repair teams worked quickly to restore electricity. Typhoon Yagi was a reminder that people need to be well-prepared for dangerous storms. Every year, Viet Nam experiences several storms and typhoons, so having emergency plans and supplies is essential for safety. During Typhoon Yagi, early warnings from weather agencies helped many families get ready in advance by securing their homes, storing food and water, and moving to safer places. Because of this preparation, more people were able to stay safe during the storm. In conclusion, Typhoon Yagi brought challenges, but quick help from the government and local communities made a big difference. This storm showed the importance of resilience and unity during difficult times.
+> Read the passage and choose the correct answer to each question.
+m 31 | The word "which" in paragraph 1 refers to ________. | places ;; regions ;; rain ;; landslides | D
+m 32 | According to the passage, what action did the local government take to help people? | They warned people to stay in their homes. ;; They provided food and water to affected people. ;; They built new roads after the typhoon. ;; They moved people to other countries for safety. | B
+m 33 | Which of the following is NOT true, according to the passage? | Typhoon Yagi caused flooding and landslides in Viet Nam. ;; Power outages occurred in some towns due to Typhoon Yagi. ;; Only local people responded to help after the typhoon. ;; Some people had to evacuate their homes during Typhoon Yagi. | C
+m 34 | Based on the passage, we can infer that ________. | Viet Nam has plans in place for dealing with storms and typhoons ;; Typhoon Yagi was the first storm to hit Viet Nam in many years ;; Vietnamese people were unprepared for Typhoon Yagi ;; Typhoon Yagi only affected the mountainous areas in Viet Nam | A
+m 35 | The word "resilience" in the last paragraph is OPPOSITE in meaning to ____. | weakness ;; strength ;; pessimism ;; stability | A
+m 36 | What is the main idea of the passage? | Typhoon Yagi only affected Viet Nam with minimal damage. ;; Typhoon Yagi caused damage in Viet Nam, but the response helped reduce its impact. ;; Typhoon Yagi was the most dangerous typhoon ever in Viet Nam. ;; Typhoon Yagi mainly impacted northern Viet Nam without affecting other regions. | B
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Many people dream of travelling around the world. (37) ________ for adventure and personal growth. Firstly, travelling allows people to experience new cultures and traditions. (38) ________. You can taste exotic food, listen to traditional music, and learn about different lifestyles. Secondly, travelling is an excellent way to relax and escape the stresses of everyday life. (39) ________. Finally, travelling helps to broaden your perspective and gain new insights about the world. By exploring different places, (40) ________.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | You can visit beautiful places like beaches or mountains to unwind ;; You meet people from diverse backgrounds and learn to appreciate differences ;; It provides numerous opportunities ;; you enrich your understanding of life | C
+m 38 | Blank (38) | You can visit beautiful places like beaches or mountains to unwind ;; You meet people from diverse backgrounds and learn to appreciate differences ;; It provides numerous opportunities ;; you enrich your understanding of life | B
+m 39 | Blank (39) | You can visit beautiful places like beaches or mountains to unwind ;; You meet people from diverse backgrounds and learn to appreciate differences ;; It provides numerous opportunities ;; you enrich your understanding of life | A
+m 40 | Blank (40) | You can visit beautiful places like beaches or mountains to unwind ;; You meet people from diverse backgrounds and learn to appreciate differences ;; It provides numerous opportunities ;; you enrich your understanding of life | D
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 7 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word that differs from the other three in the position of primary stress.
+m 1 | Which word has a different stress pattern? | apparent ;; ancestry ;; atmosphere ;; orchestra | A
+m 2 | Which word has a different stress pattern? | philosophy ;; accidental ;; cooperate ;; enthusiast | B
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 3 | Which word is pronounced differently? | {{a}}ccess ;; ch{{a}}nnel ;; ch{{a}}rity ;; c{{a}}reer | D
+m 4 | Which word is pronounced differently? | re{{g}}ional ;; herita{{g}}e ;; re{{g}}ular ;; gin{{g}}er | C
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | Many people find it difficult to ________ a new language, especially as adults. | learn ;; teach ;; know ;; understand | A
+m 6 | The documentary, noted for its ____ content, captured many viewers' interest. | inform ;; informative ;; information ;; uninformative | B
+m 7 | Many kids enjoy playing with toys _____ various shapes and colours during their free time. | on ;; for ;; of ;; at | C
+m 8 | After months of hard work, the project finally began to ________ and show promising results. | turn down ;; give up ;; carry out ;; take off | D
+m 9 | The children were excited about the trip, ________ the bad weather. | because of ;; in spite of ;; although ;; unless | B
+m 10 | If you want to say ________ opposite of "difficult," which word would you choose? | the ;; a ;; an ;; Ø | A
+m 11 | My dog doesn't put up with other animals invading his space; he barks ________. | after leaving ;; when he leaves ;; until they leave ;; or they leave | C
+m 12 | - "Hi, Sarah! How was your weekend?""________" | The weather was fine, thanks. ;; I didn't do much. ;; I'm planning for next weekend. ;; It was great! How about yours? | D
+## Phần 3 · Thông báo
+Attention, Students!
+We are excited to announce the Annual Sports Event, taking place on March 15th at the school grounds. This is a fantastic opportunity to showcase your athletic skills and cheer for your classmates! Events will (13) ________ track and field, basketball, soccer, volleyball, and more. (14) ________ should register by March 1st with their PE teachers. Make sure to practise and prepare for your events! Spectators are encouraged to wear their house colours to show (15) ________, and we will have activities and food stalls for everyone to enjoy. Join us for a day filled with fun, competition, and (16) ________ memories! We look forward to seeing everyone there!
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | contain ;; carry ;; control ;; include | D
+m 14 | Blank (14) | Makers ;; Comers ;; Participants ;; Players | C
+m 15 | Blank (15) | support ;; assistance ;; influence ;; supply | A
+m 16 | Blank (16) | remarkable ;; unforgettable ;; unimpressive ;; special | B
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Shopping today has changed a lot, thanks to technology. Many people now prefer to shop online, allowing them to look for and buy products from home with just a few clicks. (17) ________ Many stores now offer services where you can order online and pick up in person. Additionally, more consumers are looking for eco-friendly options, pushing retailers to offer sustainable choices. (18) ________
+m 17 | Put the sentences (a – c) in the correct order, then fill in the blank to make a logical text.\na. Social media also plays a big role, with influencers promoting products and shaping trends.\nb. Mobile apps and websites suggest items based on personal tastes, making it easier to find what you like.\nc. Despite the rise of online shopping, brick-and-mortar stores still attract shoppers who enjoy seeing and touching products before buying. | a - b - c ;; b - a - c ;; c - b - a ;; a - c - b | B
+m 18 | Choose the sentence that can END the text most appropriately. | In conclusion, many online shoppers today have become shopaholics. ;; Therefore, the number of brick-and-mortar stores is constantly increasing. ;; There are a lot of shopping websites to suggest items to suit different personal tastes. ;; Overall, shopping today combines convenience, technology, and a focus on sustainability. | D
+## Phần 5 · Đọc điền từ
+Television plays a significant role in our daily lives. If people have access to a TV, they can enjoy a variety of shows, including news, entertainment, and (19) ________ programmes. Many families gather around the television in the evening; if they do, it creates a sense of togetherness and sparks discussions (20) ________. If television networks adapt to changing viewer preferences, they can attract larger (21) ________. Streaming services have become popular because they allow viewers to watch shows on demand. If more people continue to prefer streaming, traditional cable TV may decline in (22) ________. Moreover, if educational programmes are engaging and informative, they can inspire viewers (23) ________ different cultures and current events. Television also has the power to influence public opinion; if people are exposed to diverse viewpoints, they may become more open-minded. In conclusion, television remains a powerful medium in the modern world. (24) ________, it can entertain, educate, and connect people, shaping our understanding of the world around us.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | educate ;; educating ;; educated ;; educational | D
+m 20 | Blank (20) | about what they watch ;; what they watch about ;; about what do they watch ;; what about they watch | A
+m 21 | Blank (21) | viewers ;; lookers ;; spectators ;; watchers | A
+m 22 | Blank (22) | importance ;; popularity ;; comparison ;; common | B
+m 23 | Blank (23) | learning about ;; about learning ;; to learn about ;; learn about | C
+m 24 | Blank (24) | If used wisely ;; If using wisely ;; Used wisely if ;; Using wisely if | A
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | The team trained hard, and it took time before they won the championship. | The team put in a lot of effort, and it took them a while to achieve victory. ;; They won the championship immediately after training hard. ;; The championship was won right after their first training session. ;; Hard training had no impact on their championship chances. | A
+m 26 | "If the weather is better, we will go for a picnic this weekend," Annie said. | I said if the weather was better, we would go for a picnic that weekend. ;; Annie told me the weather was better, so they would go for a picnic this weekend. ;; Annie said if the weather is better, they will go for a picnic that weekend. ;; Annie told me if the weather was better, they would go for a picnic that weekend. | D
+> Choose the sentence that is made from the given cues.
+m 27 | always / want / travel / Europe / but / never / chance / do so | Always wanting to travel to Europe, I've never had the chance to do so. ;; I have always wanted to travel to Europe, but I've never had the chance to do so. ;; The chance to travel to Europe is what I've always wanted, but I've never had it. ;; I always want to travel to Europe, but I never had the chance to do so. | B
+m 28 | wish / see / their friends / more often / live far away | They wish they can see their friends more often since they live far away. ;; Their wish is to see their friends more often who live far away. ;; They wish they could see their friends more often, as they live far away. ;; They wish they have the chance to see their friends who live far away. | C
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt7-q29.jpg
+m 29 | What does the sign say? | No round-turn ;; No recycling ;; Recycling ;; Dustbin | C
+@img assets/thcs/v10/pt7-q30.jpg
+m 30 | What does the notice say? | Parents can volunteer for the school event. ;; Students are required to participate in the event. ;; The event will be held at the local park. ;; All families are invited to join the celebration | D
+## Phần 8 · Đọc hiểu
+Finding extraterrestrial life, or life beyond Earth, is an exciting field of science. Scientists use several methods to search for signs of life on other planets. One popular method is studying planets and moons in our own solar system. For example, Mars has been explored by rovers that look for water and signs of past life. Water is essential for life, so finding it on Mars is important. Scientists also study the icy moons of Jupiter and Saturn, like Europa and Enceladus, because they have oceans beneath their surfaces. Another way to search for extraterrestrial life is by looking for planets outside our solar system, called exoplanets. Scientists examine their atmospheres to detect gases, such as oxygen and methane, that may indicate life. Additionally, they use radio signals to listen for messages from intelligent civilizations in space. This project is known as the SETI (Search for Extraterrestrial Intelligence). While we have not yet found conclusive evidence of extraterrestrial life, these methods help us learn more about our universe and the possibility of life beyond Earth. The search continues to inspire curiosity and wonder about what lies beyond our planet.
+> Read the passage and choose the correct answer to each question.
+m 31 | What is the main idea of the reading passage? | Water is essential for life, and it is being found on Mars. ;; Scientists use various methods to search for life beyond Earth. ;; Scientists have found that life only exists on Earth. ;; Finding extraterrestrial life is not so important for life on Earth. | B
+m 32 | The word "exciting" in the passage is OPPOSITE in meaning to ________. | boring ;; ordinary ;; thrilling ;; simple | A
+m 33 | Which of the following statements is TRUE? | Rovers on Mars search for water and signs of past life. ;; Jupiter and Saturn have no moons. ;; Europa and Enceladus are not interesting for the search for life. ;; Scientists do not want to study exoplanets. | A
+m 34 | What do scientists look for in the atmospheres of exoplanets? | Signs of water only ;; Signs of human activity ;; Only carbon dioxide ;; Gases that might indicate life | D
+m 35 | The word "detect" in the passage probably means ________. | correct ;; decorate ;; discover ;; value | C
+m 36 | Why is finding extraterrestrial life important? | Because it is necessary for humans' activities on Earth. ;; Because it helps us learn more about the universe and life beyond Earth. ;; Because scientists and rovers can work together to help one another. ;; Because it makes life on Earth more meaningful and interesting. | B
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Using garbage as an energy source has gained attention as a sustainable solution to waste management and energy production. This process, known as waste-to-energy (WtE), (37) ________, such as incineration, anaerobic digestion, and gasification. Incineration burns waste to generate heat, which produces steam to drive turbines for electricity generation. Anaerobic digestion involves breaking down organic waste (38) ________, producing biogas that can be used for heating or electricity. (39) ________. By harnessing the energy content in garbage, communities can create a circular economy, promoting energy independence while addressing environmental challenges. (40) ________.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | involves converting solid waste into usable energy through various methods ;; Gasification converts waste into synthetic gas, which can be further processed into fuels. ;; As technology advances, the potential for WtE systems to contribute to sustainable energy solutions continues to grow. ;; by microorganisms in the absence of oxygen | A
+m 38 | Blank (38) | involves converting solid waste into usable energy through various methods ;; Gasification converts waste into synthetic gas, which can be further processed into fuels. ;; As technology advances, the potential for WtE systems to contribute to sustainable energy solutions continues to grow. ;; by microorganisms in the absence of oxygen | D
+m 39 | Blank (39) | involves converting solid waste into usable energy through various methods ;; Gasification converts waste into synthetic gas, which can be further processed into fuels. ;; As technology advances, the potential for WtE systems to contribute to sustainable energy solutions continues to grow. ;; by microorganisms in the absence of oxygen | B
+m 40 | Blank (40) | involves converting solid waste into usable energy through various methods ;; Gasification converts waste into synthetic gas, which can be further processed into fuels. ;; As technology advances, the potential for WtE systems to contribute to sustainable energy solutions continues to grow. ;; by microorganisms in the absence of oxygen | C
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 8 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word that differs from the other three in the position of primary stress.
+m 1 | Which word has a different stress pattern? | police ;; section ;; tractor ;; outlook | A
+m 2 | Which word has a different stress pattern? | geometry ;; competitor ;; astonishment ;; aspiration | D
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 3 | Which word is pronounced differently? | fl{{o}}ra ;; ex{{o}}tic ;; {{o}}perate ;; m{{o}}nument | A
+m 4 | Which word is pronounced differently? | emo{{tion}} ;; consump{{tion}} ;; combus{{tion}} ;; cultiva{{tion}} | C
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | I ________ my friends over for dinner this Saturday while my parents are out. | invited ;; invite ;; am inviting ;; was inviting | C
+m 6 | It's vital for applicants to ________ all the required documents before the deadline to be considered for the position. | offer ;; submit ;; refer ;; mention | B
+m 7 | In developing countries, many people use wood for cooking, ________ has a bad influence on the environment. | which ;; when ;; what ;; that | A
+m 8 | She was very ________ about her plans for the summer vacation, which surprised her friends. | honest ;; open ;; clear ;; secretive | D
+m 9 | Tam's decision to move abroad was influenced by his desire to seek __ opportunities. | the ;; a ;; an ;; Ø | D
+m 10 | The teacher encouraged us to be more ________ in our presentations. | engage ;; engaging ;; engaged ;; engagement | B
+m 11 | My sister, who often gives good advice, suggested that I ________ meditation to reduce stress. | try ;; trying ;; was trying ;; will try | A
+m 12 | - "Hello, Lisa. How's your project going?""________" | I started it only last week. ;; It's going well, thanks! ;; It's a bit challenging, I guess. ;; Everyone is working hard, thank you. | B
+## Phần 3 · Thông báo
+How to Organise "Two Truths and One Lie"
+1. Gather the players in a circle where everyone can see each other.
+2. (13) ________ the rules: each player shares three statements about themselves – two truths and one lie.
+3. Encourage players to get creative with their statements to make the game more (14) ________.
+4. Choose the first player to share their statements without revealing the lie.
+5. (15) ________ the other players guess which statement is the lie.
+6. Continue the game (16) ________ everyone has had a turn. Points are given to correct guesses (optional).
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | Inform ;; Explain ;; Teach ;; Provide | B
+m 14 | Blank (14) | fun ;; active ;; funny ;; happy | A
+m 15 | Blank (15) | Make ;; Get ;; Let ;; Urge | C
+m 16 | Blank (16) | before ;; after ;; when ;; until | D
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Viet Nam is home to a great number of festivals reflecting its rich culture and traditions. The Lunar New Year, or Tet, is the most significant celebration, marked by family gatherings, special meals, and colourful festivities. (17) ________ Additionally, the water puppet festival showcases this unique art form, captivating audiences with its storytelling. (18) ________
+m 17 | Put the sentences (a – c) in the correct order, then fill in the blank to make a logical text.\na. Another prominent festival is the Mid-Autumn Festival, where children carry lanterns and enjoy mooncakes while celebrating the harvest.\nb. The Hung Kings' Temple Festival honours the legendary founders of the nation, featuring traditional games and performances.\nc. Preparations often begin weeks in advance, with families cleaning their homes and cooking traditional dishes. | a - b - c ;; b - a - c ;; c - a - b ;; b - c - a | C
+m 18 | Choose the sentence that can END the text most appropriately. | Festivals in Viet Nam are expensive but easy to organize, so people rarely look forward to these events. ;; These festivals not only celebrate Vietnamese heritage but also bring people together in joy and community. ;; These celebrations are traditional and only popular in rural areas. ;; These festivals are organised uniformly in all parts of Viet Nam. | B
+## Phần 5 · Đọc điền từ
+Many people believe that success comes only to those who are naturally talented or extremely lucky. However, research shows that consistent effort and a positive mindset are often more important. (19) ________, people who work hard and stay motivated are more likely to achieve their goals, even if they face setbacks along the way. One key to success is setting clear and realistic goals. When individuals have a specific target, they can manage their energy and time (20) ________. It is also important to stay organized and create a plan for reaching each goal. Moreover, (21) ________ into smaller steps can make them easier to complete and less overwhelming. In addition, surrounding oneself with supportive people can have a significant impact. Friends, mentors, and family members can offer encouragement and (22) ________ advice. Another important factor is learning from mistakes. Instead of giving up, successful people use failures as opportunities to grow and improve. (23) ________, success is not just about talent or luck - it is often the result of persistence, planning, and a strong support system. Everyone has the potential to succeed if they are willing to put in the effort and (24) ________ focused on their dreams.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | In contrast ;; As a result ;; In fact ;; On the other hand | C
+m 20 | Blank (20) | effectively so ;; effectively as ;; most effectively ;; more effectively | D
+m 21 | Blank (21) | breaking large tasks ;; large tasks breaking ;; breaking tasks large ;; tasks large breaking | A
+m 22 | Blank (22) | urgent ;; valuable ;; expensive ;; potential | B
+m 23 | Blank (23) | Clearly ;; Sadly ;; Specially ;; Similarly | A
+m 24 | Blank (24) | continue ;; change ;; stay ;; keep | C
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | The company will succeed if it continues to innovate and adapt to market changes. | If the company fails to innovate soon, it will by no way succeed. ;; Success of the company depends on innovation and adaptation to market changes. ;; The company succeeds regardless of whether it innovates or adapts. ;; Without innovation, the company will achieve success in the market changes. | B
+m 26 | Many people believe that learning a second language can improve job prospects. | It is believed that knowing a second language can help with employment. ;; Learning a second language does not have any effect on job prospects. ;; Many people think that job prospects are not influenced by language skills. ;; Job prospects are better for individuals who do not learn a second language. | A
+> Choose the sentence that is made from the given cues.
+m 27 | if / I / know / about the meeting / I / attend / it | If I had known about the meeting, I would attend it. ;; If I knew about the meeting, I would attend it. ;; If I knew about the meeting, I would have attended it. ;; If I will know about the meeting, I will attend it. | B
+m 28 | she / be / so tired / she / fall asleep / during / lecture | She was so tired that she fell asleep during the lecture. ;; Because tired, she has fallen asleep during lecture. ;; Being so tired, she will fall asleep during a lecture. ;; She fell asleep because she tired in the lecture. | A
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt8-q29.jpg
+m 29 | What does the sign say? | Don't make noise. ;; Don't play inside. ;; Bring a loudspeaker. ;; Take your own radio. . | A
+@img assets/thcs/v10/pt8-q30.jpg
+m 30 | What does the notice say? | Do not use the stairs. ;; Use the handrail for safety. ;; Stairs are closed for repair. ;; Running on the stairs is allowed. | B
+## Phần 8 · Đọc hiểu
+Choosing the right career path can be a challenging decision, but it's important to find a job that suits your skills, interests, and values. When considering different career options, it's helpful to compare and contrast the various possibilities. For example, if you enjoy working with people, a career in sales or customer service might be a good fit. These types of jobs often involve interacting with clients or customers on a daily basis. In contrast, if you prefer working independently, a career in research or computer programming might be more appealing, as these roles tend to involve more solitary work. Another factor to consider is your interest in the subject matter. Some people thrive in creative fields like art or fashion design, while others are drawn to more analytical domains such as finance or engineering. It's important to choose a career that aligns with your passions and allows you to utilize your strengths. Additionally, the working environment can play a significant role in job satisfaction. Some individuals prefer the fast-paced, high-energy atmosphere of a bustling office, while others may prefer the more relaxed setting of a small, independent business. Reflecting on your preferred work style can help you determine the best fit. Ultimately, the key to a fulfilling career is finding a job that balances your skills, interests, and values. By carefully comparing your options, you can make an informed decision that sets you up for long-term success and satisfaction.
+> Read the passage and choose the correct answer to each question.
+m 31 | What is the main idea of the reading passage? | Choosing the right career path can be challenging. ;; It's important to find a job that suits your skills, interests, and values. ;; Comparing different career options can be helpful. ;; The key to a fulfilling career is finding a job that suits you. | B
+m 32 | According to the passage, if you enjoy working independently, which of the following careers might be a good fit? | Sales ;; Customer service ;; Research ;; Art | C
+m 33 | A synonym for "thrive" used in the passage might be ________. | pursue ;; prefer ;; utilise ;; succeed | D
+m 34 | The passage suggests that when considering different career options, it's important to ________. | focus solely on your skills ;; disregard your personal values ;; choose a career that is the most profitable ;; balance your skills, interests, and values | D
+m 35 | The word "bustling" in the passage is OPPOSITE in meaning to ________. | unimportant ;; inactive ;; immature ;; disbelieving | B
+m 36 | Which of the following statements is NOT true, according to the passage? | Some people prefer the fast-paced, high-energy atmosphere of a bustling office. ;; Choosing a career that aligns with your passions can lead to long-term satisfaction. ;; Careers in research or computer programming involve more interaction with people. ;; Carefully comparing your options can help you make an informed decision about your career. | C
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Viet Nam is home to a variety of ethnic groups, each contributing to the country's vibrant culture and traditions. (37) ________, the majority are the Kinh, who mainly inhabit urban areas and engage in agriculture and trade. (38) ________. They keep unique customs, languages, and ways of life. These communities celebrate special festivals, (39) ________. Traditional crafts, music, and dance are important for their cultural identity. Many ethnic groups work hard to preserve their heritage, even as modernization changes their lives. (40) ________. Efforts are being made to promote cultural preservation and support sustainable livelihoods, ensuring that Viet Nam's diverse traditions continue for future generations.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | They face challenges related to economic development and social integration ;; In contrast, minority groups like the Tay, Hmong, and Dao often live in the mountains ;; With 54 recognised ethnic communities ;; such as the Hmong New Year and the Tay's rice planting festival | C
+m 38 | Blank (38) | They face challenges related to economic development and social integration ;; In contrast, minority groups like the Tay, Hmong, and Dao often live in the mountains ;; With 54 recognised ethnic communities ;; such as the Hmong New Year and the Tay's rice planting festival | B
+m 39 | Blank (39) | They face challenges related to economic development and social integration ;; In contrast, minority groups like the Tay, Hmong, and Dao often live in the mountains ;; With 54 recognised ethnic communities ;; such as the Hmong New Year and the Tay's rice planting festival | D
+m 40 | Blank (40) | They face challenges related to economic development and social integration ;; In contrast, minority groups like the Tay, Hmong, and Dao often live in the mountains ;; With 54 recognised ethnic communities ;; such as the Hmong New Year and the Tay's rice planting festival | A
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 9 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | pre{{s}}ent ;; ob{{s}}erve ;; re{{s}}ident ;; de{{s}}cribe | D
+m 2 | Which word is pronounced differently? | exch{{a}}nge ;; expl{{a}}nation ;; sep{{a}}rate ;; priv{{a}}te | A
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | software ;; career ;; police ;; delay | A
+m 4 | Which word has a different stress pattern? | distraction ;; counsellor ;; tourism ;; immigrant | A
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | The Lunar New Year is the most important holiday; it is marked by family , traditional food, and fireworks. | gatherings ;; grouping ;; collections ;; crowding | A
+m 6 | Fish sauce, a key ingredient in Vietnamese cooking, ________ a unique taste to many dishes. | serves ;; collects ;; adds ;; combines | C
+m 7 | The teacher's words of ________ really encouraged me to believe in myself and try again. | motivate ;; motivation ;; motivating ;; motivational | B
+m 8 | Mai: "I failed the English speaking contest yesterday." Nam: "" | Don't give up, you'll do better next time. ;; Maybe you had to practise more before joining again. ;; I think your debate teacher will encourage you. ;; That's why you shouldn't join it. | A
+m 9 | Despite many obstacles, Minh never ________ his dream of studying abroad. | took away ;; gave up ;; turned off ;; broke out | B
+m 10 | Can you show me how ________ my time better when exams are coming soon? | to manage ;; to managing ;; managing ;; manage | A
+m 11 | The Trung Sisters are worshipped for ________ the country from foreign invaders. | defending ;; improving ;; widening ;; preserving | A
+m 12 | Hoa studied ________ she raised her average score remarkably. | so her final test that hard ;; so hard that for her final test ;; her final test so that hard ;; so hard for her final test that | D
+## Phần 3 · Thông báo
+JOIN THE SUMMER ENGLISH CLUB IN DA NANG!
+Looking for a fun and (13) ________ way to improve your English this summer? Join the Summer English Club (14) ________ the Youth Center, 45 Bach Dang Street, Da Nang! You'll learn with friendly, experienced teachers and make new friends from different schools. The club offers (15) ________ games, songs, and speaking activities that help you use English with confidence. Students will also join outdoor projects like beach clean-ups and teamwork
+(16) ________ to practise English in real life. Bonus: Free T-shirt and Certificate of Participation for all members! → For details or registration, please contact 1900 7666 or visit our Facebook page. Join us for fun trips, English challenges, and exciting cultural exchange activities every weekend!
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | effective ;; convenient ;; colorful ;; affective | A
+m 14 | Blank (14) | on ;; at ;; out ;; from | B
+m 15 | Blank (15) | much ;; many ;; lot of ;; few | B
+m 16 | Blank (16) | struggles ;; attempts ;; rescues ;; challenges | D
+## Phần 4 · Sắp xếp câu thành đoạn văn
+(17) ________ It helps reduce traffic jams and keeps the air clean in big cities. (18) ________ Because of these reasons, it has become a popular choice among office workers in many modern countries.
+m 17 | Choose the TOPIC SENTENCE that can BEGIN the text most appropriately. | Cycling to work is good for both people and the environment around them. ;; Air pollution is one of the most serious problems in modern cities. ;; Driving private cars every day causes noise and pollution in many places. ;; Public transport is sometimes crowded and uncomfortable for city commuters. | A
+m 18 | Put the sentences (a – c) in the correct order, then fill in the blank to make a logical text.\na. It helps strengthen the heart, improve fitness, reduce stress, and keep their body in good shape.\nb. This activity also improves people's health and fitness by giving them daily physical exercise.\nc. It doesn't produce any smoke or noise, which helps protect the environment and make cities greener. | a - b - c ;; b - a - c ;; c - b - a ;; a - c - b | C
+## Phần 5 · Đọc điền từ
+In today's busy world, people often forget how powerful kindness can be. A simple smile, a helping hand, or a few kind words (19) ________. Kindness spreads from one person to another, inspiring more people to act with love and care. Being kind doesn't cost anything, (20) ________ it brings happiness to both the giver and the receiver. One small act of kindness can create a chain of positive actions that brighten many lives. Kindness can appear in many forms. Students can help classmates with homework, share school materials, or support friends (21) ________. When people show care and understanding, they create a warm and positive environment. Moreover, kindness helps build trust and strong (22) ________ between individuals. Even small actions, like picking up litter or (23) ________ cross the street, can make a community better. If everyone tried to be a little kinder every day, the world (24) ________ become a friendlier and more peaceful place. Kindness may be simple, but its impact lasts a lifetime.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | can change someone's day ;; should change a day for someone ;; someone could change their day ;; can someone's day change | A
+m 20 | Blank (20) | or ;; yet ;; so ;; as | B
+m 21 | Blank (21) | whose unhappiness feel ;; that unhappiness feels ;; who feel unhappy ;; for which they feel unhappy | C
+m 22 | Blank (22) | communications ;; association ;; dependence ;; relationships | D
+m 23 | Blank (23) | helping an elderly person ;; an elderly person helping ;; to help an elderly person ;; an elderly person to help | A
+m 24 | Blank (24) | will ;; would ;; may ;; can | B
+## Phần 6 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt9-q25.jpg
+m 25 | What does the notice say? | An exam is happening in the room and people should not make noise. ;; Students are preparing for an exam and teachers may go inside quietly. ;; The exam has already finished and people can enter the classroom freely. ;; The classroom is empty and everyone can go out of the classroom freely. | A
+@img assets/thcs/v10/pt9-q26.jpg
+m 26 | What does the message say? | Anna is asking David to tell the group that she will work on her slides tonight from home. ;; Anna is advising David to tell the group that she will be absent from school today. ;; Anna is inviting David to work with her on their slides so that everyone can take a rest. ;; Anna is telling David to tell the group that he should finish her slides for her before tomorrow. | A
+## Phần 7 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is made from the given cues.
+m 27 | He / be / responsible / prepare / report / findings / recent survey. | He is responsible for preparing a report about the findings of the recent survey. ;; He is responsible to prepare a report of findings from a recent survey. ;; He is responsible about preparing a report about the findings of recent survey. ;; He is responsible in preparing the report about the findings of the recent survey. | A
+m 28 | Since / company / start / new / training program, / employees / show / great improvement / productivity / and / teamwork. | Since company started a new training program, the employees are showing great improvements in the productivity and teamwork. ;; Since company starts new training program, employees have shown great improvement in productivity and teamwork. ;; Since the company started the new training program, the employees have shown great improvement in productivity and teamwork. ;; Since the company starts the new training program, employees show greatly improvement in productivity and teamwork. | C
+> Choose the sentence that is closest in meaning to the original sentence.
+m 29 | I used to play football with my classmates every afternoon after school. | I often played football with my classmates every afternoon after school. ;; I am used to playing football with my classmates every afternoon. ;; I was playing football with my classmates every afternoon after school. ;; I didn't play football with my classmates every afternoon after school. | A
+m 30 | The movie was so boring that many people left the cinema before it ended. | The movie was interesting, so many people didn't leave the cinema until it ended. ;; The movie was too boring, but people stayed in the cinema until it ended. ;; The movie was very boring, so many people left the cinema before it ended. ;; The movie was too exciting, yet people left the cinema before it ended. | C
+## Phần 8 · Đọc hiểu
+Nature has always been one of the greatest teachers of humanity. Every tree, river, and mountain tells a story if we take the time to listen. Animals cooperate to survive, plants adapt to harsh conditions, and even the smallest insect plays an important role in maintaining balance. Humans often see themselves as separate from nature, but the truth is that we are deeply connected to it. When nature suffers, we suffer too. Scientists have recently discovered how forests communicate. Through underground networks of roots and fungi, trees share nutrients and warnings. An older tree can help a younger one grow, just as a mentor guides a student. This hidden system shows us the power of cooperation and kindness - values that modern society often forgets. Unfortunately, human activities like deforestation, pollution, and overconsumption are destroying this harmony. We cut down forests for profit and pollute the air we breathe. But it's not too late to change. Each positive step we take, no matter how small, can help restore the balance between people and the planet. By protecting nature, we also protect ourselves. Learning from nature's wisdom means living simply, sharing resources fairly, and respecting all living things. If we truly listen to the Earth, we will realize it has been teaching us compassion and balance all along.
+> Read the passage and choose the correct answer to each question.
+m 31 | What does the passage say nature can teach us? | It teaches us ways to earn more money. ;; It teaches us that humans are more powerful. ;; It teaches us how to control the planet. ;; It can teach us lessons about life and balance. | D
+m 32 | According to the passage, what do animals and plants show us? | The process of growing faster and stronger ;; The importance of cooperation and adaptation ;; The danger of changing the environment ;; The need to fight for survival and power | B
+m 33 | What have scientists recently discovered about forests? | Forests can stop pollution caused by humans. ;; Trees grow faster when they are far apart. ;; Trees can share nutrients and warnings underground. ;; Forests survive only when people protect them. | C
+m 34 | What does the hidden system of trees demonstrate to us? | The value of cooperation and kindness ;; The secret of fast and strong growth ;; The danger of modern technology ;; The way to become rich and successful | A
+m 35 | According to the passage, the word "harmony" is CLOSEST in meaning to _. | sadness and confusion ;; destruction and loss ;; control and success ;; peace and balance | D
+m 36 | According to the passage, the phrase "adapt to" is OPPOSITE in meaning to | struggle against change ;; survive in new conditions ;; learn from the environment ;; adjust to difficult situations | A
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Learning a new language can be exciting but also challenging. Everyone has (37) ________. People learn languages for work, travel, or simply to understand other cultures. When studying a new language, it's important to listen and speak as much as possible. In the past, students often learned only from textbooks. Today, technology offers many new ways to practice. Many use online apps, videos, and language exchange websites. These tools allow learners to (38) ________. Practising with native speakers, even for a few minutes a day, can greatly improve confidence and fluency. However, language learning takes time and patience. (39) ________. Making mistakes is a natural part of learning, and students shouldn't be afraid of them. Setting small goals each week can help learners stay motivated and see steady progress. Finally, learning a new language opens many doors. (40) ________. It helps us connect with people from around the world and see life from new perspectives.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | It can help people travel easily and find better jobs ;; hear native speakers, repeat words, and improve pronunciation ;; It's not something that happens overnight ;; their own reason for studying a foreign language | D
+m 38 | Blank (38) | It can help people travel easily and find better jobs ;; hear native speakers, repeat words, and improve pronunciation ;; It's not something that happens overnight ;; their own reason for studying a foreign language | B
+m 39 | Blank (39) | It can help people travel easily and find better jobs ;; hear native speakers, repeat words, and improve pronunciation ;; It's not something that happens overnight ;; their own reason for studying a foreign language | C
+m 40 | Blank (40) | It can help people travel easily and find better jobs ;; hear native speakers, repeat words, and improve pronunciation ;; It's not something that happens overnight ;; their own reason for studying a foreign language | A
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 10 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | pr{{i}}cey ;; deadl{{i}}ne ;; bas{{i}}c ;; var{{i}}ety | C
+m 2 | Which word is pronounced differently? | i{{tch}}y ;; {{ch}}ance ;; te{{ch}}nique ;; tou{{ch}} | C
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | remarkable ;; fascinating ;; fertiliser ;; popularly | A
+m 4 | Which word has a different stress pattern? | pottery ;; annual ;; memorise ;; concentric | D
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | Recently, many schools ________ online learning platforms to make lessons more flexible. | introduce ;; have introduced ;; introduced ;; introduces | B
+m 6 | Nam: "Some people still think girls shouldn't play sports." Mary: "________" | That's an outdated idea - everyone has the same chance. ;; Maybe you should play sports with him. ;; Who's your favourite female athlete by the way? ;; Well, that's not true - sports are not for girls. | A
+m 7 | The tour ________ a cooking class where you can learn basic Thai cuisine. | includes ;; consists ;; relates ;; affects | A
+m 8 | My brother decided ________ a gap year before going to university. | take ;; taking ;; to take ;; took | C
+m 9 | Drinking more water can help ________ tiredness during the day. | save ;; reduce ;; cure ;; shorten | B
+m 10 | The ________ you spend learning from mistakes, the ________ you become. | most time - wiser ;; more time - wiser ;; most time - more wiser ;; more time - more wise | B
+m 11 | The Amazon rainforest, the largest tropical rainforest in the world, ________ 20% of the world's oxygen. | causes ;; produces ;; exists ;; constructs | B
+m 12 | TripAdvisor reviewers advised that travellers should ________ out Phong Nha Cave while in central Viet Nam. | set ;; get ;; check ;; go | C
+## Phần 3 · Đọc điền từ
+VACCINATION NOTICE
+Dear Parents and Residents, The Ward Health Centre informs you of a measles-rubella vaccination session for children to help (13) ________ disease and protect community health. The vaccination will take place on Sunday, 24 November, from 7:30 a.m. to 4:30 p.m. (14) ________ the Ward Health Centre, 12 Nguyen Trai Street. The vaccine is for children aged 1-14. Please bring your child's health book or vaccination (15) ________. Children should have a light meal before attending. If your child has a fever, allergy, or medical condition, inform the staff before vaccination. A parent or guardian must (16) ________ each child. This service is free of charge for all eligible children. Please arrive on time to avoid long waiting lines.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | prevent ;; avoid ;; defend ;; destroy | A
+m 14 | Blank (14) | on ;; at ;; over ;; out | B
+m 15 | Blank (15) | record ;; calendar ;; diary ;; notebook | A
+m 16 | Blank (16) | participate ;; cooperate ;; associate ;; accompany | D
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Reading books brings many valuable rewards to people of all ages. (17) ________ It does this by giving them more chances to see new words and learn how to use them correctly when they read. (18) ________
+m 17 | Put the sentences (a - c) in the correct order, then fill in the blank to make a logical and coherent text.\na. They introduce readers to new ideas and different cultures around the world.\nb. Besides, this habit helps people to develop their language skills.\nc. Reading every day can reduce stress and make people feel calmer. | a - b - c ;; b - a - c ;; a - c - b ;; c - a - b | C
+m 18 | Choose the sentence that can END the text most appropriately. | As a result, reading continues to be an essential part of our modern lives. ;; In conclusion, libraries today are modern places where people enjoy spending time. ;; In sum, many people prefer reading books at home to at the library. ;; All in all, the reading habit is becoming more and more popular among young readers. | A
+## Phần 5 · Đọc điền từ
+Group projects at school help students learn teamwork and communication. Each member (19) ________, respect others, and finish their part on time. When one person doesn't complete their work, it (20) ________ the whole result and teaches everyone about responsibility. Working together also teaches students how to listen to others' opinions carefully. (21) ________, they develop problem-solving skills, creativity, and confidence. Sometimes, disagreements happen during group work, but they (22) ________ through open discussion and understanding. This experience helps students become more flexible and open-minded when facing different ideas. Teachers should guide and support students during the project instead of doing everything for them. Students have to take responsibility for their tasks and learn to (23) ________. Doing group projects prepares them for real-life teamwork in the future. When students cooperate, they not only achieve good results (24) ________ learn valuable lessons about respect and friendship. As a result, group projects play an important role in shaping students into responsible and supportive members of society.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | has to share ideas ;; has their ideas share ;; to have to share their ideas ;; having their ideas shared | A
+m 20 | Blank (20) | creates ;; adjusts ;; affects ;; assesses | C
+m 21 | Blank (21) | Nevertheless ;; However ;; Moreover ;; Otherwise | C
+m 22 | Blank (22) | can solve ;; can be solving ;; can solving ;; can be solved | D
+m 23 | Blank (23) | properly time managing ;; time manages properly ;; properly managing time ;; manage time properly | D
+m 24 | Blank (24) | but also ;; as well ;; but for ;; such as | A
+## Phần 6 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt10-q25.jpg
+m 25 | What does the notice say? | The area has strong electricity, so people must not enter. ;; The area is dangerous if people do not walk through carefully. ;; The area is in danger unless people are allowed to stay away. ;; The area has strong power, so people cannot stay away freely. | A
+@img assets/thcs/v10/pt10-q26.jpg
+m 26 | What does the message say? | The coach is asking Tom to tell everyone the match will be on Saturday. ;; The coach is telling Tom to inform the team that the match will be on Sunday. ;; The coach is informing everyone that the football match will be postponed until this weekend. ;; The coach is reminding Tom to tell the players to get together on the pitch on Sunday | B
+## Phần 7 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is made from the given cues.
+m 27 | I / be / proud / represent / my / school / participate / international competition. | I am proud for representing my school to participating in the international competition. ;; I am proud to representing my school participating in an international competition. ;; I am proud of representing my school to participate in the international competition. ;; I am proud to representing my school participating in an international competition | C
+m 28 | although / it / rain / heavily / during / night, / team / manage / complete / project / before / deadline. | Although it rains heavily during night, the team manage complete project before the deadline. ;; Although it rained heavily during the night, the team managed to complete the project before the deadline. ;; Although it was raining heavily during night, team managed to completing project before the deadline. ;; Although it rained heavily during night, the team was managed to complete the project before the deadline. | B
+> Choose the sentence that is closest in meaning to the original sentence.
+m 29 | Why don't we take the bus instead of walking to the park? | We should take the bus instead of walking to the park. ;; We must take the bus after walking to the park. ;; We might walk to the park instead of taking the bus. ;; Let's not take the bus but walk to the park. | A
+m 30 | The children asked their teacher if they could go outside during the break time. | "Can we go outside during the break time?" the children asked their teacher. ;; "Should we go outside before the break time?" the children asked their teacher. ;; "Will we go outside after the break time?" the children asked their teacher. ;; "Do we have to go outside during the break time?" the children asked their teacher. | A
+## Phần 8 · Đọc hiểu
+Technology has become an essential part of modern teenage life. Smartphones and laptops are more than just tools - they are companions that teenagers carry with them every day. With a simple tap, young people can communicate, learn, and share their ideas with the world. Technology gives them the chance to explore new hobbies, create their own content, and discover who they want to become. It also makes learning more flexible and interesting through online classes, interactive apps, and creative educational videos that encourage curiosity. Beyond entertainment and knowledge, technology influences how teenagers view themselves and the people around them. Social media allows them to meet others who share the same interests or experiences, helping them feel supported and less alone. A friendly message or a positive comment can lift someone's mood and build meaningful connections across different countries and cultures. Technology shows that distance does not have to be a barrier. However, there are also challenges. Constant notifications can interrupt studying or reduce sleep time. Online comparisons may lead to anxiety or insecurity when teenagers feel pressured to look or act perfectly. Communication through screens can sometimes cause misunderstandings. Even so, when used wisely, technology remains a powerful tool for learning, creativity, and connection. It helps teenagers grow and build a future filled with exciting possibilities.
+> Read the passage and choose the correct answer to each question.
+m 31 | According to the passage, the word "companions" is OPPOSITE in meaning to | supporters ;; partners ;; friends ;; enemies | D
+m 32 | What is the main idea of the passage? | Technology supports teenage life but also brings challenges. ;; Technology only causes problems for teenagers today. ;; Teenagers use technology mainly for entertainment. ;; Social media makes young people more competitive in school. | A
+m 33 | What does the passage say about social media? | It helps teenagers connect with others who share similar interests. ;; It always causes stress and insecurity for teenagers. ;; It makes learning less interesting and less creative. ;; It is only useful for communicating with family members. | A
+m 34 | Which of the following is TRUE, according to the passage? | Technology has no effect on how teenagers understand themselves. ;; Teenagers rarely use technology for learning. ;; Technology can both support and distract teenagers. ;; Online communication never leads to misunderstandings. | C
+m 35 | Why does the passage mention online pressure? | To show that technology encourages teenagers to exercise more with their friends. ;; To show that social media may help teenagers focus on studying when they compare with their friends. ;; To show that technology may cause stress when teens compare themselves to others. ;; To show that teenagers do not enjoy using technology when they are compared with others. | C
+m 36 | According to the passage, the word "Constant" is CLOSEST in meaning to _ | occasional ;; frequent ;; sudden ;; necessary | B
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Many people decide to volunteer because they hope to improve the world around them. Volunteering means offering your time and effort to support others. You do it without expecting any kind of payment in return. (37) ________. People volunteer at hospitals, schools, animal shelters, or community centres. Each small action can make a big difference. Volunteering also helps create a stronger and more caring community. Many young people volunteer to gain new experiences and learn useful skills. (38) ________, they discover what teamwork and empathy really mean. Helping others also brings a sense of purpose and happiness. Sometimes, volunteers face challenges such as lack of time or resources. But what matters most is their willingness to continue and stay positive. (39) ________. Their efforts can inspire others to join. Volunteering is not only about helping people, but also about becoming a better version of yourself. (40) ________. This positive impact can spread widely and encourage more people to contribute to society.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | By working together with others ;; It shows kindness, responsibility, and love for the community ;; When people see good examples ;; Volunteering is about both giving and growing | B
+m 38 | Blank (38) | By working together with others ;; It shows kindness, responsibility, and love for the community ;; When people see good examples ;; Volunteering is about both giving and growing | A
+m 39 | Blank (39) | By working together with others ;; It shows kindness, responsibility, and love for the community ;; When people see good examples ;; Volunteering is about both giving and growing | C
+m 40 | Blank (40) | By working together with others ;; It shows kindness, responsibility, and love for the community ;; When people see good examples ;; Volunteering is about both giving and growing | D
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 11 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | r{{u}}bber ;; s{{u}}ck ;; camp{{u}}s ;; struct{{u}}re | C
+m 2 | Which word is pronounced differently? | w{{ei}}ght ;; l{{ei}}sure ;; n{{ei}}ghbour ;; r{{ei}}ndeer | B
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | delivery ;; amenity ;; optimistic ;; experience | C
+m 4 | Which word has a different stress pattern? | performance ;; handicraft ;; firefighter ;; privacy | A
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | The busy streets of Ho Chi Minh City offer a(n) ________ of flavours, from delicious street food to international cuisine, making it a paradise for foodies. | extent ;; shortage ;; variety ;; amount | C
+m 6 | Huy: "I feel like I can't handle all the homework this week." Linh: "________" | You should take one step at a time; it'll feel easier. ;; Just skip everything and rest all week and it was fine. ;; Put your homework back and think of lying on the beach. ;; You'll probably fail anyway so no need to put any effort. | A
+m 7 | Before using your new phone, remember to ________ all your important data. | back up ;; send off ;; lock down ;; put away | A
+m 8 | While I ________ through the park yesterday morning, my phone suddenly rang loudly. | jogged ;; was jogging ;; have jogged ;; jogging | B
+m 9 | The ________ you speak, the ________ you earn from others. | much honest - more trusting ;; much honestly - more trust ;; more honest - much trusted ;; more honestly - more trust | D
+m 10 | She has become somewhat addicted ________ online shopping, buying things she didn't really need. | with ;; at ;; to ;; on | C
+m 11 | The teacher advised that everyone ________ careful when sharing personal information online. | is ;; be ;; was ;; being | B
+m 12 | Phu Quoc ____ sandy beaches, clear blue waters, and beautiful coral reefs. | expresses ;; boasts ;; admires ;; delivers | B
+## Phần 3 · Thông báo
+JOIN THE HOI AN LANTERN-MAKING WORKSHOP!
+You and your friends are invited to join a Lantern-Making Workshop at Riverside Cultural House, Hoi An. Discover the charm of the ancient town and make your own colourful lanterns - (13) ________ symbol of luck and happiness in the Mid-Autumn Festival. The event will be held (14) ________ the first Monday of September. This special workshop is a great chance for students to experience traditional Vietnamese culture. Participants will work in small groups to (15) ________ lanterns using bamboo, silk, and natural colours. Friendly volunteers will be available to guide and support you throughout the process. You can choose your favourite shapes and patterns to make your lantern unique and creative. You'll learn from (16) ________ local artisans and hear many fascinating stories about Hoi An's lantern tradition. There will be lots of fun, including a mini parade and photo spot. For more details, contact
+1900 7666 or visit our website hoianheritage.com.
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | a ;; some ;; Ø ;; any | A
+m 14 | Blank (14) | in ;; at ;; on ;; by | C
+m 15 | Blank (15) | decorate ;; imagine ;; captivate ;; picture | A
+m 16 | Blank (16) | significant ;; beneficial ;; experienced ;; well-prepared | C
+## Phần 4 · Sắp xếp câu thành đoạn văn
+(17) ________ It gives students more freedom to manage their study time and place. (18) ________ Because of these advantages, more and more people are turning to this modern way of education in today's world.
+m 17 | Choose the TOPIC SENTENCE that can BEGIN the text most appropriately. | Online learning brings many useful advantages to students everywhere. ;; Many learners still prefer studying at school with teachers and classmates. ;; Teachers sometimes find it hard to control students during online lessons. ;; Using computers for a long time can cause eye strain and tiredness. | A
+m 18 | Put the sentences (a – c) in the correct order, then fill in the blank to make a logical text.\na. They can attend classes anywhere without needing to travel long distances to school.\nb. Such flexibility makes learning more comfortable, enjoyable, and convenient for every learner.\nc. This method also allows them to review lessons carefully whenever they have free time. | a - b - c ;; b - a - c ;; c - a - b ;; a - c - b | D
+## Phần 5 · Đọc điền từ
+Friendship has changed a lot because of technology. Many teenagers now keep in touch through messages, video calls, and social media. This brings several advantages. (19) ________ is convenient, helps students relax after studying, and makes them feel less lonely. It also (20) ________ friends to maintain contact even when they live far apart. However, online friendships also have limitations. Virtual communication cannot replace real face-to-face interaction. Real conversations allow people to share emotions more naturally and honestly, helping them understand each other better and build stronger relationships. In addition, people sometimes share too much personal information online, (21) ________ like misunderstandings or privacy risks. Good friends (22) ________ one another during difficulties, offering comfort, support, and encouragement. Therefore, teenagers (23) ________ learn to balance both online and offline friendships to avoid isolation. Parents can also help by teaching them how to use social media wisely (24) ________ protect their safety. True friendship is not just about likes or messages - it is about trust, care, and being there for each other in real life.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | Staying connected online ;; Online staying connected ;; Connecting to staying online ;; Staying online to connect | A
+m 20 | Blank (20) | lets ;; allows ;; suggests ;; makes | B
+m 21 | Blank (21) | which problems result in ;; in which problems result ;; which results in problems ;; in which resulting problems | C
+m 22 | Blank (22) | deal with ;; let down ;; come across ;; stand by | D
+m 23 | Blank (23) | should ;; would ;; can't ;; mustn't | A
+m 24 | Blank (24) | for fear of ;; in case of ;; in order to ;; in contrast | C
+## Phần 6 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt11-q25.jpg
+m 25 | What does the notice say? | The bus service has stopped. ;; Buses now stop on another street. ;; The bus stop will be repaired soon. ;; Passengers can wait on the street. | B
+@img assets/thcs/v10/pt11-q26.jpg
+m 26 | What does the message say? | Alice is asking Kate to keep her notebook for her if she finds it in the library. ;; Alice is reminding Kate to return her notebook to the librarian the next day. ;; Alice is asking Kate to leave her notebook on the table near the window. ;; Alice wants Kate to give her notebook to the teacher before class tomorrow. | A
+## Phần 7 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is made from the given cues.
+m 27 | My teacher advised / me / concentrate / main ideas / instead of / every single word. | My teacher advised me to concentrate on the main ideas instead of every single word. ;; My teacher advised me concentrate on main ideas instead of every single word. ;; My teacher advised me to concentrate in the main ideas instead of every single word. ;; My teacher advised to me concentrate on the main ideas instead of every single word. | A
+m 28 | The student / who / fail / submit / assignment / on time / have to / meet / teacher / explain / reason. | The student who fails submitting the assignment on time have to meet the teacher to explain reason. ;; The student who fail submit assignment on time have to meet teacher explain reason. ;; The student who fail to submitting the assignment on time has to meets the teacher to explain the reason. ;; The student who fails to submit the assignment on time has to meet the teacher to explain the reason. | D
+> Choose the sentence that is closest in meaning to the original sentence.
+m 29 | Speaking English fluently is more challenging than understanding its basic grammar rules. | It is harder to speak English fluently than to understand its basic grammar rules. ;; It is easier to speak English fluently than to understand its basic grammar rules. ;; Speaking English fluently is not as hard as understanding its basic grammar rules. ;; Speaking English fluently is as easy as understanding its basic grammar rules. | A
+m 30 | You should check your answers carefully before you submit the final examination paper. | You are required to check your answers carefully while submitting the final examination paper. ;; You must check your answers carefully after you submit the final examination paper. ;; It's necessary for you to check your answers carefully before submitting the final examination paper. ;; It's optional for you to check your answers carefully before submitting the final examination paper. | C
+## Phần 8 · Đọc hiểu
+Being a teenager is like standing at the edge of two worlds - one called childhood and the other called adulthood. It's a time full of chaos, creativity, confusion, and dreams. Teens live in a digital age where everything happens at lightning speed. One moment they're laughing with friends online, and the next they're questioning who they really are. It's thrilling and terrifying at the same time. Teen life is not just about school or social media. It's about finding your voice in a world that often tells you what to be. It's when music speaks louder than words, when friendships shape who you become, and when late-night thoughts turn into big dreams about the future. Sure, there are struggles - pressure, insecurity, and expectations - but there's also incredible potential. Every challenge they face becomes a chance to grow stronger, braver, and more true to themselves. Teens have the power to change the world because they dare to imagine it differently. They question what's unfair, stand up for what's right, and remind everyone that the future isn't something far away - it's happening now, through their energy and ideas. Being a teen isn't easy, but it's a powerful chapter of becoming - a story still being written, one brave choice at a time.
+> Read the passage and choose the correct answer to each question.
+m 31 | What does the passage compare being a teenager to? | Running toward goals without fear ;; Living away from family and friends ;; Forgetting everything from the past ;; Being between two stages of life | D
+m 32 | According to the passage, what challenge do teens face in the digital age? | Feeling bored because nothing new happens online ;; Living in a world that changes very quickly ;; Having fewer opportunities to express their creativity ;; Losing interest in friendships due to lack of communication tools | B
+m 33 | What do teens usually search for, according to the passage? | Easy answers from adults and teachers ;; Rules that never change or challenge them ;; Their own voices and true identities ;; Ways to avoid feelings and emotions | C
+m 34 | Why does the author believe teens are powerful? | Because they don't care about fairness or truth. ;; Because they follow what others say without doubt. ;; Because they live quietly and avoid challenges. ;; Because they dare to imagine and change the world. | D
+m 35 | According to the passage, the word "potential" is CLOSEST in meaning to __ | doubt and failure ;; fear and worry ;; risk and weakness ;; ability and strength | D
+m 36 | According to the passage, the phrase "stand up for" is OPPOSITE in meaning to ________. | protect others with courage ;; believe in truth and justice ;; ignore what is right and fair ;; fight against what is wrong | C
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Exercise plays a vital role in keeping us healthy. Regular exercise helps (37) ________, and improve sleep quality. Even a few minutes of light exercise can help your body feel better. Many people find it hard to stay active because of busy schedules. (38) ________. But there are easy ways to include movement in daily life – taking the stairs, stretching at work, or walking after dinner. Exercising with friends can also be more fun and motivating. Having a workout partner makes exercising feel less tiring and more enjoyable. (39) ________ teamwork and friendship. It helps people stay committed to their fitness goals and enjoy spending time together. Sharing progress and celebrating small achievements can make the journey even more enjoyable. Finally, the most important thing is consistency. Without regular practice, results will not last and motivation can quickly fade. (40) ________. A little effort every day can lead to a much healthier and happier life.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | They may spend hours sitting in front of screens ;; reduce stress, build stronger muscles ;; Doing physical activity together builds ;; What matters most is to make exercise a daily habit | B
+m 38 | Blank (38) | They may spend hours sitting in front of screens ;; reduce stress, build stronger muscles ;; Doing physical activity together builds ;; What matters most is to make exercise a daily habit | A
+m 39 | Blank (39) | They may spend hours sitting in front of screens ;; reduce stress, build stronger muscles ;; Doing physical activity together builds ;; What matters most is to make exercise a daily habit | C
+m 40 | Blank (40) | They may spend hours sitting in front of screens ;; reduce stress, build stronger muscles ;; Doing physical activity together builds ;; What matters most is to make exercise a daily habit | D
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 12 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | d{{e}}lete ;; d{{e}}feat ;; d{{e}}cide ;; d{{e}}legate | D
+m 2 | Which word is pronounced differently? | group{{ed}} ;; increas{{ed}} ;; relax{{ed}} ;; struggl{{ed}} | D
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | promotion ;; politics ;; continent ;; usefulness | A
+m 4 | Which word has a different stress pattern? | regulatory ;; electricity ;; conversational ;; creativity | A
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | Anna always checks online reviews before buying anything, ________ she doesn't waste her money on poor-quality products. | because of ;; although ;; so that ;; unless | C
+m 6 | After three weeks ________ the ship, they finally reached the coast of South America. | at ;; in ;; over ;; on | D
+m 7 | To get promoted in this company, you need to work really ________ to show your dedication. | more harder ;; hardly ever ;; more hardly ;; much harder | D
+m 8 | The doctor ________ clinic is located near the shopping mall is famous for treating rare skin conditions. | who ;; which ;; whose ;; whom | C
+m 9 | This board game takes a lot ____ to finish than the one we played last weekend. | longest ;; as long ;; long enough ;; longer | D
+m 10 | Good learners often make a plan to ________ difficult tasks and stay on track. | deal with ;; catch up ;; take off ;; come over | A
+m 11 | Do you _____ helping with cleaning the campsite before we leave the park? | want ;; mind ;; have ;; need | B
+m 12 | Alice is surprised by An's decision. Alice: "You want to become a doctor? Really?" An: "________" | No, I just went to the hospital once. ;; Yes, it's been my dream for a long time. ;; Doctors always have a lot of work. ;; Maybe you can be a doctor too. | B
+## Phần 3 · Thông báo
+SCHOOL LOGO DESIGN CONTEST Dear all students, We are excited to launch a School Logo Design Contest for all students! This is the chance to show your creativity and school pride by designing a new logo for our school. All submitted designs will be posted (13) ________ the school's official fan page. The winning logo will be chosen based on two (14) ________: the judges' scores and the number of votes from school members. The contest (15) ________ next week, and more details will be shared in your classes. We look forward to your creative ideas. Let's design (16) ________ great together!
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | at ;; on ;; in ;; through | B
+m 14 | Blank (14) | factors ;; items ;; ideas ;; functions | A
+m 15 | Blank (15) | will be started ;; will have started ;; has started ;; starts | D
+m 16 | Blank (16) | anything ;; some things ;; something ;; everything | C
+## Phần 4 · Sắp xếp câu thành đoạn văn
+(17) ________ People can join clean-up campaigns, plant trees, or collect books and clothes for poor students. These actions improve the local environment and support those in need. (18) ________
+m 17 | Choose the TOPIC SENTENCE that can BEGIN the text most appropriately. | Helping the community is a great way to make a positive difference. ;; Helping the community through clean-up events makes the streets look nicer. ;; Helping the community gives students a chance to do volunteer work. ;; Helping the community during disasters is the responsibility of the local authority. | A
+m 18 | Put the sentences (a - c) in the correct order, then fill in the blank to make a logical text.\na. Working together on these projects teaches people to care for others.\nb. This shared effort makes them feel proud of what they achieve.\nc. As a result, the whole community becomes stronger and more connected. | c - a - b ;; a - b - c ;; b - a - c ;; c - b - a | B
+## Phần 5 · Đọc điền từ
+In Kenya, mobile phones are not just for calling or texting - they are (19) ________ in the way people use money. A service called M-Pesa, introduced by Safaricom and Vodafone, allows users to (20) ________ money through text messages. This system is especially helpful for people who have never used traditional banking services. To use M-Pesa, customers have to go to (21) ________, who adds the cash to a virtual account on their phone. They can then send money (22) ________ SMS to any mobile number, even if the person uses a different network. The receiver must enter a PIN code and show ID to collect the cash. In rural areas, mobile banking is becoming more popular. (23) ________ are now paying wages directly to workers' phones. Some companies are even exploring ways to allow people to repay loans through this system. (24) ________, many other countries are beginning to adopt similar models. With low service fees, services like M-Pesa could completely change how families send money abroad.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | making a serious situation ;; taking a useful part ;; doing an essential act ;; playing an important role | D
+m 20 | Blank (20) | send and receive ;; give and take ;; bring and get ;; buy and sell | A
+m 21 | Blank (21) | an agent registration ;; a register-agent ;; a registered agent ;; an agent registering | C
+m 22 | Blank (22) | beside ;; via ;; under ;; without | B
+m 23 | Blank (23) | Employees ;; Employment ;; Employers ;; Employing | C
+m 24 | Blank (24) | As the use of mobile banking expands ;; Because expanding the use of mobile banking ;; In spite of the use of mobile banking expands ;; Since the expansion of using mobile banking | A
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | "I'm sorry I broke your headphones," I said to Sam. | I apologised to Sam for breaking his headphones. ;; I said to Sam that I was sorry I had broken my headphones. ;; Sam apologised to me for breaking my headphones. ;; I told Sam not to break my headphones. | A
+m 26 | Bus routes don't cover small towns well. | I hope bus routes covered small towns as well. ;; I wish public transport had been more available in small towns. ;; I wish public transport was more available in small towns. ;; I hope bus routes would cover small towns as well. | C
+> Choose the sentence that is made from the given cues.
+m 27 | tourists / interact / local craftsmen / they / learn / traditional / skills / and culture. | If tourists interact with local craftsmen, they have learnt more about traditional skills and culture. ;; If tourists interact with local craftsmen, they will learn more about traditional skills and culture. ;; If tourists have interacted with local craftsmen, they would learn more about traditional skills and culture. ;; Unless tourists interact with local craftsmen, they will learn more about traditional skills and culture. | B
+m 28 | some students / find / challenging / speak / front / large audience / school events. | Some students find it is challenging to speak front of a large audience during school events. ;; Some students find it challenging speaking in front of large audience during school events. ;; Some students find it challenging to speaking front the large audience on school events. ;; Some students find it challenging to speak in front of a large audience during school events. | D
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt12-q29.jpg
+m 29 | What does the sign say? | The task has been completed and the site is now safe. ;; Access to the area is restricted to employees only. ;; Individuals need to stay alert because work is still in progress. ;; Guests may enter the area freely without needing permission. | C
+@img assets/thcs/v10/pt12-q30.jpg
+m 30 | What does the reminder tell us? | Submitting a project after 9 a.m. ;; Coming early and helping set up chairs. ;; Being prepared to speak first at 9 a.m. ;; Watching another group's presentation. | C
+## Phần 8 · Đọc hiểu
+For many years, historians have used books and written documents to study the past. They usually share their work through writing. But today, videos and films are becoming more popular, and they are changing the way history is told. Many people now record local events, school yearbooks, or family memories on video. These recordings could also become valuable sources for historians in the future. However, most university historians still focus only on writing. This creates a gap between popular and academic history. Some historians question the validity of using videos in research. But just as the printing press once changed history, moving images may now bring another big change. Videos don't just show words - they include body language, emotions, and voice tone, which are missing from a written transcript. Videos can also help historians during interviews. The interviewer can focus on asking questions while the camera records everything, including gestures and surroundings. Later, the video can be studied in detail. Although dealing with videos requires new skills, they offer new ways to study and understand history. In the future, more historians may use both writing and film to share stories of the past.
+> Read the passage and choose the correct answer to each question.
+m 31 | What is the main idea of the passage? | Films are replacing books in teaching languages. ;; Historians now write less about school yearbooks. ;; Videos are changing how people study and share history. ;; Printing press is no longer important in modern history. | C
+m 32 | According to the passage, the word "validity" is OPPOSITE in meaning to _ | weakness ;; accuracy ;; usefulness ;; truth | A
+m 33 | According to the passage, the word "gestures" is CLOSEST in meaning to __ | spoken questions ;; body movements ;; video transcripts ;; written instructions | B
+m 34 | What is suggested about videos in comparison with written texts? | They are clearer because they use fewer words. ;; They include personal features that writing cannot show. ;; They offer the same type of information as printed books. ;; They only show people talking, not their actions. | B
+m 35 | How do videos help when conducting interviews? | They let historians read old newspapers and expand their research. ;; They help researchers write the transcript faster after talking with the interviewees. ;; They record body language and the setting while the interviewer focuses on questions. ;; They allow the camera to ask questions automatically. | C
+m 36 | Which of the following is NOT true, according to the passage? | Videos can record emotional reactions. ;; Writing has been the traditional way to share history. ;; Video interviews show body language and surroundings. ;; Most historians now use only film for their research. | D
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Today, students have many new tools to help them with homework. One of the most popular tools is Artificial Intelligence (AI), (37) ________. AI tools are fast and easy to use. Students can type a question and get the answer quickly. As long as an Internet connection is available, they can use AI anywhere. Many students use it to get ideas or even full essays. (38) ________. However, relying on AI too much can be harmful. If students always use AI, they may not improve their own writing. They might find it difficult to write on their own during exams, (39) ________. Also, using AI too often can make students lazier and less creative. It is important for students to write essays by themselves. (40) ________. Writing without help also allows them to share their personal thoughts and opinions. In the end, while AI can help, students should use it cautiously. Developing their own writing skills is vital for the future.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | This saves time and helps them finish homework faster ;; where phones or computers are not allowed ;; This helps them think clearly, organise their ideas, and manage their time ;; which can help with writing tasks | D
+m 38 | Blank (38) | This saves time and helps them finish homework faster ;; where phones or computers are not allowed ;; This helps them think clearly, organise their ideas, and manage their time ;; which can help with writing tasks | A
+m 39 | Blank (39) | This saves time and helps them finish homework faster ;; where phones or computers are not allowed ;; This helps them think clearly, organise their ideas, and manage their time ;; which can help with writing tasks | B
+m 40 | Blank (40) | This saves time and helps them finish homework faster ;; where phones or computers are not allowed ;; This helps them think clearly, organise their ideas, and manage their time ;; which can help with writing tasks | C
+
+=== Sách Ôn thi vào 10 (2026–2027) | Practice Test 13 | 60 | Ôn thi vào 10 | Đề luyện thi vào 10 năm học 2026–2027 (sách Ôn thi vào 10). Đáp án do AI giải | vao10
+## Phần 1 · Ngữ âm
+> Choose the word whose underlined part differs from the other three in pronunciation.
+m 1 | Which word is pronounced differently? | str{{u}}ggle ;; j{{u}}stice ;; str{{u}}cture ;; ass{{u}}me | D
+m 2 | Which word is pronounced differently? | bro{{ch}}ure ;; or{{ch}}estra ;; ar{{ch}}itect ;; te{{ch}}nician | A
+> Choose the word that differs from the other three in the position of primary stress.
+m 3 | Which word has a different stress pattern? | contain ;; compare ;; refer ;; status | D
+m 4 | Which word has a different stress pattern? | establishment ;; demography ;; application ;; traditional | C
+## Phần 2 · Từ vựng và ngữ pháp
+> Choose the correct answer to each of the following questions.
+m 5 | Mai\nsaid that her sister had bought a new car ________. | yesterday ;; last weekend ;; the day before ;; the following week | C
+m 6 | They usually ________ their weekly grocery shopping early in the morning, when the store is less crowded. | do ;; take ;; go ;; deal | A
+m 7 | People ________ to care much about saving water, but now it's a big concern. | aren't used ;; didn't used ;; didn't use ;; not used | C
+m 8 | ________ you practice, ________ you will become at playing the piano. | The most - the better ;; The more - the better ;; The better - the most ;; The most - the best | B
+m 9 | ________ did the tsunami hit the coast without any warning? | Who ;; How ;; Which ;; Where | B
+m 10 | That travel journal belongs to a close friend of . We shared many experiences during our backpacking trip. | I ;; my ;; me ;; mine | D
+m 11 | Linh is really ________ gardening because it helps her relax after work. | fond of ;; keen at ;; interested to ;; excited by | A
+m 12 | Andy is talking to Duy. Andy: "I hope our team wins the final match tomorrow." Duy: "" | Many happy returns to the day! ;; The same to you, Andy! ;; I hope so too. Let's do our best! ;; Why don't you try harder this time? | C
+## Phần 3 · Thông báo
+PART-TIME POSITION AVAILABLE: SHOP ASSISTANT
+The campus convenience store (13) ________ a part-time shop assistant. Applicants should be third-year students or above, with intermediate-level English, and must be honest, flexible, and reliable. Responsibilities include helping customers, arranging goods, and keeping the store clean and organised. Work hours will be arranged based on your class schedule. This is a great opportunity to gain work experience in (14) ________ friendly environment. (15) ________, please visit the store counter or contact the store manager directly. We look forward to welcoming a new member (16) ________ our team!
+> Read the text and choose the option that best fits each of the numbered blanks.
+m 13 | Blank (13) | has currently hired ;; will currently hire ;; is currently hired ;; is currently hiring | D
+m 14 | Blank (14) | so ;; a ;; the ;; such | B
+m 15 | Blank (15) | So as applying ;; In order to application ;; To apply ;; For an applicant | C
+m 16 | Blank (16) | to ;; for ;; at ;; from | A
+## Phần 4 · Sắp xếp câu thành đoạn văn
+Having a pet can bring both joy and responsibility. (17) _________ Owners must feed them, clean up after them, and take them to the vet. (18) _________
+m 17 | Put the sentences (a – c) in the correct order, then fill in the blank to make a logical text.\na. Pets like dogs or cats make people feel happy and less lonely.\nb. On the other hand, pets also need proper care and regular check-ups.\nc. They give love and can be great companions at home. | a – c – b ;; b – c – a ;; c – b – a ;; a – b – c | A
+m 18 | Choose the sentence that can END the text most appropriately. | Pets are friendly animals that can make people feel relaxed, cheerful, and more comfortable when they feel lonely. ;; Many families choose to have a pet at home because animals can bring fun, love, and excitement. ;; Playing with a pet is a fun way to spend free time and build a strong connection daily. ;; People who choose to keep pets must be ready to look after them properly every day. | D
+## Phần 5 · Đọc điền từ
+Light plays an essential role in our daily lives. It supports natural life, powers technology, and even affects our health. That's why International Day of Light was created – to help people understand how light science can improve the world.
+(19) _________ we use light wisely, it can support health, reduce energy use, and promote sustainability. The sun helps regulate sleep and supports (20) _________, while too much artificial light can affect natural rhythms. Learning how to (21) _________ this balance is important for long-term well-being. Today, scientists develop light-based tools that help us communicate and save energy. Fiber-optic cables allow information to travel across oceans in (22) _________ way possible, and solar panels change sunlight into clean electricity. These are just (23) _________ of the technologies changing our lives. International Day of Light also aims to inspire young people. Education programs and science fairs introduce students to exciting discoveries in light science. (24) _________ is a way to value progress and prepare for our planet's future.
+> Read the passage and choose the option that best fits each of the numbered blanks.
+m 19 | Blank (19) | When ;; While ;; Since ;; Though | A
+m 20 | Blank (20) | vitamin D product ;; producing in Vitamin D ;; vitamin D production ;; productivity by Vitamin D | C
+m 21 | Blank (21) | overcome ;; struggle ;; succeed ;; manage | D
+m 22 | Blank (22) | fast ;; the fastest ;; faster ;; the faster | B
+m 23 | Blank (23) | some ;; much ;; many ;; little | A
+m 24 | Blank (24) | Celebrations on this day ;; Celebration this day ;; Celebrating this day ;; On this day celebration | C
+## Phần 6 · Viết lại câu và sắp xếp từ
+> Choose the sentence that is closest in meaning to the original sentence.
+m 25 | Without a law degree, you can't apply for most positions in international human rights organisations. | Unless you had a law degree, you couldn't apply for most positions in international human rights organisations. ;; By having a law degree, you could apply for most positions in international human rights organisations. ;; You can't apply for most positions in international human rights organisations if you don't have a law degree. ;; You can't apply for most positions in international human rights organisations even though you don't have a law degree. | C
+m 26 | No matter how early she wakes up, she always ends up rushing to catch the bus. | She always ends up rushing to catch the bus, however, she wakes up so early. ;; Although she wakes up early, she always ends up rushing to catch the bus. ;; She wakes up so early that she always ends up rushing to catch the bus. ;; She wakes up so early, otherwise, she always ends up rushing to catch the bus. | B
+> Choose the sentence that is made from the given cues.
+m 27 | as / result / plant / more trees / schoolyard / students / enjoy / clean / cool / air. | As a result of planting more trees in the schoolyard, students now enjoy cleaner and cooler air. ;; As a result by planting more trees in the schoolyard, students now enjoy the cleanest and coolest air. ;; As the result in planting more trees in the schoolyard, students now enjoy cleaner and cooler air. ;; As the result of planting more trees from the schoolyard, students now enjoy a cleaner and cooler air. | A
+m 28 | judges / congratulate / Natasha/ design / unique / eco-friendly / costume / recycling fashion show. | The judges congratulated to Natasha on designing a unique eco-friendly costume for the recycling fashion show. ;; The judges congratulated Natasha since designing a unique eco-friendly costume for the recycling fashion show. ;; The judges congratulated Natasha on designing a unique eco-friendly costume for the recycling fashion show. ;; The judges congratulated Natasha on designing an unique eco-friendly costume for the recycling fashion show. | C
+## Phần 7 · Biển báo và tin nhắn
+> Read the sign, notice or message and choose the correct answer.
+@img assets/thcs/v10/pt13-q29.jpg
+m 29 | What does the sign say? | You can't use cell phones here. ;; Cell phone chargers are available. ;; There is free Wi-Fi for cell phones. ;; Cell phones are discounted today | A
+@img assets/thcs/v10/pt13-q30.jpg
+m 30 | Why does the boy write this message? | To ask for help preparing for the trip ;; To ask for permission to go to the zoo ;; To invite his mum to go to the zoo ;; To ask for a new hat and jacket | A
+## Phần 8 · Đọc hiểu
+Many people think older workers are paid more because of their seniority, not because they work harder. So, when companies need to save money, they often ask older employees to retire early. However, some companies are finding new ways to keep older workers. In Belgium, IBM started a company called Skill Team. It allowed people aged 55 to 60 to keep working part-time. They worked more than half the time, but earned most of their old salary. This helped IBM keep their skills and experience. In the U.S., many older workers now take transition jobs. These are part-time or short-term jobs that help them move slowly from full-time work to retirement. Some people do these jobs because they need money. Others do them because they enjoy working. As job markets become more flexible, older people may find more options. Many become self-employed or start their own small businesses. In Britain, new businesses started by people over 55 are more likely to succeed than others. In the future, the talents and experience of older workers will only become more valuable. They should be respected and rewarded.
+> Read the passage and choose the correct answer to each question.
+m 31 | According to the passage, the word "seniority" is CLOSEST in meaning to __. | physical strength at work ;; higher rank due to longer time in a job ;; more education or training before a job ;; old age alone | B
+m 32 | What is the main idea of the passage? | How companies are finding ways to keep and value older workers. ;; Why young employees should replace older ones in companies. ;; The best retirement age for workers in different countries. ;; How older people can earn more money after retiring. | A
+m 33 | What was the main purpose of IBM's Skill Team in Belgium? | To ask older workers to retire earlier than the planned retirement age ;; To increase working hours for their older staff ;; To keep older employees by offering fewer hours with most of their pay ;; To move employees aged 55-60 into full-time roles | C
+m 34 | Why do some older people choose transition jobs in the U.S.? | Because they are not allowed to work full-time jobs anymore. ;; Because they are required to take new roles before retiring. ;; Because they still want income or enjoy having a job. ;; Because they want to change fields and learn something new. | C
+m 35 | According to the passage, the word "flexible" is OPPOSITE in meaning to _. | suitable ;; hard to change ;; different ;; useful | B
+m 36 | Which of the following is NOT mentioned in the passage? | Older workers becoming business owners ;; Part-time jobs before retirement ;; Respect for experience and talent ;; Free health checks for senior employees | D
+## Phần 9 · Điền cụm từ/câu vào đoạn văn
+D to indicate the correct option that best fits each of the numbered blanks from 37 to 40.
+Many Vietnamese people believe that traditional art and music are essential values that should be preserved for future generations. (37) ________. When students learn about traditional music and art, they gain a deeper understanding of the past and where they come from. Visiting museums or watching traditional performances, for instance, (38) ________. For example, history lessons in schools often include songs or paintings from the past, which helps students feel more connected to their culture. Appreciating these traditional values helps young people cultivate national pride. This understanding (39) ________. It also enables them to share these unique customs with others around the world, making their culture stronger and more well-known. Finally, engaging with traditional art can greatly inspire new creative ideas. Young people may use the techniques and motifs they learn to create new music, paintings, or designs. (40) ________. In short, preserving traditional music and art not only helps future generations understand their roots and feel proud of their culture but also inspires them to create new values based on old ideas.
+> Four phrases/sentences have been removed from the text. Choose the option that best fits each numbered blank.
+m 37 | Blank (37) | These traditions are vital for helping young people understand their roots ;; Their creativity can bring new life to old traditions and ensure they remain vibrant and alive ;; helps them respect past generations and feel proud of their heritage ;; makes this learning more enjoyable and memorable | A
+m 38 | Blank (38) | These traditions are vital for helping young people understand their roots ;; Their creativity can bring new life to old traditions and ensure they remain vibrant and alive ;; helps them respect past generations and feel proud of their heritage ;; makes this learning more enjoyable and memorable | D
+m 39 | Blank (39) | These traditions are vital for helping young people understand their roots ;; Their creativity can bring new life to old traditions and ensure they remain vibrant and alive ;; helps them respect past generations and feel proud of their heritage ;; makes this learning more enjoyable and memorable | C
+m 40 | Blank (40) | These traditions are vital for helping young people understand their roots ;; Their creativity can bring new life to old traditions and ensure they remain vibrant and alive ;; helps them respect past generations and feel proud of their heritage ;; makes this learning more enjoyable and memorable | B
