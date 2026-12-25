@@ -1,7 +1,7 @@
 """Build data/thcs/thcs.js (mục "Đề tiếng Anh") from tools/thcs_src/*.txt.
 
 Format (one test per file or per '=== ' header):
-=== <Trường> | <Đề> | <minutes> | <level> | <mô tả>
+=== <Trường> | <Đề> | <minutes> | <level> | <mô tả> [| <cat: vao10/lop9>]
 ## <section title>
 <passage lines ...>       (until the first question / '>' line)
 > <instruction for the next question>
@@ -33,10 +33,13 @@ def parse(text):
     for raw in text.splitlines():
         line = raw.rstrip()
         if line.startswith("=== "):
-            school, de, mins, level, desc = [x.strip() for x in line[4:].split("|")]
+            f = [x.strip() for x in line[4:].split("|")]
+            school, de, mins, level, desc = f[:5]
             t = {"id": "t-" + slug(school + "-" + de), "type": "thpt", "vol": school, "level": level,
                  "title": f"{school} · {de}", "minutes": int(mins), "builtin": True, "desc": desc,
                  "sections": [], "_nums": []}
+            if len(f) > 5 and f[5]:
+                t["cat"] = f[5]
             tests.append(t); sec = None; continue
         if line.startswith("## "):
             sec = {"title": line[3:].strip(), "passage": "", "questions": []}
