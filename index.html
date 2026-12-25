@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="Tiếng Anh">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lớp Tiếng Anh">
-<meta property="og:description" content="Luyện từ vựng và luyện đề IELTS, THPT: thẻ ghi nhớ, đề Reading, Listening chấm điểm ngay, Writing và Speaking.">
+<meta property="og:description" content="Luyện từ vựng và luyện đề IELTS, THCS: thẻ ghi nhớ, đề Reading, Listening chấm điểm ngay, Writing và Speaking.">
 <meta property="og:url" content="https://nguyensonnpts-afk.github.io/anchau.practice.english/">
 <meta property="og:image" content="https://nguyensonnpts-afk.github.io/anchau.practice.english/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -878,8 +878,8 @@ function bestPct(sid,testId){const rs=P(sid).results.filter(r=>r.testId===testId
    ========================================================= */
 function myAssignments(sid){return D.assignments.filter(a=>a.to==='all'||(a.to||[]).includes(sid))}
 const KLAB={test:'Đề thi',set:'Bộ từ',writing:'Writing',speaking:'Speaking',full:'Thi 4 kỹ năng'};
-function asgLab(a){if(a.kind==='test'){const t=testById(a.ref);return t?(t.type==='thpt'?'THPT':(t.skill||'Reading')):'Đề thi'}return KLAB[a.kind]}
-const ASK=()=>[['L','Listening'],['R','Reading'],['W','Writing'],['S','Speaking'],['full','Thi 4 kỹ năng'],['set','Bộ từ'],['thpt','THPT']];
+function asgLab(a){if(a.kind==='test'){const t=testById(a.ref);return t?(t.type==='thpt'?'THCS':(t.skill||'Reading')):'Đề thi'}return KLAB[a.kind]}
+const ASK=()=>[['L','Listening'],['R','Reading'],['W','Writing'],['S','Speaking'],['full','Thi 4 kỹ năng'],['set','Bộ từ'],['thpt','THCS']];
 const ASK_DATA={L:'test',R:'test',thpt:'test',W:'writing',S:'speaking',set:'set',full:'full'};
 function asgItem(a){if(a.kind==='full'){const f=fullById(a.ref);return f&&{title:'Thi 4 kỹ năng · '+f.title}}if(a.kind==='test')return testById(a.ref);if(a.kind==='set')return setById(a.ref);if(a.kind==='writing'){const w=wById(a.ref);return w&&{title:'Writing Task '+w.task+' · '+w.title}}const t=spTopicById(a.ref);return t&&{title:'Speaking · '+(t.cue||t.title)}}
 function asgOpen(a){if(a.kind==='full')return `fullStart('${a.ref}')`;if(a.kind==='test')return `go('test',{id:'${a.ref}'})`;if(a.kind==='set')return `go('set',{id:'${a.ref}'})`;if(a.kind==='writing')return `go('writing');wStart('${a.ref}')`;return `go('speaking');skStart('${a.ref}')`}
@@ -921,12 +921,12 @@ syncTheme();
 
 function routeTestKey(){const t=R.v==='test'?testById(R.id):(()=>{const x=U&&P(R.sid||U.id).results.find(y=>y.id===R.rid);return x&&testById(x.testId)})();return t?testBack(t):null}
 function testBack(t){return t.type==='ielts'?(t.skill==='Listening'?'listening':'reading'):t.back||'exam'}
-const BACKLAB={reading:'Reading',listening:'Listening',exam:'Luyện đề THPT',grammar:'Ngữ pháp',dang:'Dạng bài'};
+const BACKLAB={reading:'Reading',listening:'Listening',exam:'Luyện đề THCS',grammar:'Ngữ pháp',dang:'Dạng bài'};
 function header(){
  const el=$('#hdr');
  if(!U){document.documentElement.classList.remove('tch');el.innerHTML=`<div class="wrap"><div class="logo"><b>${LOGO_C}</b>${h(D.settings.className)}</div>${THM_BTN()}</div>`;return}
- const stNav=[['home','Trang chủ'],['vocab','Luyện từ'],['ielts','IELTS'],['thpt','THPT'],['history','Kết quả']];
- const tt=[['t-students','Học viên'],['t-grade','Chấm bài'],['t-stats','Thống kê'],['t-sets','Bộ từ'],['t-listening','Listening'],['t-reading','Reading'],['t-writing','Writing'],['t-speaking','Speaking'],['t-full','Thi 4 kỹ năng'],['t-exam','THPT'],['t-assign','Giao bài'],['t-data','Dữ liệu']];
+ const stNav=[['home','Trang chủ'],['vocab','Luyện từ'],['ielts','IELTS'],['thpt','THCS'],['history','Kết quả']];
+ const tt=[['t-students','Học viên'],['t-grade','Chấm bài'],['t-stats','Thống kê'],['t-sets','Bộ từ'],['t-listening','Listening'],['t-reading','Reading'],['t-writing','Writing'],['t-speaking','Speaking'],['t-full','Thi 4 kỹ năng'],['t-exam','THCS'],['t-assign','Giao bài'],['t-data','Dữ liệu']];
  const tabs=U.role==='teacher'?tt:stNav;document.documentElement.classList.toggle('tch',U.role==='teacher');
  const cur=R.v;
  const fx=(typeof WR!=='undefined'&&WR&&WR.full)||(typeof SK!=='undefined'&&SK&&SK.full);
@@ -1037,7 +1037,7 @@ const QUOTES=[["The limits of my language mean the limits of my world.", "Ludwig
 function dailyQuote(){const d=Math.floor(Date.now()/86400000);const [q,a]=QUOTES[d%QUOTES.length];return `<p class="quote">${q.split(' ').map((w,i)=>`<span style="animation-delay:${(.25+i*.06).toFixed(2)}s">${h(w)}</span>`).join(' ')}<small>— ${h(a)}</small></p>`}
 VIEWS.login=()=>{
  const recent=recentIds().map(stuById).filter(Boolean);
- return `<div class="login-bg" aria-hidden="true"></div><div class="login"><div class="hero"><b>${LOGO_C}</b><h1>${h(D.settings.className)}</h1><p class="sub">Luyện từ vựng và luyện đề IELTS, THPT</p>${dailyQuote()}</div>
+ return `<div class="login-bg" aria-hidden="true"></div><div class="login"><div class="hero"><b>${LOGO_C}</b><h1>${h(D.settings.className)}</h1><p class="sub">Luyện từ vựng và luyện đề IELTS, THCS</p>${dailyQuote()}</div>
  <div class="card"><div class="row" style="justify-content:center"><div class="seg"><button class="${loginTab==='stu'?'on':''}" onclick="loginTab='stu';render()">Học viên</button><button class="${loginTab==='tea'?'on':''}" onclick="loginTab='tea';render()">Giáo viên</button></div></div>
  ${loginTab==='stu'?`
   <label class="f">Mã học viên</label><input type="text" id="lcode" placeholder="Ví dụ: HV1234" onkeydown="if(event.key==='Enter')stuLogin()">
@@ -1540,7 +1540,7 @@ function skillTests(sk){
 }
 VIEWS.reading=()=>skillTests('Reading');
 VIEWS.listening=()=>skillTests('Listening');
-/* Mục "THPT": đề THCS theo trường (data/thcs) + đề giáo viên tự soạn */
+/* Mục "THCS" (key thpt): đề THCS theo trường (data/thcs) + đề giáo viên tự soạn */
 function examGroups(){const ts=allTests().filter(t=>t.type==='thpt');const vs=[...new Set(ts.map(t=>t.vol||'Đề của giáo viên'))].sort((a,b)=>(a==='Đề của giáo viên')-(b==='Đề của giáo viên')||a.localeCompare(b,'vi'));return vs.map(v=>[v,ts.filter(t=>(t.vol||'Đề của giáo viên')===v)])}
 VOLSEL.exam='all';
 VIEWS.exam=()=>{
@@ -1549,7 +1549,7 @@ VIEWS.exam=()=>{
  const gs=examGroups();const vols=gs.map(g=>g[0]);
  if(VOLSEL.exam!=='all'&&!vols.includes(VOLSEL.exam))VOLSEL.exam='all';
  const show=gs.filter(g=>VOLSEL.exam==='all'||g[0]===VOLSEL.exam);
- return `<h1>Luyện đề THPT</h1><p class="sub">Đề ôn tập, kiểm tra tiếng Anh THCS theo từng trường: ngữ âm, từ vựng, ngữ pháp, đọc hiểu, viết lại câu. Có tính giờ, chấm điểm thang 10 và giải thích từng câu sau khi nộp.</p>
+ return `<h1>Luyện đề THCS</h1><p class="sub">Đề ôn tập, kiểm tra tiếng Anh THCS theo từng trường: ngữ âm, từ vựng, ngữ pháp, đọc hiểu, viết lại câu. Có tính giờ, chấm điểm thang 10 và giải thích từng câu sau khi nộp.</p>
  <div class="seg mb"><button class="${VOLSEL.exam==='all'?'on':''}" onclick="VOLSEL.exam='all';render()">Tất cả</button>${vols.map(v=>`<button class="${VOLSEL.exam===v?'on':''}" onclick="VOLSEL.exam=${h(JSON.stringify(v))};render()">${h(v)}</button>`).join('')}</div>
  ${show.length?show.map(([v,ts])=>{const dn=ts.filter(t=>doneIds.has(t.id)).length;
   return `<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề${dn?` · đã làm ${dn}`:''}</span></div><div class="grid g2">${ts.map(t=>testCard(t,asg)).join('')}</div>`}).join(''):'<div class="card empty">Chưa có đề nào.</div>'}
@@ -1565,7 +1565,7 @@ function subNav(){
  if(!U||U.role!=='student'||R.from==='history')return '';
  const v=R.v;let g=null,lab='',home='';
  if(IELTS_SUB.some(x=>x[0]===v)){if((v==='writing'&&typeof WR!=='undefined'&&WR)||(v==='speaking'&&typeof SK!=='undefined'&&SK))return '';g=IELTS_SUB;lab='IELTS';home='ielts'}
- else if(THPT_SUB.some(x=>x[0]===v)){g=THPT_SUB;lab='THPT';home='thpt'}
+ else if(THPT_SUB.some(x=>x[0]===v)){g=THPT_SUB;lab='THCS';home='thpt'}
  if(!g)return '';
  return `<div class="subnav"><span class="crumb" onclick="go('${home}')">${lab}</span><div class="seg">${g.map(([k,l])=>`<button class="${k===v?'on':''}" onclick="go('${k}')">${l}</button>`).join('')}</div></div>`;
 }
@@ -1587,7 +1587,7 @@ VIEWS.ielts=()=>{
 VIEWS.thpt=()=>{
  const ne=examGroups().reduce((s,g)=>s+g[1].length,0);
  const ng=grammarTests().filter(t=>t.n).length,nd=dangTests().length,nb=dbTests().length;
- return `<h1>THPT</h1><p class="sub">Ôn thi tiếng Anh vào lớp 10 và THPT: làm đề theo trường, ôn chủ điểm ngữ pháp, luyện riêng từng dạng bài.</p>
+ return `<h1>THCS</h1><p class="sub">Ôn thi tiếng Anh vào lớp 10: làm đề theo trường, ôn chủ điểm ngữ pháp, luyện riêng từng dạng bài.</p>
  <div class="grid g3">
  ${hubCard({style:ACC_STYLE,tag:'Luyện đề',title:'Luyện đề',desc:'Đề ôn tập theo từng trường, tính giờ, chấm điểm thang 10 và giải thích từng câu.',stat:`${ne} đề`,go:'exam'})}
  ${hubCard({style:BRAND_STYLE,tag:'Ngữ pháp',title:'Ngữ pháp',desc:'Tóm tắt công thức, cách dùng, dấu hiệu nhận biết của từng chủ điểm, kèm câu luyện tập lấy từ đề thật.',stat:`${GRAMMAR.length} chủ điểm · ${ng} chủ điểm có bài luyện`,go:'grammar'})}
@@ -1646,7 +1646,7 @@ function virtTries(id){return P().results.filter(r=>r.testId===id).length}
 function virtLast(id){const r=P().results.filter(x=>x.testId===id).slice(-1)[0];return r&&r.total?` · lần gần nhất ${r.score}/${r.total}`:''}
 VIEWS.grammar=()=>{
  const ts=grammarTests();
- return `<h1>Ngữ pháp</h1><p class="sub">Các chủ điểm ngữ pháp hay gặp trong đề thi vào lớp 10 và THPT. Mỗi chủ điểm có công thức, cách dùng, dấu hiệu nhận biết, ví dụ và câu luyện lấy từ đề thật.</p>
+ return `<h1>Ngữ pháp</h1><p class="sub">Các chủ điểm ngữ pháp hay gặp trong đề thi vào lớp 10. Mỗi chủ điểm có công thức, cách dùng, dấu hiệu nhận biết, ví dụ và câu luyện lấy từ đề thật.</p>
  <div class="gram">${ts.map(t=>{const g=t.g,tr=virtTries(t.id);return `<details class="card gcard"><summary><span class="gt">${h(g.t)}</span><span class="row" style="gap:6px">${tr?'<span class="tag ok">✓ Đã luyện</span>':''}<span class="tag">${t.n?t.n+' câu luyện':'Lý thuyết'}</span></span></summary>
   <h3>Công thức</h3><ul>${g.f.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
   <h3>Cách dùng</h3><ul>${g.u.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
@@ -2441,7 +2441,7 @@ VIEWS['t-stats']=()=>{
   const key=t.id+'#'+q.n;miss[key]=miss[key]||{t,q,n:0,bad:0};miss[key].n++;if(!ok)miss[key].bad++}));
  const kl=Object.entries(kinds).sort((a,b)=>b[1].bad/b[1].n-a[1].bad/a[1].n);
  const ml=Object.values(miss).filter(m=>m.n>=2&&m.bad>0).sort((a,b)=>b.bad/b.n-a.bad/a.n||b.n-a.n).slice(0,8);
- const skills={};res.forEach(({r,t})=>{const k=t.type==='ielts'?(t.skill||'IELTS'):'THPT';skills[k]=skills[k]||{n:0,s:0};skills[k].n++;skills[k].s+=r.score/r.total});
+ const skills={};res.forEach(({r,t})=>{const k=t.type==='ielts'?(t.skill||'IELTS'):'THCS';skills[k]=skills[k]||{n:0,s:0};skills[k].n++;skills[k].s+=r.score/r.total});
  const reps=allReports().filter(x=>statSid==='all'||x.sid===statSid);const open=reps.filter(x=>!x.done);
  const avgAll=res.length?Math.round(res.reduce((a,o)=>a+o.r.score/o.r.total,0)/res.length*100):0;
  return `<div class="row between"><div><h1>Thống kê</h1><p class="sub">Từ các bài học viên đã nộp. Nhập file kết quả của học viên ở mục Học viên để số liệu cập nhật.</p></div>
@@ -2545,7 +2545,7 @@ function setEditor(id,clone){
  const txt=s?s.words.map(w=>[w.w,w.vi,w.ex||'',w.ipa||'',w.pos||''].join(' | ').replace(/( \| )+$/,'')).join('\n'):'';
  modal(`<h2>${s&&!clone?'Sửa bộ từ':'Tạo bộ từ'}</h2>
  <label class="f">Tên bộ từ</label><input type="text" id="se-t" value="${h(s?(clone?s.title+' (bản sao)':s.title):'')}" placeholder="Ví dụ: IELTS · Health">
- <div class="grid g2" style="gap:10px"><div><label class="f">Nhóm</label><input type="text" id="se-c" value="${h(s?s.cat:'IELTS')}" placeholder="IELTS / THPT / Giao tiếp"></div><div><label class="f">Trình độ</label><input type="text" id="se-l" value="${h(s?s.level||'':'')}" placeholder="B1, Lớp 11…"></div></div>
+ <div class="grid g2" style="gap:10px"><div><label class="f">Nhóm</label><input type="text" id="se-c" value="${h(s?s.cat:'IELTS')}" placeholder="IELTS / THCS / Giao tiếp"></div><div><label class="f">Trình độ</label><input type="text" id="se-l" value="${h(s?s.level||'':'')}" placeholder="B1, Lớp 11…"></div></div>
  <label class="f">Danh sách từ (mỗi dòng một từ)</label>
  <textarea id="se-w" style="min-height:200px" placeholder="word | nghĩa | câu ví dụ | phiên âm | từ loại">${h(txt)}</textarea>
  <pre class="help">Định dạng: từ | nghĩa | ví dụ | phiên âm | từ loại (chỉ 2 cột đầu là bắt buộc)
@@ -2580,10 +2580,10 @@ function tSkillTests(sk){
 VIEWS['t-listening']=()=>tSkillTests('Listening');
 VIEWS['t-reading']=()=>tSkillTests('Reading');
 VIEWS['t-exam']=()=>{const gs=examGroups();
- return `<div class="row between"><div><h1>THPT</h1><p class="sub">Đề THCS theo trường và đề bạn tự soạn. Bấm vào đề để xem đáp án, viết giải thích; giao đề ở mục <b>Giao bài</b>.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div>${gs.length?gs.map(([v,ts])=>`<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`).join(''):'<div class="card"><div class="empty">Chưa có đề.</div></div>'}`};
+ return `<div class="row between"><div><h1>THCS</h1><p class="sub">Đề THCS theo trường và đề bạn tự soạn. Bấm vào đề để xem đáp án, viết giải thích; giao đề ở mục <b>Giao bài</b>.</p></div><button class="btn pri" onclick="go('t-testedit',{sk:'thpt'})">+ Soạn đề mới</button></div>${gs.length?gs.map(([v,ts])=>`<div class="volhead"><h2>${h(v)}</h2><span class="vm">${ts.length} đề</span></div><div class="card">${ts.map(tTestRow).join('')}</div>`).join(''):'<div class="card"><div class="empty">Chưa có đề.</div></div>'}`};
 VIEWS['t-tests']=()=>VIEWS['t-listening']();
 function tTestBack(){const t=R.id&&testById(R.id);const k=t?(t.type==='thpt'?'thpt':(t.skill||'Reading')):(R.sk||'Reading');return k==='thpt'?'t-exam':k==='Listening'?'t-listening':'t-reading'}
-const TBACKLAB={'t-exam':'THPT','t-listening':'Listening','t-reading':'Reading'};
+const TBACKLAB={'t-exam':'THCS','t-listening':'Listening','t-reading':'Reading'};
 const TEST_HELP=`## Tên phần (tùy chọn, mở phần mới)
 >> Dòng bắt đầu bằng >> là đoạn văn đọc hiểu (nhiều dòng được)
 )) Dòng bắt đầu bằng )) là nội dung bài nghe (máy sẽ đọc)
@@ -2633,7 +2633,7 @@ VIEWS['t-testedit']=()=>{
  return `<div class="crumb" onclick="go(tTestBack())">← ${TBACKLAB[tTestBack()]}</div><h1>${t?'Sửa đề':'Soạn đề mới'}</h1>
  <div class="grid g2"><div class="card">
   <label class="f">Tên đề</label><input type="text" id="te-t" value="${h(t?t.title:'')}" placeholder="Ví dụ: Kiểm tra 15 phút – Câu bị động">
-  <div class="grid g3" style="gap:10px;grid-template-columns:1fr 1fr 1fr"><div><label class="f">Mục</label><select id="te-ty"><option value="ielts" ${(t?t.type==='ielts':pre!=='thpt')?'selected':''}>IELTS</option><option value="thpt" ${(t?t.type==='thpt':pre==='thpt')?'selected':''}>THPT</option></select></div>
+  <div class="grid g3" style="gap:10px;grid-template-columns:1fr 1fr 1fr"><div><label class="f">Mục</label><select id="te-ty"><option value="ielts" ${(t?t.type==='ielts':pre!=='thpt')?'selected':''}>IELTS</option><option value="thpt" ${(t?t.type==='thpt':pre==='thpt')?'selected':''}>THCS</option></select></div>
   <div><label class="f">Kỹ năng</label><select id="te-sk">${['Reading','Listening','Tổng hợp','Đọc hiểu','Ngữ pháp'].map(x=>`<option ${(t?t.skill===x:pre===x)?'selected':''}>${x}</option>`).join('')}</select></div>
   <div><label class="f">Số phút</label><input type="number" id="te-m" value="${t?t.minutes:15}" min="1"></div></div>
   <label class="f">Vol / nhóm đề (tùy chọn)</label><input type="text" id="te-v" value="${h(t?t.vol||'':'')}" placeholder="Ví dụ: Vol 1">
@@ -2684,7 +2684,7 @@ VIEWS['t-assign']=()=>{
   <div class="grid g2" style="gap:10px;grid-template-columns:1fr 1fr"><div><label class="f">Hạn nộp</label><input type="date" id="a-due"></div><div><label class="f">Lời nhắn</label><input type="text" id="a-note" placeholder="Tùy chọn"></div></div>
   <button class="btn pri mt" onclick="saveAssign()">Giao bài</button>
  </div>
- <div class="card"><h2>Đã giao</h2>${D.assignments.length?(()=>{const ORD=['Listening','Reading','Writing','Speaking','Thi 4 kỹ năng','Bộ từ','THPT','Đề thi'];const list=D.assignments.slice().reverse();const labs=[...new Set(list.map(asgLab))].sort((x,y)=>ORD.indexOf(x)-ORD.indexOf(y));
+ <div class="card"><h2>Đã giao</h2>${D.assignments.length?(()=>{const ORD=['Listening','Reading','Writing','Speaking','Thi 4 kỹ năng','Bộ từ','THCS','Đề thi'];const list=D.assignments.slice().reverse();const labs=[...new Set(list.map(asgLab))].sort((x,y)=>ORD.indexOf(x)-ORD.indexOf(y));
   return labs.map(lb=>`<h3 class="mt" style="margin-bottom:0">${h(lb)}</h3>`+list.filter(a=>asgLab(a)===lb).map(a=>{const it=asgItem(a);const who=a.to==='all'?D.students:D.students.filter(s=>a.to.includes(s.id));const done=who.filter(s=>assignDone(a,s.id)).length;
   return `<div class="list-item"><div><b class="small">${h(it?it.title:'(đã xóa)')}</b><div class="small muted">${a.to==='all'?'Cả lớp':who.map(s=>h(s.name)).join(', ')}${a.due?' · hạn '+fdate(a.due):''}</div></div><div class="row"><span class="tag ${done===who.length&&who.length?'ok':'warn'}">${done}/${who.length} xong</span><button class="btn sm danger" onclick="delItem('assignments','${a.id}')">Xóa</button></div></div>`}).join('')).join('')})():'<div class="empty">Chưa giao bài nào.</div>'}</div></div>`;
 };
