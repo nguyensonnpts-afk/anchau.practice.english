@@ -1,0 +1,870 @@
+[
+ {
+  "key": "a1",
+  "q": "What does this sign mean?",
+  "o": [
+   "You can smoke here.",
+   "You can't smoke here.",
+   "You can buy cigarettes here.",
+   "You can't buy cigarettes here."
+  ],
+  "a": 1,
+  "e": "Vòng tròn đỏ gạch chéo trên điếu thuốc đang cháy = cấm hút thuốc. Biển không nói về việc mua bán thuốc lá nên loại C, D.",
+  "img": "assets/thcs/bb/a1.jpg"
+ },
+ {
+  "key": "a2",
+  "q": "What does this sign say?",
+  "o": [
+   "Stop or park here.",
+   "No parking.",
+   "One-way road ahead.",
+   "Don't stop or park here."
+  ],
+  "a": 3,
+  "e": "Nền xanh, viền đỏ, hai gạch chéo hình chữ X = cấm dừng xe và đỗ xe. Biển chỉ có một gạch chéo mới là \"No parking\" (chỉ cấm đỗ).",
+  "img": "assets/thcs/bb/a2.jpg"
+ },
+ {
+  "key": "a3",
+  "q": "On the way, you can see this sign. It warns that ___.",
+  "o": [
+   "You must be careful with drunk drivers.",
+   "You should be careful since there is a pub ahead.",
+   "You shouldn't drive under the influence of drugs.",
+   "You mustn't drive a car or ride a motorbike after drinking beer or wine."
+  ],
+  "a": 3,
+  "e": "Biển có ô tô, xe máy và chai rượu, ly rượu bị gạch chéo = cấm lái xe sau khi uống rượu bia. Biển không nói về ma túy (C) hay quán rượu (B).",
+  "img": "assets/thcs/bb/a3.jpg"
+ },
+ {
+  "key": "a4",
+  "q": "At a public place we can see this sign. It means ___.",
+  "o": [
+   "You should not make this place tidy.",
+   "Putting unused things into the garbage dump is necessary.",
+   "Recycling is very important to protect the environment.",
+   "You shouldn't throw your garbage here."
+  ],
+  "a": 2,
+  "e": "Ba mũi tên xanh nối thành vòng là biểu tượng tái chế (recycling) → tái chế rất quan trọng để bảo vệ môi trường. Biểu tượng không mang nghĩa cấm vứt rác (D).",
+  "img": "assets/thcs/bb/a4.jpg"
+ },
+ {
+  "key": "a5",
+  "q": "What does this sign mean?",
+  "o": [
+   "You must look after your cameras here.",
+   "Cameras can be used here.",
+   "No taking photographs.",
+   "This building is guarded."
+  ],
+  "a": 3,
+  "e": "Hình camera an ninh kèm chữ WARNING = khu vực có camera giám sát, tức tòa nhà được canh giữ. Biển cấm chụp ảnh phải có máy ảnh bị gạch chéo (C).",
+  "img": "assets/thcs/bb/a5.jpg"
+ },
+ {
+  "key": "a6",
+  "q": "What does this sign mean?",
+  "o": [
+   "Stop sign ahead.",
+   "Construction ahead.",
+   "Divided highway ahead.",
+   "Railroad crossing ahead."
+  ],
+  "a": 3,
+  "e": "Tam giác cảnh báo có hình đầu tàu hỏa = phía trước có đường sắt giao cắt (railroad crossing).",
+  "img": "assets/thcs/bb/a6.jpg"
+ },
+ {
+  "key": "a7",
+  "q": "What does the sign mean?",
+  "o": [
+   "You must not use a mobile phone here.",
+   "You must not use a camera here.",
+   "Dogs aren't allowed to enter.",
+   "You can't come in."
+  ],
+  "a": 2,
+  "e": "NOTICE: Children's play area – No dogs allowed = khu vui chơi trẻ em, không được mang chó vào.",
+  "img": "assets/thcs/bb/a7.jpg"
+ },
+ {
+  "key": "a8",
+  "q": "What does the sign mean?",
+  "o": [
+   "You must not use a camera here.",
+   "You must not use a mobile phone here.",
+   "You must not turn right.",
+   "You must wash your hands."
+  ],
+  "a": 2,
+  "e": "Mũi tên rẽ phải bị gạch chéo trong vòng tròn đỏ = cấm rẽ phải.",
+  "img": "assets/thcs/bb/a8.jpg"
+ },
+ {
+  "key": "a9",
+  "q": "What does the sign mean?",
+  "o": [
+   "Do not walk on the grass.",
+   "You can ride your bicycle in this area.",
+   "You can play soccer in this place.",
+   "You can throw the trash here."
+  ],
+  "a": 0,
+  "e": "\"Please Keep Off The Grass\" = Vui lòng không giẫm lên cỏ → không đi trên cỏ.",
+  "img": "assets/thcs/bb/a9.jpg"
+ },
+ {
+  "key": "a10",
+  "q": "Read the notice: \"WARNING – Security cameras in use around this school.\" What does it mean?",
+  "o": [
+   "Cameras cannot be used near this school.",
+   "You must look after your cameras here.",
+   "This school is guarded by cameras.",
+   "The teacher doesn't look at the cameras."
+  ],
+  "a": 2,
+  "e": "\"Security cameras in use\" = camera an ninh đang hoạt động quanh trường → trường được giám sát bằng camera."
+ },
+ {
+  "key": "a11",
+  "q": "This road sign means:",
+  "o": [
+   "Parking for only 40 cars.",
+   "Speed limit for cars under 40 tons.",
+   "Speed limit – you can't drive over 40 km per hour.",
+   "Speed limit for trucks under 40 tons."
+  ],
+  "a": 2,
+  "e": "Vòng tròn viền đỏ có số 40 = tốc độ tối đa cho phép 40 km/h, không được chạy quá.",
+  "img": "assets/thcs/bb/a11.jpg"
+ },
+ {
+  "key": "a12",
+  "q": "This road sign means:",
+  "o": [
+   "A road winds.",
+   "No horn.",
+   "No horn at night.",
+   "No buses."
+  ],
+  "a": 1,
+  "e": "Hình chiếc còi bị gạch chéo = cấm bấm còi. Biển không ghi thời gian ban đêm nên loại C.",
+  "img": "assets/thcs/bb/a12.jpg"
+ },
+ {
+  "key": "a13",
+  "q": "What does the sign mean?",
+  "o": [
+   "You must not use a mobile phone here.",
+   "You must not use a camera here.",
+   "If you eat or drink this, it will kill you.",
+   "You must wash your hands."
+  ],
+  "a": 0,
+  "e": "Hình điện thoại di động bị gạch chéo = cấm sử dụng điện thoại.",
+  "img": "assets/thcs/bb/a13.jpg"
+ },
+ {
+  "key": "a14",
+  "q": "Look at this sign. What should you do when you are driving and you see the sign?",
+  "o": [
+   "We should stop driving cars.",
+   "Cars must not turn left.",
+   "Cars must turn right.",
+   "Cars must be parked here."
+  ],
+  "a": 1,
+  "e": "Mũi tên rẽ trái kèm hình ô tô bị gạch chéo = cấm ô tô rẽ trái.",
+  "img": "assets/thcs/bb/a14.jpg"
+ },
+ {
+  "key": "a15",
+  "q": "Look at this sign. What should you do when you are driving and you see the sign?",
+  "o": [
+   "We should be careful with people.",
+   "We should be careful because there is road work ahead.",
+   "We should stop the car.",
+   "We should get out of the car."
+  ],
+  "a": 1,
+  "e": "Biển hình thoi màu cam có người cầm xẻng = phía trước đang thi công (road work), cần đi cẩn thận.",
+  "img": "assets/thcs/bb/a15.jpg"
+ },
+ {
+  "key": "a16",
+  "q": "Look at this sign. What should you do when you are driving and you see the sign?",
+  "o": [
+   "We should stop and park our 2.5-ton truck here.",
+   "We should be careful with trucks crossing the road.",
+   "We should look for another way to travel if our truck is over 2.5 tons.",
+   "We should ask for help from a bigger truck."
+  ],
+  "a": 2,
+  "e": "Xe tải ghi 2,5T bị gạch chéo = cấm xe tải trên 2,5 tấn → xe nặng hơn phải tìm đường khác.",
+  "img": "assets/thcs/bb/a16.jpg"
+ },
+ {
+  "key": "a18",
+  "q": "Look at this sign. What does it mean?",
+  "o": [
+   "Dropping litter is forbidden.",
+   "Empty the garbage.",
+   "Put the rubbish into the bin.",
+   "No littering."
+  ],
+  "a": 2,
+  "e": "Biển tròn nền xanh là biển hiệu lệnh (chỉ dẫn việc nên làm), hình người bỏ rác vào thùng → hãy bỏ rác vào thùng. A, D là ý cấm, phải dùng biển tròn đỏ gạch chéo.",
+  "img": "assets/thcs/bb/a18.jpg"
+ },
+ {
+  "key": "a19",
+  "q": "Look at this sign. What do you think about it?",
+  "o": [
+   "I am allowed to make noise.",
+   "I should keep quiet.",
+   "I shouldn't point my finger at my nose.",
+   "I can talk as much as possible."
+  ],
+  "a": 1,
+  "e": "Hình người đặt ngón tay lên môi = giữ im lặng (keep quiet).",
+  "img": "assets/thcs/bb/a19.jpg"
+ },
+ {
+  "key": "a20",
+  "q": "Look at this picture. What is it?",
+  "o": [
+   "It is a bamboo forest.",
+   "It is a pond.",
+   "It is a banyan tree.",
+   "It is a park."
+  ],
+  "a": 2,
+  "e": "Ảnh là một cây đa (banyan tree) tán rộng, thân to, nhiều rễ phụ.",
+  "img": "assets/thcs/bb/a20.jpg"
+ },
+ {
+  "key": "a21",
+  "q": "Look at this thing. What is it?",
+  "o": [
+   "It is a plain shirt.",
+   "It is a striped shirt.",
+   "It is a plain T-shirt.",
+   "It is a striped T-shirt."
+  ],
+  "a": 1,
+  "e": "Áo có cổ, cài cúc, dài tay và có sọc → áo sơ mi kẻ sọc (striped shirt). T-shirt là áo phông không cổ; plain = trơn, không họa tiết.",
+  "img": "assets/thcs/bb/a21.jpg"
+ },
+ {
+  "key": "a22",
+  "q": "Read the ticket: \"AIRPLANE TICKETS – Departure: Nha Trang City – Destination: Ha Noi – Date: June 16 – Time: 16.20\". Which sentence is true?",
+  "o": [
+   "The plane to Nha Trang City leaves at 4.20 p.m.",
+   "The plane to Ha Noi leaves at 16.20.",
+   "The plane to Nha Trang City leaves on June 6.",
+   "The plane to Nha Trang City leaves on the 6th of July."
+  ],
+  "a": 1,
+  "e": "Nơi đi (Departure) là Nha Trang, nơi đến (Destination) là Hà Nội, giờ bay 16.20 → máy bay đi Hà Nội lúc 16.20. A, C, D đều sai điểm đến."
+ },
+ {
+  "key": "a23",
+  "q": "Read the notice: \"CREATIVE WRITING CONTEST – Language: English – Topic: A country trip\". Which sentence is true?",
+  "o": [
+   "A candidate has to write about a country in English.",
+   "A candidate has to write about a trip to the country.",
+   "A candidate has to write about a country friend.",
+   "A candidate has to talk about a country picnic."
+  ],
+  "a": 1,
+  "e": "Chủ đề \"A country trip\" = một chuyến đi về miền quê (the country = nông thôn) và cuộc thi là viết, không phải nói (loại D)."
+ },
+ {
+  "key": "a24",
+  "q": "Look at the sign. What does it say?",
+  "o": [
+   "Children left unattended will be sold to the circus.",
+   "Do not enter. Restricted area. Authorized personnel only.",
+   "Do not bring flammable materials. Keep fire away.",
+   "Do not breathe under water."
+  ],
+  "a": 1,
+  "e": "Hình người bị gạch chéo trong vòng tròn đỏ = không phận sự miễn vào (khu vực hạn chế).",
+  "img": "assets/thcs/bb/a24.jpg"
+ },
+ {
+  "key": "a25",
+  "q": "Look at this sign. What does it say?",
+  "o": [
+   "Only use this entrance in an emergency.",
+   "Do not park in front of this entrance.",
+   "Always keep this door open.",
+   "Permission is needed to park here."
+  ],
+  "a": 1,
+  "e": "\"PLEASE KEEP ENTRANCE CLEAR\" = giữ lối vào thông thoáng → không đỗ xe, để đồ chắn trước lối vào.",
+  "img": "assets/thcs/bb/a25.jpg"
+ },
+ {
+  "key": "a26",
+  "q": "Look at this photo. Choose the statement that best describes it.",
+  "o": [
+   "They're working together at a desk.",
+   "They're helping each other move a computer.",
+   "They're handing out decorations.",
+   "They're arranging some furniture in a room."
+  ],
+  "a": 0,
+  "e": "Ảnh: một người ngồi trước máy tính, người kia đứng chỉ vào màn hình → họ đang làm việc cùng nhau tại bàn.",
+  "img": "assets/thcs/bb/a26.jpg"
+ },
+ {
+  "key": "a27",
+  "q": "Look at this photo. Choose the statement that best describes it.",
+  "o": [
+   "A purchase is being made.",
+   "The shopper is putting groceries in a plastic bag.",
+   "The woman is paying the cashier for the clothes.",
+   "There are some boxes under the counter."
+  ],
+  "a": 0,
+  "e": "Ảnh ở quầy thu ngân siêu thị, khách đang thanh toán → một giao dịch mua hàng đang diễn ra. Không thấy ai cho đồ vào túi hay mua quần áo.",
+  "img": "assets/thcs/bb/a27.jpg"
+ },
+ {
+  "key": "a28",
+  "q": "What does the sign mean?",
+  "o": [
+   "Recycle bottles and cans only.",
+   "Recycle paper only.",
+   "Reduce bottles only.",
+   "Reduce paper only."
+  ],
+  "a": 0,
+  "e": "Biểu tượng tái chế bao quanh chai thủy tinh và lon → khu vực tái chế chai và lon.",
+  "img": "assets/thcs/bb/a28.jpg"
+ },
+ {
+  "key": "a29",
+  "q": "What does the sign mean?",
+  "o": [
+   "You must cut down the trees.",
+   "You can cut down the trees.",
+   "You mustn't cut down the trees.",
+   "You should cut down the trees."
+  ],
+  "a": 2,
+  "e": "Hình rìu chặt cây bị gạch chéo = cấm chặt cây.",
+  "img": "assets/thcs/bb/a29.jpg"
+ },
+ {
+  "key": "a30",
+  "q": "What does the sign mean?",
+  "o": [
+   "Cars can go straight.",
+   "Cars cannot turn left.",
+   "Cars must turn right.",
+   "Cars aren't permitted to turn right."
+  ],
+  "a": 3,
+  "e": "Mũi tên rẽ phải kèm ô tô bị gạch chéo = cấm ô tô rẽ phải.",
+  "img": "assets/thcs/bb/a30.jpg"
+ },
+ {
+  "key": "a31",
+  "q": "What does the sign mean?",
+  "o": [
+   "There's a petrol station ahead.",
+   "There's a garage nearby.",
+   "There's a garage 100 metres away.",
+   "There's a petrol station 100 metres ahead."
+  ],
+  "a": 0,
+  "e": "Biển chỉ dẫn nền xanh có hình cây bơm xăng = phía trước có trạm xăng. Biển không ghi khoảng cách nên loại D; garage = xưởng sửa xe.",
+  "img": "assets/thcs/bb/a31.jpg"
+ },
+ {
+  "key": "a32",
+  "q": "What does the sign mean?",
+  "o": [
+   "You cannot go straight.",
+   "You can go at the speed of 60 km/h.",
+   "You aren't allowed to turn around.",
+   "You should be careful due to the crowd ahead."
+  ],
+  "a": 2,
+  "e": "Mũi tên quay đầu (chữ U) bị gạch chéo = cấm quay đầu xe.",
+  "img": "assets/thcs/bb/a32.jpg"
+ },
+ {
+  "key": "a33",
+  "q": "What does the sign mean?",
+  "o": [
+   "There are obstacles ahead.",
+   "You can turn left at the T-junction.",
+   "There's a hospital nearby.",
+   "No horns at night."
+  ],
+  "a": 0,
+  "e": "Biển tròn xanh có mũi tên chéo xuống bên phải là biển \"hướng phải đi vòng chướng ngại vật\": phía trước có vật cản/dải phân cách, xe phải đi sang phải. Các phương án còn lại không liên quan.",
+  "img": "assets/thcs/bb/a33.jpg"
+ },
+ {
+  "key": "a34",
+  "q": "What does the sign mean?",
+  "o": [
+   "There's a port nearby.",
+   "There's an overpass for pedestrians ahead.",
+   "Be careful! There are stairs nearby.",
+   "There's a tunnel at the end of the street."
+  ],
+  "a": 1,
+  "e": "Biển chỉ dẫn nền xanh có người đi lên bậc thang = cầu vượt dành cho người đi bộ phía trước.",
+  "img": "assets/thcs/bb/a34.jpg"
+ },
+ {
+  "key": "a35",
+  "q": "What does the sign mean?",
+  "o": [
+   "You are far away from the crossroads.",
+   "You aren't allowed to go at the crossroads.",
+   "There's a roundabout ahead.",
+   "Cars aren't allowed to go straight."
+  ],
+  "a": 2,
+  "e": "Tam giác cảnh báo có ba mũi tên chạy vòng tròn = phía trước có vòng xuyến (roundabout).",
+  "img": "assets/thcs/bb/a35.jpg"
+ },
+ {
+  "key": "a36",
+  "q": "What does the sign mean?",
+  "o": [
+   "The minimum speed is 30 km/h.",
+   "The maximum speed is 30 km/h.",
+   "The average speed is 30 km/h.",
+   "There are 30 barriers ahead."
+  ],
+  "a": 0,
+  "e": "Biển tròn NỀN XANH có số là biển tốc độ tối thiểu: không được chạy chậm hơn 30 km/h. Tốc độ tối đa dùng biển tròn viền đỏ nền trắng.",
+  "img": "assets/thcs/bb/a36.jpg"
+ },
+ {
+  "key": "a37",
+  "q": "What does the sign mean?",
+  "o": [
+   "Motorcyclists are permitted to go on this street.",
+   "Motorcyclists aren't allowed to go on this street.",
+   "All vehicles can go on this street.",
+   "This street is for motorcyclists only."
+  ],
+  "a": 1,
+  "e": "Xe máy bị gạch chéo trong vòng tròn đỏ = cấm xe máy đi vào đường này.",
+  "img": "assets/thcs/bb/a37.jpg"
+ },
+ {
+  "key": "a38",
+  "q": "What does the sign mean?",
+  "o": [
+   "This road is only for motorbikes.",
+   "This road is only for cars.",
+   "This road is only for cars and motorbikes.",
+   "Cars and motorbikes are forbidden to go on this road."
+  ],
+  "a": 2,
+  "e": "Biển chỉ dẫn nền xanh có hình ô tô và xe máy = đường dành cho ô tô và xe máy.",
+  "img": "assets/thcs/bb/a38.jpg"
+ },
+ {
+  "key": "a39",
+  "q": "What does the sign mean?",
+  "o": [
+   "There are pedestrians crossing ahead.",
+   "There are barriers ahead.",
+   "Pedestrians can't cross the road.",
+   "All vehicles must stop due to the barriers."
+  ],
+  "a": 0,
+  "e": "Biển nền xanh hình người đi trên vạch kẻ = nơi người đi bộ sang đường.",
+  "img": "assets/thcs/bb/a39.jpg"
+ },
+ {
+  "key": "a39b",
+  "q": "What does the sign mean?",
+  "o": [
+   "Be alert! There are pedestrians crossing in front of the library.",
+   "Be careful! There are walkers nearby.",
+   "All vehicles must stop because of the walkers.",
+   "No one is allowed to cross the road."
+  ],
+  "a": 1,
+  "e": "Tam giác vàng cảnh báo có người đi bộ trên vạch = chú ý có người đi bộ gần đây. Biển không nói về thư viện (A) và không bắt buộc dừng lại (C).",
+  "img": "assets/thcs/bb/a39b.jpg"
+ },
+ {
+  "key": "a40",
+  "q": "What does this warning light mean?",
+  "o": [
+   "The airbag is activated.",
+   "The airbag isn't working.",
+   "The airbag needs to be serviced.",
+   "Engage the airbag right now."
+  ],
+  "a": 2,
+  "e": "Đèn cảnh báo túi khí bật sáng trên bảng đồng hồ báo hệ thống túi khí có lỗi, cần mang xe đi kiểm tra, bảo dưỡng.",
+  "img": "assets/thcs/bb/a40.jpg"
+ },
+ {
+  "key": "a41",
+  "q": "What does the sign mean?",
+  "o": [
+   "You can go in the reverse direction.",
+   "You can turn around.",
+   "You cannot go in the reverse direction.",
+   "All vehicles can move on this road."
+  ],
+  "a": 2,
+  "e": "Vòng tròn đỏ có vạch trắng nằm ngang = cấm đi ngược chiều.",
+  "img": "assets/thcs/bb/a41.jpg"
+ },
+ {
+  "key": "a42",
+  "q": "What does the sign mean?",
+  "o": [
+   "You are allowed to move ahead.",
+   "You can turn left.",
+   "The speed limit is 60 km/h.",
+   "You are forbidden to go straight."
+  ],
+  "a": 3,
+  "e": "Mũi tên đi thẳng bị gạch chéo = cấm đi thẳng.",
+  "img": "assets/thcs/bb/a42.jpg"
+ },
+ {
+  "key": "a43",
+  "q": "What does the sign mean?",
+  "o": [
+   "You can turn left.",
+   "You can go straight.",
+   "You cannot turn left or go straight.",
+   "You are allowed to turn left and go straight."
+  ],
+  "a": 2,
+  "e": "Mũi tên rẽ trái và đi thẳng cùng bị gạch chéo = cấm rẽ trái và cấm đi thẳng.",
+  "img": "assets/thcs/bb/a43.jpg"
+ },
+ {
+  "key": "a44",
+  "q": "What does the sign mean?",
+  "o": [
+   "Vans can move on this road.",
+   "Vans are forbidden to move on this road.",
+   "No vehicles, please!",
+   "Vans over 20 tons can continue going."
+  ],
+  "a": 1,
+  "e": "Xe tải bị gạch chéo = cấm xe tải đi vào đường này (chỉ cấm loại xe này, không cấm mọi phương tiện).",
+  "img": "assets/thcs/bb/a44.jpg"
+ },
+ {
+  "key": "b1",
+  "q": "What does the sign say?",
+  "o": [
+   "You mustn't drive after drinking.",
+   "You shouldn't drink after taking medicine.",
+   "You must be careful with drunk drivers.",
+   "You must drive carefully."
+  ],
+  "a": 0,
+  "e": "Ly rượu và ô tô trong vòng tròn bị gạch chéo = không được lái xe sau khi uống rượu.",
+  "img": "assets/thcs/bb/b1.jpg"
+ },
+ {
+  "key": "b2",
+  "q": "What does the sign say?",
+  "o": [
+   "Accident-prone area.",
+   "Areas with no pedestrians.",
+   "Pedestrians are not allowed.",
+   "Pedestrians must not turn left."
+  ],
+  "a": 2,
+  "e": "Hình người đi bộ bị gạch chéo = cấm người đi bộ.",
+  "img": "assets/thcs/bb/b2.jpg"
+ },
+ {
+  "key": "b3",
+  "q": "The sign tells you to:",
+  "o": [
+   "ride a bike to throw a car away.",
+   "ride a bike and play with a toy car.",
+   "take a ride around the bin.",
+   "travel by bike instead of by car to save energy."
+  ],
+  "a": 3,
+  "e": "Người đi xe đạp vứt chiếc ô tô (đồ chơi) vào thùng rác = hãy đi xe đạp thay cho ô tô để tiết kiệm năng lượng.",
+  "img": "assets/thcs/bb/b3.jpg"
+ },
+ {
+  "key": "b4",
+  "q": "You might see this sign on a highway. It tells you:",
+  "o": [
+   "Driving speed is limited to 50 km/h.",
+   "Your driving speed must be over 50 km/h.",
+   "Your driving must be 50 km/h above the speed limit.",
+   "The minimum speed of a vehicle cannot be lower than 50 km/h."
+  ],
+  "a": 0,
+  "e": "Vòng tròn viền đỏ nền trắng ghi 50 km/h = tốc độ tối đa 50 km/h. Tốc độ tối thiểu (D) dùng biển nền xanh.",
+  "img": "assets/thcs/bb/b4.jpg"
+ },
+ {
+  "key": "b6",
+  "q": "When you see this sign, it means:",
+  "o": [
+   "There's wind ahead.",
+   "There's a corner ahead.",
+   "There's a roundabout ahead.",
+   "There is an intersection ahead."
+  ],
+  "a": 2,
+  "e": "Biển tam giác có ba mũi tên chạy vòng tròn = phía trước có vòng xuyến.",
+  "img": "assets/thcs/bb/b6.jpg"
+ },
+ {
+  "key": "b8",
+  "q": "What does this sign say?",
+  "o": [
+   "Turn off the lights.",
+   "Stop wasting electricity.",
+   "Keep the lights down.",
+   "Remove the lights."
+  ],
+  "a": 0,
+  "e": "Ngón tay bấm công tắc kèm chữ OFF = hãy tắt đèn (tắt điện).",
+  "img": "assets/thcs/bb/b8.jpg"
+ },
+ {
+  "key": "b9",
+  "q": "In order not to be infected with coronavirus, we should ___.",
+  "o": [
+   "use a face mask only in hospital.",
+   "cover our mouth with a thick face mask.",
+   "wear a face mask to avoid the crowd.",
+   "wear a face mask when we are around other people."
+  ],
+  "a": 3,
+  "e": "Hình người đeo khẩu trang: hãy đeo khẩu trang khi ở gần người khác. A sai vì không chỉ ở bệnh viện; B, C không phải thông điệp chính.",
+  "img": "assets/thcs/bb/b9.jpg"
+ },
+ {
+  "key": "b10",
+  "q": "To protect yourself from COVID-19, you should ___.",
+  "o": [
+   "wash your hands with soap and water regularly.",
+   "drink water after washing hands.",
+   "rub your hands carefully to kill viruses.",
+   "hold water in your hands."
+  ],
+  "a": 0,
+  "e": "Hình bàn tay rửa dưới vòi nước với bọt xà phòng = rửa tay thường xuyên bằng xà phòng và nước.",
+  "img": "assets/thcs/bb/b10.jpg"
+ },
+ {
+  "key": "b11",
+  "q": "On the way, you can see this sign. It warns that:",
+  "o": [
+   "You have to let other vehicles go past before you move onto the road.",
+   "Other drivers have to give way to you.",
+   "It's necessary to get out of this way.",
+   "The way ahead is dangerous."
+  ],
+  "a": 0,
+  "e": "Biển GIVE WAY (tam giác ngược) = nhường đường: phải để xe khác đi qua trước khi bạn đi vào đường.",
+  "img": "assets/thcs/bb/b11.jpg"
+ },
+ {
+  "key": "b12",
+  "q": "This warning means:",
+  "o": [
+   "It is the area for people who smoke.",
+   "Social Media is a new cigarette brand.",
+   "We shouldn't smoke more than 3 cigarettes a day.",
+   "We are now addicted to social media."
+  ],
+  "a": 3,
+  "e": "Bao thuốc lá ghi \"Social Media\" so sánh mạng xã hội với thuốc lá: chúng ta đang \"nghiện\" mạng xã hội như nghiện thuốc.",
+  "img": "assets/thcs/bb/b12.jpg"
+ },
+ {
+  "key": "b13",
+  "q": "Look at this sign. What should we do when we see the sign?",
+  "o": [
+   "We should stop driving and hire a motorcycle to ride.",
+   "We should be careful with motorcycles crossing the road.",
+   "We should look for another way to travel or we will be fined.",
+   "We should ask the policeman for help."
+  ],
+  "a": 2,
+  "e": "Ô tô và xe máy bị gạch chéo = cấm ô tô và xe máy → phải đi đường khác, nếu không sẽ bị phạt.",
+  "img": "assets/thcs/bb/b13.jpg"
+ },
+ {
+  "key": "b14",
+  "q": "At the corner of the road, when you see this sign, it says:",
+  "o": [
+   "Don't move.",
+   "Go on moving.",
+   "Don't take anyone along.",
+   "Run fast."
+  ],
+  "a": 0,
+  "e": "Biển STOP có hình hai học sinh (do người hướng dẫn qua đường cầm) = dừng lại cho học sinh qua đường.",
+  "img": "assets/thcs/bb/b14.jpg"
+ },
+ {
+  "key": "b15",
+  "q": "On the way, you can see this sign. It warns that:",
+  "o": [
+   "The straight road you are coming from has ended.",
+   "Trucks are not allowed.",
+   "Drivers can park here.",
+   "All types of motorcycles are not allowed on this street."
+  ],
+  "a": 1,
+  "e": "Xe tải bị gạch chéo = cấm xe tải.",
+  "img": "assets/thcs/bb/b15.jpg"
+ },
+ {
+  "key": "b16",
+  "q": "You can see this sign on the computer. It means:",
+  "o": [
+   "No emails are coming today.",
+   "Don't forget to close your envelope.",
+   "Be careful with virus spam in your mailbox.",
+   "You can't see the envelope opened."
+  ],
+  "a": 2,
+  "e": "Phong bì thư điện tử (@) có chữ SPAM và dấu chấm than cảnh báo = cẩn thận với thư rác, thư chứa virus trong hộp thư.",
+  "img": "assets/thcs/bb/b16.jpg"
+ },
+ {
+  "key": "b17",
+  "q": "This sign means:",
+  "o": [
+   "The road curves right, then turns left.",
+   "Advance warning of a winding road.",
+   "Advance warning of a low-speed sharp left curve.",
+   "Advance warning of a gentle left curve."
+  ],
+  "a": 2,
+  "e": "Biển hình thoi vàng có mũi tên gập vuông góc sang trái = sắp có khúc cua gấp bên trái, phải giảm tốc. Đường cong nhẹ thì mũi tên uốn cong, không gập vuông.",
+  "img": "assets/thcs/bb/b17.jpg"
+ },
+ {
+  "key": "b18",
+  "q": "This sign means:",
+  "o": [
+   "Pedestrians only, no vehicle traffic.",
+   "Pedestrians stop.",
+   "School advance warning: you're entering a school zone.",
+   "Slow down, pedestrians crossing ahead."
+  ],
+  "a": 2,
+  "e": "Biển ngũ giác vàng chanh có hình hai học sinh = sắp vào khu vực trường học.",
+  "img": "assets/thcs/bb/b18.jpg"
+ },
+ {
+  "key": "b20",
+  "q": "The sign says:",
+  "o": [
+   "You should use more water.",
+   "You shouldn't use water.",
+   "You should turn off the tap.",
+   "You should save water for our children."
+  ],
+  "a": 3,
+  "e": "\"Please Don't Waste Water – Protect the environment for our children\" = đừng lãng phí nước, hãy tiết kiệm nước vì con cháu.",
+  "img": "assets/thcs/bb/b20.jpg"
+ },
+ {
+  "key": "b23",
+  "q": "Look at this sign. What does it tell you?",
+  "o": [
+   "You can't wash your hands before meals.",
+   "You want to have some soap to wash your hands.",
+   "Your hands need some water.",
+   "You must wash your hands before meals."
+  ],
+  "a": 3,
+  "e": "Biển \"WASH YOUR HANDS\" yêu cầu rửa tay → phải rửa tay (trước bữa ăn). A ngược nghĩa; B, C không phải yêu cầu.",
+  "img": "assets/thcs/bb/b23.jpg"
+ },
+ {
+  "key": "b24",
+  "q": "At a public place, when we see this sign, it means:",
+  "o": [
+   "You can park here.",
+   "This is a path for cars only.",
+   "Only bikes are allowed here.",
+   "You are allowed to drive cars here."
+  ],
+  "a": 2,
+  "e": "\"BIKE PATH\" kèm ô tô bị gạch chéo = đường dành riêng cho xe đạp, ô tô không được đi.",
+  "img": "assets/thcs/bb/b24.jpg"
+ },
+ {
+  "key": "b26",
+  "q": "At a public place, when we see this sign, it means:",
+  "o": [
+   "Washing your hands after using public services is extremely necessary.",
+   "Washing your hands is unnecessary.",
+   "You shouldn't wash your hands.",
+   "You should turn off the faucet."
+  ],
+  "a": 0,
+  "e": "Biển tròn xanh (hiệu lệnh) hình rửa tay dưới vòi = bắt buộc rửa tay (sau khi dùng dịch vụ công cộng).",
+  "img": "assets/thcs/bb/b26.jpg"
+ },
+ {
+  "key": "b27",
+  "q": "This sign means:",
+  "o": [
+   "School zone ahead.",
+   "Mall zone ahead.",
+   "Hospital ahead.",
+   "Movie theater ahead."
+  ],
+  "a": 2,
+  "e": "Biển xanh có giường bệnh và dấu thập đỏ = phía trước có bệnh viện.",
+  "img": "assets/thcs/bb/b27.jpg"
+ },
+ {
+  "key": "b28",
+  "q": "This sign means:",
+  "o": [
+   "You can swim here.",
+   "You must be careful.",
+   "You won't swim here.",
+   "You mustn't swim here."
+  ],
+  "a": 3,
+  "e": "Người bơi bị gạch chéo = cấm bơi.",
+  "img": "assets/thcs/bb/b28.jpg"
+ },
+ {
+  "key": "b30",
+  "q": "This sign says:",
+  "o": [
+   "You can't use water here.",
+   "You should save water.",
+   "You mustn't turn on the faucet.",
+   "You aren't allowed to turn off the faucet."
+  ],
+  "a": 1,
+  "e": "Vòi nước nhỏ giọt bị gạch chéo = đừng để nước chảy lãng phí → hãy tiết kiệm nước.",
+  "img": "assets/thcs/bb/b30.jpg"
+ }
+]
