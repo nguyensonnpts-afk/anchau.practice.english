@@ -1656,6 +1656,7 @@ function grammarTests(){
  return _gramT;
 }
 const DANG=[
+ {k:'Từ vựng và ngữ pháp',t:'Từ vựng và ngữ pháp',m:'Xác định từ loại và thì cần điền trước khi xem nghĩa đáp án. Gạch chân dấu hiệu thời gian, giới từ đi kèm và cụm từ cố định.'},
  {k:'Sắp xếp câu thành đoạn văn',t:'Sắp xếp câu thành đoạn văn',m:'Tìm câu mở đầu (giới thiệu chủ đề, không có đại từ thay thế), rồi nối các câu bằng từ nối (First, Then, However, Finally) và đại từ (it, they, this).'},
  {k:'Đọc điền từ',t:'Đọc điền từ',m:'Đọc cả câu chứa chỗ trống và câu sau. Xét từ loại, giới từ đi kèm, collocation (make a difference, take part in) và nghĩa của đoạn.'},
  {k:'Điền',t:'Điền câu, cụm từ vào đoạn văn',m:'Xem câu trước và sau chỗ trống để nắm mạch ý. Kiểm tra từ nối và đại từ ở đầu phương án có khớp với câu trước không.'},
@@ -1770,54 +1771,29 @@ const GRAM10=[
  ['phrasal','Cụm động từ','khac',(q,o,e)=>/cụm động từ|phrasal/i.test(e)||gW(o).filter(x=>new RegExp(`^[a-z]+ (${GPREP}|away|down|back)( (${GPREP}))?$`).test(x)).length>=3],
  ['prep','Giới từ','khac',(q,o,e)=>/giới từ|preposition/i.test(e)||gAll(o,new RegExp(`^(${GPREP})$`))||gAll(o,new RegExp(`^(${GPREP})\\s*[-–]\\s*(${GPREP})$`))],
 ];
-const GRAM10_CATS=[['thi','1','Thì của động từ'],['cau','2','Câu bị động, tường thuật, điều kiện, câu ước'],['menhde','3','Mệnh đề quan hệ và mệnh đề trạng ngữ'],['cautruc','4','Cấu trúc câu'],['khac','5','Giới từ, mạo từ, lượng từ, câu hỏi đuôi, cụm động từ'],['tuvung','6','Từ vựng, từ loại và giao tiếp']];
 function gramCls(q){const t=q.q.replace(/^Choose the correct answer[^\n]*\n/,''),e=q.e||'';for(const g of GRAM10)if(g[3](t,q.o,e))return g;return ['vocab','Từ vựng','tuvung']}
-/* Ngữ pháp › Ôn thi vào 10: câu Từ vựng và ngữ pháp của các đề THCS, phân loại theo chủ điểm (gramCls), mỗi nhóm chia bài khoảng 25 câu */
-function gram10Groups(){
- const GI=/^Choose the correct answer[^\n]*\n/,by={},seen=new Set(),order=[...GRAM10.map(g=>g[0]),'vocab'];
- thcsSections().forEach(({s})=>{if(!/^(Phần \d+ · )?Từ vựng và ngữ pháp/.test(s.title))return;s.questions.forEach(q=>{if(q.t!=='mc'||!q.o)return;
-  const k=q.q.replace(GI,'')+'|'+q.o.join('|');if(seen.has(k))return;seen.add(k);const g=gramCls(q);(by[g[2]]=by[g[2]]||[]).push({q:{...q,q:q.q.replace(GI,'')},k:g[0],name:g[1]})})});
- const tip={thi:'Gạch chân dấu hiệu thời gian (now, at the moment, since, for, yet, already, last, ago, tomorrow, by the time). Hành động đang xảy ra thì bị hành động khác xen vào: quá khứ tiếp diễn + when + quá khứ đơn.',
-  cau:'Điều kiện loại 1: If + hiện tại, will + V; loại 2: If + quá khứ (were), would + V. Wish + quá khứ đơn (hiện tại), wish + had V3 (quá khứ). Bị động: be + V3. Tường thuật: lùi thì, đổi đại từ và trạng từ.',
-  menhde:'Who thay người, which thay vật, whose + danh từ chỉ sở hữu, that không dùng sau dấu phẩy. Because/although + mệnh đề; because of/despite/in spite of + danh từ hoặc V-ing.',
-  cautruc:'So sánh hơn: adj-er/more + than; nhất: the + adj-est/most. too + adj + to V; adj + enough + to V; so + adj + that; such + (a) + adj + N + that. used to V (thói quen cũ), be used to V-ing (quen với). suggest + V-ing.',
-  khac:'Giới từ đi theo cụm cố định (interested in, good at). Mạo từ: a/an trước danh từ đếm được số ít chưa xác định, the khi đã xác định. Câu hỏi đuôi: khẳng định → đuôi phủ định và ngược lại.',
-  tuvung:'Xác định từ loại cần điền (danh, động, tính, trạng từ), rồi chọn nghĩa hợp ngữ cảnh. Tình huống giao tiếp: đọc kỹ câu trước, chọn câu đáp lịch sự và đúng ý.'};
- return GRAM10_CATS.filter(c=>by[c[0]]).map(([key,num,title])=>{const all=by[key].sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k)),n=Math.max(1,Math.round(all.length/25)),tests=[];
-  for(let i=0;i<n;i++){const part=all.slice(Math.round(all.length*i/n),Math.round(all.length*(i+1)/n)),secs=[];
-   part.forEach((x,j)=>{let s=secs[secs.length-1];if(!s||s.k!==x.k){s={k:x.k,title:x.name,passage:'',questions:[]};secs.push(s)}s.questions.push(x.q)});
-   secs[0].questions[0]={...secs[0].questions[0],q:'Choose the correct answer to each of the following questions.\n'+secs[0].questions[0].q};
-   tests.push({id:`db-np-${key}-${i+1}`,type:'thpt',back:'grammar',virt:true,level:'Ngữ pháp · Ôn thi vào 10',title:`Ngữ pháp ${num}. ${title} · Bài ${i+1}`,minutes:25,desc:tip[key],sections:secs.map(({k,...s})=>s),n:part.length})}
-  const subs=[...new Set(all.map(x=>x.name))].join(', ');
-  return {key:'np-'+key,num,title,desc:'Gồm: '+subs+'.',tip:tip[key],tests}});
-}
 function buildDb(){const d=window.DANGBAI_DATA||[],sg=d.filter(g=>g.key==='bienbao').flatMap(signGroups);
  return [...ngamGroups(),...d.flatMap(g=>g.key==='bienbao'?sg:g.key==='ngan'?[shortGroup(g)]:[g]),readGroup()].filter(Boolean)}
 const dbGroups=()=>_dbg||(_dbg=buildDb());
 function dbTests(){return dbGroups().flatMap(g=>g.tests)}
-let _g10=null;const g10Groups=()=>_g10||(_g10=gram10Groups());
-function virtTests(){return [...grammarTests(),...dangTests(),...dbTests(),...g10Groups().flatMap(g=>g.tests)]}
+function virtTests(){return [...grammarTests(),...dangTests(),...dbTests()]}
 function virtTries(id){return P().results.filter(r=>r.testId===id).length}
 function virtLast(id){const r=P().results.filter(x=>x.testId===id).slice(-1)[0];return r&&r.total?` · lần gần nhất ${r.score}/${r.total}`:''}
 VIEWS.grammar=()=>{
- const ts=grammarTests(),gs=g10Groups();
+ const ts=grammarTests();
  const topic=t=>{const g=t.g,tr=virtTries(t.id);return `<details class="card gcard"><summary><span class="gt">${h(g.t)}</span><span class="row" style="gap:6px">${tr?'<span class="tag ok">✓ Đã luyện</span>':''}<span class="tag">${t.n?t.n+' câu luyện':'Lý thuyết'}</span></span></summary>
   <h3>Công thức</h3><ul>${g.f.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
   <h3>Cách dùng</h3><ul>${g.u.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
   <h3>Dấu hiệu nhận biết</h3><p>${h(g.s)}</p>
   <h3>Ví dụ</h3><ul class="ex">${g.x.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
   ${t.n?`<button class="btn pri mt" onclick="go('test',{id:'${t.id}'})">${tr?'Luyện lại':'Luyện'} ${t.n} câu</button><span class="small muted"> ${virtLast(t.id)}</span>`:''}</details>`};
- return `<h1>Ngữ pháp</h1><p class="sub">Các chủ điểm ngữ pháp trọng tâm thi vào lớp 10. Phần Ôn thi vào 10 gồm các bài luyện khoảng 25 câu theo từng nhóm chủ điểm; phần Kiến thức ngữ pháp có công thức, cách dùng, dấu hiệu nhận biết, ví dụ và câu luyện lấy từ đề thật.</p>
- ${gs.length?`<h2 class="mt">Ôn thi vào 10</h2>${gs.map((g,i)=>dbGroupHtml(g,i===0)).join('')}`:''}
+ return `<h1>Ngữ pháp</h1><p class="sub">Các chủ điểm ngữ pháp trọng tâm thi vào lớp 10. Mỗi chủ điểm có công thức, cách dùng, dấu hiệu nhận biết, ví dụ và câu luyện lấy từ đề thật.</p>
  <h2 class="mt">Kiến thức ngữ pháp</h2>
  ${GRAM_CATS.map(([c,name,d])=>{const xs=ts.filter(t=>t.g.cat===c);return xs.length?`<h3 class="mt">${h(name)}</h3><p class="small muted" style="margin-top:0">${h(d)}</p><div class="gram">${xs.map(topic).join('')}</div>`:''}).join('')}`;
 };
 const dbCard=t=>{const tr=virtTries(t.id);return `<div class="card tcard${tr?' done':''}"><div class="row between"><span class="tag acc">Bài ${t.id.split('-').pop()}</span>${tr?'<span class="tag ok done-tag">✓ Đã làm</span>':''}</div>
   <p class="small muted mt">${t.n} câu · ${t.minutes} phút${virtLast(t.id)}</p>
   <button class="btn pri" onclick="go('test',{id:'${t.id}'})">${tr?'Làm lại':'Bắt đầu'}</button></div>`};
-const dbGroupHtml=(g,open)=>{const done=g.tests.filter(t=>virtTries(t.id)).length,nq=g.tests.reduce((a,t)=>a+t.n,0);return `<details class="card gcard mt"${open?' open':''}><summary><span class="gt">${h(g.num)}. ${h(g.title)}</span><span class="row" style="gap:6px">${done?`<span class="tag ok">✓ ${done}/${g.tests.length} bài</span>`:''}<span class="tag">${g.tests.length} bài · ${nq} câu</span></span></summary>
-  <p class="small muted">${h(g.desc)}</p><p class="small muted"><b>Mẹo:</b> ${h(g.tip)}</p>
-  <div class="grid g3 mt">${g.tests.map(dbCard).join('')}</div></details>`};
 VIEWS.dang=()=>{
  const ts=dangTests(),gs=dbGroups();
  return `<h1>Dạng bài</h1><p class="sub">Luyện riêng từng dạng bài hay gặp trong đề thi vào lớp 10. Mỗi bài 20–30 câu, có đáp án và giải thích chi tiết từng câu.</p>
