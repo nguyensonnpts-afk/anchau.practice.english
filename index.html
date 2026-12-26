@@ -1613,7 +1613,7 @@ VIEWS.thpt=()=>{
  <div class="grid g3">
  ${hubCard({style:ACC_STYLE,tag:'Luyện đề',title:'Luyện đề',desc:'Đề ôn tập theo từng trường, tính giờ, chấm điểm thang 10 và giải thích từng câu.',stat:`${ne} đề`,go:'exam'})}
  ${hubCard({style:BRAND_STYLE,tag:'Ngữ pháp',title:'Ngữ pháp',desc:'Tóm tắt công thức, cách dùng, dấu hiệu nhận biết của từng chủ điểm, kèm câu luyện tập lấy từ đề thật.',stat:`${GRAMMAR.length} chủ điểm · ${ng} chủ điểm có bài luyện`,go:'grammar'})}
- ${hubCard({skill:'Reading',tag:'Dạng bài',title:'Dạng bài',desc:'Luyện riêng phát âm, trọng âm, điền từ vào đoạn văn, biển báo, sắp xếp câu và các dạng khác, mỗi bài 20–30 câu có giải thích.',stat:`${nb} bài ôn thi vào 10 · ${nd} dạng từ đề trường`,go:'dang'})}
+ ${hubCard({skill:'Reading',tag:'Dạng bài',title:'Dạng bài',desc:'Luyện riêng phát âm, trọng âm, điền từ vào đoạn văn, biển báo, sắp xếp câu, đọc hiểu và các dạng khác, mỗi bài 20–30 câu có giải thích.',stat:`${nb} bài ôn thi vào 10 · ${nd} dạng từ đề trường`,go:'dang'})}
  </div>`;
 };
 
@@ -1647,7 +1647,6 @@ const DANG=[
  {k:'Sắp xếp câu thành đoạn văn',t:'Sắp xếp câu thành đoạn văn',m:'Tìm câu mở đầu (giới thiệu chủ đề, không có đại từ thay thế), rồi nối các câu bằng từ nối (First, Then, However, Finally) và đại từ (it, they, this).'},
  {k:'Đọc điền từ',t:'Đọc điền từ',m:'Đọc cả câu chứa chỗ trống và câu sau. Xét từ loại, giới từ đi kèm, collocation (make a difference, take part in) và nghĩa của đoạn.'},
  {k:'Điền',t:'Điền câu, cụm từ vào đoạn văn',m:'Xem câu trước và sau chỗ trống để nắm mạch ý. Kiểm tra từ nối và đại từ ở đầu phương án có khớp với câu trước không.'},
- {k:'Đọc hiểu',t:'Đọc hiểu',m:'Đọc câu hỏi trước, gạch từ khóa, dò vị trí trong bài. Câu hỏi ý chính: đọc câu đầu mỗi đoạn. Câu hỏi NOT TRUE: loại dần các phương án có trong bài.'},
  {k:'Viết lại câu và sắp xếp từ',t:'Viết lại câu và sắp xếp từ',m:'Xác định cấu trúc tương đương (hiện tại hoàn thành ↔ quá khứ đơn, câu ước, điều kiện, so sánh, bị động). Câu đúng phải giữ nguyên nghĩa và đúng ngữ pháp.'}
 ];
 function dangTests(){
@@ -1693,7 +1692,18 @@ function signGroup(g){
   tests.push({...t0,id:`db-${g.key}-${i+1}`,title:`${g.num}. ${g.title} · Bài ${i+1}`,sections:[{title:'Biển báo, thông báo và tin nhắn',passage:'',questions:qs}],n:qs.length})}
  return {...g,title:'Biển báo, thông báo và tin nhắn',desc:'Chọn câu diễn đạt đúng ý nghĩa của biển báo, thông báo hoặc tin nhắn ngắn.',tests:tests.map(t=>({...t,title:`${g.num}. Biển báo, thông báo và tin nhắn · Bài ${t.id.split('-').pop()}`}))};
 }
-const dbGroups=()=>_dbg||(_dbg=[...ngamGroups(),...(window.DANGBAI_DATA||[]).map(g=>g.key==='bienbao'?signGroup(g):g)]);
+/* Đọc hiểu (5): bài đọc trong phần Đọc hiểu của các đề THCS, mỗi bài nhỏ gồm 2 bài đọc */
+function readGroup(){
+ const ps=[],seen=new Set();
+ thcsSections().forEach(({s})=>{if(!/^(Phần \d+ · )?Đọc hiểu/.test(s.title)||!s.passage)return;const k=s.passage.slice(0,200);if(seen.has(k))return;seen.add(k);ps.push(s)});
+ if(!ps.length)return null;
+ const g={key:'dochieu',num:'5',title:'Đọc hiểu',desc:'Mỗi bài gồm 2 bài đọc, mỗi bài đọc 4–6 câu hỏi trắc nghiệm.',
+  tip:'Đọc câu hỏi trước, gạch từ khóa, dò vị trí trong bài. Câu hỏi ý chính: đọc câu đầu mỗi đoạn. Câu hỏi NOT TRUE: loại dần các phương án có trong bài. Câu hỏi từ vựng: đọc câu chứa từ đó và câu trước, sau.'},tests=[];
+ for(let i=0;i<ps.length;i+=2){const secs=ps.slice(i,i+2).map((s,j)=>({...s,title:'Passage '+(j+1)})),n=secs.reduce((a,s)=>a+s.questions.length,0),k=i/2+1;
+  tests.push({id:'db-dochieu-'+k,type:'thpt',back:'dang',virt:true,level:'Dạng bài · Ôn thi vào 10',title:`${g.num}. ${g.title} · Bài ${k}`,minutes:20,desc:g.tip,sections:secs,n})}
+ return {...g,tests};
+}
+const dbGroups=()=>_dbg||(_dbg=[...ngamGroups(),...(window.DANGBAI_DATA||[]).map(g=>g.key==='bienbao'?signGroup(g):g),readGroup()].filter(Boolean));
 function dbTests(){return dbGroups().flatMap(g=>g.tests)}
 function virtTests(){return [...grammarTests(),...dangTests(),...dbTests()]}
 function virtTries(id){return P().results.filter(r=>r.testId===id).length}
