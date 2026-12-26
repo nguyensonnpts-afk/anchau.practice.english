@@ -9,6 +9,9 @@ Sources (đáp án và giải thích đã gộp sẵn vào từng câu):
 Blanks in passages are written "(1) ____" and numbered from 1 inside each passage;
 they are renumbered to the question number inside each bài. Each group is cut into
 bài of roughly equal size (20–30 câu), 35 phút mỗi bài.
+
+Nhóm 1 (Ngữ âm: 1.1 Phát âm, 1.2 Trọng âm) không nằm ở đây: index.html tự tạo từ
+phần Ngữ âm của các đề trong data/thcs/thcs.js (hàm ngamGroups).
 """
 import json, os, re
 
@@ -18,16 +21,16 @@ OUT = os.path.join(HERE, "..", "data", "thcs", "dangbai.js")
 MINUTES = 35
 
 GROUPS = [
-    {"key": "ngan", "num": "1.1", "title": "Điền từ vào đoạn văn ngắn", "src": "short", "size": 25,
+    {"key": "ngan", "num": "2.1", "title": "Điền từ vào đoạn văn ngắn", "src": "short", "size": 25,
      "desc": "Thông báo, tờ rơi, quảng cáo ngắn với 4–6 chỗ trống.",
      "tip": "Đọc cả câu có chỗ trống. Xét từ loại, giới từ đi kèm, mạo từ và collocation (set a goal, take part in, cut down on)."},
-    {"key": "dai", "num": "1.2", "title": "Điền từ vào đoạn văn dài", "src": "long", "size": 25,
+    {"key": "dai", "num": "2.2", "title": "Điền từ vào đoạn văn dài", "src": "long", "size": 25,
      "desc": "Đoạn văn 5–6 chỗ trống về ngữ pháp, từ vựng, từ nối.",
      "tip": "Đọc lướt cả đoạn để nắm ý. Với từ nối, xét quan hệ giữa hai vế (nguyên nhân, kết quả, tương phản). Với từ loại, nhìn từ đứng trước và sau chỗ trống."},
-    {"key": "bienbao", "num": "2", "title": "Biển báo", "src": "signs", "size": 22,
+    {"key": "bienbao", "num": "3", "title": "Biển báo", "src": "signs", "size": 22,
      "desc": "Chọn câu diễn đạt đúng ý nghĩa của biển báo, ký hiệu hoặc thông báo ngắn.",
      "tip": "Xác định loại biển: tròn viền đỏ là cấm, tam giác là cảnh báo, nền xanh là chỉ dẫn. Đáp án đúng thường diễn đạt lại ý biển bằng từ khác (must, mustn't, not allowed)."},
-    {"key": "sapxep", "num": "3", "title": "Sắp xếp câu", "src": "sapxep", "size": 28,
+    {"key": "sapxep", "num": "4", "title": "Sắp xếp câu", "src": "sapxep", "size": 28,
      "desc": "Sắp xếp câu thành hội thoại, đoạn văn hoặc lá thư hoàn chỉnh.",
      "tip": "Hội thoại: câu hỏi đứng trước câu trả lời. Đoạn văn: tìm câu chủ đề, rồi theo từ nối (Firstly, Moreover, However, In conclusion) và đại từ (this, these, they). Thư: lời chào, mục đích, nội dung, lời kết."},
 ]

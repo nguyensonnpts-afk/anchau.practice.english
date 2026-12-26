@@ -1613,7 +1613,7 @@ VIEWS.thpt=()=>{
  <div class="grid g3">
  ${hubCard({style:ACC_STYLE,tag:'Luyện đề',title:'Luyện đề',desc:'Đề ôn tập theo từng trường, tính giờ, chấm điểm thang 10 và giải thích từng câu.',stat:`${ne} đề`,go:'exam'})}
  ${hubCard({style:BRAND_STYLE,tag:'Ngữ pháp',title:'Ngữ pháp',desc:'Tóm tắt công thức, cách dùng, dấu hiệu nhận biết của từng chủ điểm, kèm câu luyện tập lấy từ đề thật.',stat:`${GRAMMAR.length} chủ điểm · ${ng} chủ điểm có bài luyện`,go:'grammar'})}
- ${hubCard({skill:'Reading',tag:'Dạng bài',title:'Dạng bài',desc:'Luyện riêng điền từ vào đoạn văn, biển báo, sắp xếp câu và các dạng khác, mỗi bài 20–30 câu có giải thích.',stat:`${nb} bài ôn thi vào 10 · ${nd} dạng từ đề trường`,go:'dang'})}
+ ${hubCard({skill:'Reading',tag:'Dạng bài',title:'Dạng bài',desc:'Luyện riêng phát âm, trọng âm, điền từ vào đoạn văn, biển báo, sắp xếp câu, đọc hiểu và các dạng khác, mỗi bài 20–30 câu có giải thích.',stat:`${nb} bài ôn thi vào 10 · ${nd} dạng từ đề trường`,go:'dang'})}
  </div>`;
 };
 
@@ -1642,14 +1642,11 @@ function grammarTests(){
  return _gramT;
 }
 const DANG=[
- {k:'Ngữ âm',t:'Ngữ âm (phát âm, trọng âm)',m:'Đọc to từng từ, gạch phần được hỏi. Nhớ quy tắc đuôi -ed (/t/, /d/, /ɪd/), -s/es (/s/, /z/, /ɪz/); trọng âm: danh từ, tính từ 2 âm tiết thường nhấn âm 1, động từ 2 âm tiết thường nhấn âm 2.'},
  {k:'Từ vựng và ngữ pháp',t:'Từ vựng và ngữ pháp',m:'Xác định từ loại và thì cần điền trước khi xem nghĩa đáp án. Gạch chân dấu hiệu thời gian, giới từ đi kèm và cụm từ cố định.'},
  {k:'Thông báo',t:'Đọc thông báo',m:'Đọc câu hỏi trước, gạch từ khóa (thời gian, địa điểm, số tiền), rồi dò trong thông báo. Chú ý các từ chỉ điều kiện như only, must, not allowed.'},
- {k:'Biển báo',t:'Biển báo và tin nhắn ngắn',m:'Tìm ý chính: cấm, cho phép, cảnh báo hay hướng dẫn. Đáp án đúng thường diễn đạt lại ý biển báo bằng từ khác.'},
  {k:'Sắp xếp câu thành đoạn văn',t:'Sắp xếp câu thành đoạn văn',m:'Tìm câu mở đầu (giới thiệu chủ đề, không có đại từ thay thế), rồi nối các câu bằng từ nối (First, Then, However, Finally) và đại từ (it, they, this).'},
  {k:'Đọc điền từ',t:'Đọc điền từ',m:'Đọc cả câu chứa chỗ trống và câu sau. Xét từ loại, giới từ đi kèm, collocation (make a difference, take part in) và nghĩa của đoạn.'},
  {k:'Điền',t:'Điền câu, cụm từ vào đoạn văn',m:'Xem câu trước và sau chỗ trống để nắm mạch ý. Kiểm tra từ nối và đại từ ở đầu phương án có khớp với câu trước không.'},
- {k:'Đọc hiểu',t:'Đọc hiểu',m:'Đọc câu hỏi trước, gạch từ khóa, dò vị trí trong bài. Câu hỏi ý chính: đọc câu đầu mỗi đoạn. Câu hỏi NOT TRUE: loại dần các phương án có trong bài.'},
  {k:'Viết lại câu và sắp xếp từ',t:'Viết lại câu và sắp xếp từ',m:'Xác định cấu trúc tương đương (hiện tại hoàn thành ↔ quá khứ đơn, câu ước, điều kiện, so sánh, bị động). Câu đúng phải giữ nguyên nghĩa và đúng ngữ pháp.'}
 ];
 function dangTests(){
@@ -1660,8 +1657,53 @@ function dangTests(){
   return {id:'dang-'+(i+1),type:'thpt',back:'dang',virt:true,level:'Dạng bài',title:'Dạng bài · '+d.t,minutes:Math.max(5,Math.ceil(n*1.2)),desc:d.m,sections:secs,n,d}});
  return _dangT;
 }
-/* Ôn thi vào 10: bài luyện theo dạng (điền từ, biển báo, sắp xếp câu) – data/thcs/dangbai.js */
-const dbGroups=()=>window.DANGBAI_DATA||[];
+/* Ôn thi vào 10: bài luyện theo dạng (ngữ âm ở trên; điền từ, biển báo, sắp xếp câu – data/thcs/dangbai.js) */
+/* Ngữ âm (1.1 Phát âm, 1.2 Trọng âm): gom từ phần Ngữ âm của các đề THCS, bỏ câu trùng, chia bài khoảng 25 câu */
+const NGAM=[
+ {key:'phatam',num:'1.1',title:'Ngữ âm · Phát âm',min:15,ins:'Choose the word whose underlined part differs from the other three in pronunciation.',
+  desc:'Chọn từ có phần gạch chân được phát âm khác ba từ còn lại.',
+  tip:'Đọc to từng từ, chỉ để ý phần gạch chân. Đuôi -ed: /ɪd/ sau t, d; /t/ sau p, k, f, s, ʃ, tʃ; còn lại /d/. Đuôi -s/es: /ɪz/ sau s, z, ʃ, tʃ, dʒ; /s/ sau p, t, k, f, θ; còn lại /z/. Nhớ các chữ câm hay gặp: h (hour, honest), w (answer, write), l (half, talk), b (climb), k (know).'},
+ {key:'trongam',num:'1.2',title:'Ngữ âm · Trọng âm',min:15,ins:'Choose the word that differs from the other three in the position of primary stress.',
+  desc:'Chọn từ có trọng âm chính ở vị trí khác ba từ còn lại.',
+  tip:'Danh từ, tính từ 2 âm tiết thường nhấn âm 1; động từ 2 âm tiết thường nhấn âm 2. Từ đuôi -tion, -sion, -ic, -ity, -ical nhấn âm ngay trước đuôi. Đuôi -ee, -eer, -ese, -oo, -ique tự nhận trọng âm.'}
+];
+let _ngam=null;
+function ngamGroups(){
+ if(_ngam)return _ngam;
+ const pool={phatam:[],trongam:[]},seen=new Set();
+ thcsSections().forEach(({s})=>{if(!/^(Phần \d+ · )?Ngữ âm/.test(s.title))return;s.questions.forEach(q=>{if(q.t!=='mc'||!q.o)return;
+  const k=q.o.map(x=>x.toLowerCase()).sort().join('|');if(seen.has(k))return;seen.add(k);
+  pool[/\{\{/.test(q.o.join(''))?'phatam':'trongam'].push(q)})});
+ _ngam=NGAM.filter(g=>pool[g.key].length).map(g=>{const all=pool[g.key],nb=Math.max(1,Math.round(all.length/25));
+  const tests=[];for(let i=0;i<nb;i++){const qs=all.slice(Math.round(all.length*i/nb),Math.round(all.length*(i+1)/nb)).map((q,j)=>({...q,q:(j?'':g.ins+'\n')+q.q.split('\n').pop()}));
+   tests.push({id:`db-${g.key}-${i+1}`,type:'thpt',back:'dang',virt:true,level:'Dạng bài · Ôn thi vào 10',title:`${g.num}. ${g.title} · Bài ${i+1}`,minutes:g.min,desc:g.tip,sections:[{title:g.title.split(' · ')[1],passage:'',questions:qs}],n:qs.length})}
+  return {key:g.key,num:g.num,title:g.title,desc:g.desc,tip:g.tip,tests}});
+ return _ngam;
+}
+/* Biển báo (3): bài trong dangbai.js + phần Biển báo của các đề THCS, bỏ câu trùng, chia lại khoảng 22 câu một bài */
+const SIGN_INS=/^(Read|Look at) the sign[^\n]*\n/;
+let _dbg=null;
+function signGroup(g){
+ const all=[],seen=new Set(),add=q=>{if(q.t!=='mc'||!q.o)return;const k=q.o.map(x=>x.toLowerCase().trim()).sort().join('|');if(seen.has(k))return;seen.add(k);all.push({...q,q:q.q.replace(SIGN_INS,'')})};
+ g.tests.forEach(t=>t.sections.forEach(s=>s.questions.forEach(add)));
+ thcsSections().forEach(({s})=>{if(/^(Phần \d+ · )?Biển báo/.test(s.title))s.questions.forEach(add)});
+ const nb=Math.max(1,Math.round(all.length/22)),t0=g.tests[0]||{},tests=[];
+ for(let i=0;i<nb;i++){const qs=all.slice(Math.round(all.length*i/nb),Math.round(all.length*(i+1)/nb));qs[0]={...qs[0],q:'Look at the sign, notice or message and choose the correct answer.\n'+qs[0].q};
+  tests.push({...t0,id:`db-${g.key}-${i+1}`,title:`${g.num}. ${g.title} · Bài ${i+1}`,sections:[{title:'Biển báo, thông báo và tin nhắn',passage:'',questions:qs}],n:qs.length})}
+ return {...g,title:'Biển báo, thông báo và tin nhắn',desc:'Chọn câu diễn đạt đúng ý nghĩa của biển báo, thông báo hoặc tin nhắn ngắn.',tests:tests.map(t=>({...t,title:`${g.num}. Biển báo, thông báo và tin nhắn · Bài ${t.id.split('-').pop()}`}))};
+}
+/* Đọc hiểu (5): bài đọc trong phần Đọc hiểu của các đề THCS, mỗi bài nhỏ gồm 2 bài đọc */
+function readGroup(){
+ const ps=[],seen=new Set();
+ thcsSections().forEach(({s})=>{if(!/^(Phần \d+ · )?Đọc hiểu/.test(s.title)||!s.passage)return;const k=s.passage.slice(0,200);if(seen.has(k))return;seen.add(k);ps.push(s)});
+ if(!ps.length)return null;
+ const g={key:'dochieu',num:'5',title:'Đọc hiểu',desc:'Mỗi bài gồm 2 bài đọc, mỗi bài đọc 4–6 câu hỏi trắc nghiệm.',
+  tip:'Đọc câu hỏi trước, gạch từ khóa, dò vị trí trong bài. Câu hỏi ý chính: đọc câu đầu mỗi đoạn. Câu hỏi NOT TRUE: loại dần các phương án có trong bài. Câu hỏi từ vựng: đọc câu chứa từ đó và câu trước, sau.'},tests=[];
+ for(let i=0;i<ps.length;i+=2){const secs=ps.slice(i,i+2).map((s,j)=>({...s,title:'Passage '+(j+1)})),n=secs.reduce((a,s)=>a+s.questions.length,0),k=i/2+1;
+  tests.push({id:'db-dochieu-'+k,type:'thpt',back:'dang',virt:true,level:'Dạng bài · Ôn thi vào 10',title:`${g.num}. ${g.title} · Bài ${k}`,minutes:20,desc:g.tip,sections:secs,n})}
+ return {...g,tests};
+}
+const dbGroups=()=>_dbg||(_dbg=[...ngamGroups(),...(window.DANGBAI_DATA||[]).map(g=>g.key==='bienbao'?signGroup(g):g),readGroup()].filter(Boolean));
 function dbTests(){return dbGroups().flatMap(g=>g.tests)}
 function virtTests(){return [...grammarTests(),...dangTests(),...dbTests()]}
 function virtTries(id){return P().results.filter(r=>r.testId===id).length}
@@ -1681,9 +1723,9 @@ VIEWS.dang=()=>{
  const dbCard=t=>{const tr=virtTries(t.id);return `<div class="card tcard${tr?' done':''}"><div class="row between"><span class="tag acc">Bài ${t.id.split('-').pop()}</span>${tr?'<span class="tag ok done-tag">✓ Đã làm</span>':''}</div>
   <p class="small muted mt">${t.n} câu · ${t.minutes} phút${virtLast(t.id)}</p>
   <button class="btn pri" onclick="go('test',{id:'${t.id}'})">${tr?'Làm lại':'Bắt đầu'}</button></div>`};
- return `<h1>Dạng bài</h1><p class="sub">Luyện riêng từng dạng bài hay gặp trong đề thi vào lớp 10. Mỗi bài 20–30 câu, làm trong 35 phút, có đáp án và giải thích chi tiết từng câu.</p>
+ return `<h1>Dạng bài</h1><p class="sub">Luyện riêng từng dạng bài hay gặp trong đề thi vào lớp 10. Mỗi bài 20–30 câu, có đáp án và giải thích chi tiết từng câu.</p>
  ${gs.length?`<h2 class="mt">Ôn thi vào 10</h2>
- ${gs.map(g=>{const done=g.tests.filter(t=>virtTries(t.id)).length,nq=g.tests.reduce((a,t)=>a+t.n,0);return `<details class="card gcard mt"${g.key==='ngan'?' open':''}><summary><span class="gt">${h(g.num)}. ${h(g.title)}</span><span class="row" style="gap:6px">${done?`<span class="tag ok">✓ ${done}/${g.tests.length} bài</span>`:''}<span class="tag">${g.tests.length} bài · ${nq} câu</span></span></summary>
+ ${gs.map(g=>{const done=g.tests.filter(t=>virtTries(t.id)).length,nq=g.tests.reduce((a,t)=>a+t.n,0);return `<details class="card gcard mt"${g===gs[0]?' open':''}><summary><span class="gt">${h(g.num)}. ${h(g.title)}</span><span class="row" style="gap:6px">${done?`<span class="tag ok">✓ ${done}/${g.tests.length} bài</span>`:''}<span class="tag">${g.tests.length} bài · ${nq} câu</span></span></summary>
   <p class="small muted">${h(g.desc)}</p><p class="small muted"><b>Mẹo:</b> ${h(g.tip)}</p>
   <div class="grid g3 mt">${g.tests.map(dbCard).join('')}</div></details>`}).join('')}
  <h2 class="mt">Dạng bài từ đề theo trường</h2>`:''}
