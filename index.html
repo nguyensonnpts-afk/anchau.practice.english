@@ -1644,7 +1644,6 @@ function grammarTests(){
 const DANG=[
  {k:'Từ vựng và ngữ pháp',t:'Từ vựng và ngữ pháp',m:'Xác định từ loại và thì cần điền trước khi xem nghĩa đáp án. Gạch chân dấu hiệu thời gian, giới từ đi kèm và cụm từ cố định.'},
  {k:'Thông báo',t:'Đọc thông báo',m:'Đọc câu hỏi trước, gạch từ khóa (thời gian, địa điểm, số tiền), rồi dò trong thông báo. Chú ý các từ chỉ điều kiện như only, must, not allowed.'},
- {k:'Biển báo',t:'Biển báo và tin nhắn ngắn',m:'Tìm ý chính: cấm, cho phép, cảnh báo hay hướng dẫn. Đáp án đúng thường diễn đạt lại ý biển báo bằng từ khác.'},
  {k:'Sắp xếp câu thành đoạn văn',t:'Sắp xếp câu thành đoạn văn',m:'Tìm câu mở đầu (giới thiệu chủ đề, không có đại từ thay thế), rồi nối các câu bằng từ nối (First, Then, However, Finally) và đại từ (it, they, this).'},
  {k:'Đọc điền từ',t:'Đọc điền từ',m:'Đọc cả câu chứa chỗ trống và câu sau. Xét từ loại, giới từ đi kèm, collocation (make a difference, take part in) và nghĩa của đoạn.'},
  {k:'Điền',t:'Điền câu, cụm từ vào đoạn văn',m:'Xem câu trước và sau chỗ trống để nắm mạch ý. Kiểm tra từ nối và đại từ ở đầu phương án có khớp với câu trước không.'},
@@ -1682,7 +1681,19 @@ function ngamGroups(){
   return {key:g.key,num:g.num,title:g.title,desc:g.desc,tip:g.tip,tests}});
  return _ngam;
 }
-const dbGroups=()=>[...ngamGroups(),...(window.DANGBAI_DATA||[])];
+/* Biển báo (3): bài trong dangbai.js + phần Biển báo của các đề THCS, bỏ câu trùng, chia lại khoảng 22 câu một bài */
+const SIGN_INS=/^(Read|Look at) the sign[^\n]*\n/;
+let _dbg=null;
+function signGroup(g){
+ const all=[],seen=new Set(),add=q=>{if(q.t!=='mc'||!q.o)return;const k=q.o.map(x=>x.toLowerCase().trim()).sort().join('|');if(seen.has(k))return;seen.add(k);all.push({...q,q:q.q.replace(SIGN_INS,'')})};
+ g.tests.forEach(t=>t.sections.forEach(s=>s.questions.forEach(add)));
+ thcsSections().forEach(({s})=>{if(/^(Phần \d+ · )?Biển báo/.test(s.title))s.questions.forEach(add)});
+ const nb=Math.max(1,Math.round(all.length/22)),t0=g.tests[0]||{},tests=[];
+ for(let i=0;i<nb;i++){const qs=all.slice(Math.round(all.length*i/nb),Math.round(all.length*(i+1)/nb));qs[0]={...qs[0],q:'Look at the sign, notice or message and choose the correct answer.\n'+qs[0].q};
+  tests.push({...t0,id:`db-${g.key}-${i+1}`,title:`${g.num}. ${g.title} · Bài ${i+1}`,sections:[{title:'Biển báo, thông báo và tin nhắn',passage:'',questions:qs}],n:qs.length})}
+ return {...g,title:'Biển báo, thông báo và tin nhắn',desc:'Chọn câu diễn đạt đúng ý nghĩa của biển báo, thông báo hoặc tin nhắn ngắn.',tests:tests.map(t=>({...t,title:`${g.num}. Biển báo, thông báo và tin nhắn · Bài ${t.id.split('-').pop()}`}))};
+}
+const dbGroups=()=>_dbg||(_dbg=[...ngamGroups(),...(window.DANGBAI_DATA||[]).map(g=>g.key==='bienbao'?signGroup(g):g)]);
 function dbTests(){return dbGroups().flatMap(g=>g.tests)}
 function virtTests(){return [...grammarTests(),...dangTests(),...dbTests()]}
 function virtTries(id){return P().results.filter(r=>r.testId===id).length}
