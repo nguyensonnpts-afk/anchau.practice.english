@@ -287,7 +287,7 @@ nav.tabs button[data-sk=reading],nav.tabs button[data-sk=t-reading]{--tc:var(--c
 .subnav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.subnav .crumb{margin:0;font-weight:500}.subnav .crumb::after{content:"›";margin-left:6px;opacity:.6}
 @media (max-width:640px){.subnav .seg{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}.subnav .seg button{flex:none;padding:7px 12px}}
 .hub h2{margin:0 0 6px}.hub .btn{align-self:flex-start}
-.gram{display:grid;gap:12px}.gcard summary{display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;list-style:none}.gcard summary::-webkit-details-marker{display:none}
+.gram{display:grid;gap:12px}.v10box{margin-top:22px;padding:22px 24px 26px;background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-left:6px solid var(--accent);border-radius:18px}.v10box .v10h{margin:0 0 4px;font-size:1.75rem;font-weight:600;color:var(--accent)}.v10box h3{font-size:1.05rem;letter-spacing:.02em}@media(max-width:640px){.v10box{padding:16px 14px 18px}}.gcard summary{display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;list-style:none}.gcard summary::-webkit-details-marker{display:none}
 .gcard .gt{font-weight:500;font-size:17px}.gcard summary::before{content:"+";width:22px;flex:none;color:var(--muted);font-size:18px}.gcard[open] summary::before{content:"–"}.gcard summary{justify-content:flex-start}.gcard summary .row{margin-left:auto}
 .gcard h3{font-size:14px;margin:16px 0 6px;color:var(--muted);font-weight:500}.gcard ul{margin:0;padding-left:20px}.gcard li{margin:3px 0}.gcard p{margin:0}.gcard ul.ex li{font-style:italic}
 .volhead{display:flex;align-items:baseline;gap:12px;margin:30px 0 12px}
@@ -1789,7 +1789,7 @@ VIEWS.grammar=()=>{
   ${t.n?`<button class="btn pri mt" onclick="go('test',{id:'${t.id}'})">${tr?'Luyện lại':'Luyện'} ${t.n} câu</button><span class="small muted"> ${virtLast(t.id)}</span>`:''}</details>`};
  return `<h1>Ngữ pháp</h1>
  ${(()=>{const cat=([c,name,d],tag)=>{const xs=ts.filter(t=>t.g.cat===c);return xs.length?`<${tag} class="mt">${h(name)}</${tag}><p class="small muted" style="margin-top:0">${h(d)}</p><div class="gram">${xs.map(topic).join('')}</div>`:''};
-  return `<h2 class="mt">Ôn thi vào 10</h2>${GRAM_CATS.filter(x=>x[0]!=='tuvung').map(x=>cat(x,'h3')).join('')}${GRAM_CATS.filter(x=>x[0]==='tuvung').map(x=>cat(x,'h2')).join('')}`})()}`;
+  return `<section class="v10box"><h2 class="v10h">Ôn thi vào 10</h2>${GRAM_CATS.filter(x=>x[0]!=='tuvung').map(x=>cat(x,'h3')).join('')}</section>${GRAM_CATS.filter(x=>x[0]==='tuvung').map(x=>cat(x,'h2')).join('')}`})()}`;
 };
 const dbCard=t=>{const tr=virtTries(t.id);return `<div class="card tcard${tr?' done':''}"><div class="row between"><span class="tag acc">Bài ${t.id.split('-').pop()}</span>${tr?'<span class="tag ok done-tag">✓ Đã làm</span>':''}</div>
   <p class="small muted mt">${t.n} câu · ${t.minutes} phút${virtLast(t.id)}</p>
