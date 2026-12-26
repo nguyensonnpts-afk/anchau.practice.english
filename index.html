@@ -1788,8 +1788,8 @@ VIEWS.grammar=()=>{
   <h3>Ví dụ</h3><ul class="ex">${g.x.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
   ${t.n?`<button class="btn pri mt" onclick="go('test',{id:'${t.id}'})">${tr?'Luyện lại':'Luyện'} ${t.n} câu</button><span class="small muted"> ${virtLast(t.id)}</span>`:''}</details>`};
  return `<h1>Ngữ pháp</h1><p class="sub">Các chủ điểm ngữ pháp trọng tâm thi vào lớp 10. Mỗi chủ điểm có công thức, cách dùng, dấu hiệu nhận biết, ví dụ và câu luyện lấy từ đề thật.</p>
- <h2 class="mt">Kiến thức ngữ pháp</h2>
- ${GRAM_CATS.map(([c,name,d])=>{const xs=ts.filter(t=>t.g.cat===c);return xs.length?`<h3 class="mt">${h(name)}</h3><p class="small muted" style="margin-top:0">${h(d)}</p><div class="gram">${xs.map(topic).join('')}</div>`:''}).join('')}`;
+ ${(()=>{const cat=([c,name,d],tag)=>{const xs=ts.filter(t=>t.g.cat===c);return xs.length?`<${tag} class="mt">${h(name)}</${tag}><p class="small muted" style="margin-top:0">${h(d)}</p><div class="gram">${xs.map(topic).join('')}</div>`:''};
+  return `<h2 class="mt">Ôn thi vào 10</h2><p class="small muted" style="margin-top:0">Ngữ pháp trọng tâm thi vào lớp 10, chia theo 5 nhóm: Thì, Câu, Mệnh đề, Cấu trúc, Khác.</p>${GRAM_CATS.filter(x=>x[0]!=='tuvung').map(x=>cat(x,'h3')).join('')}${GRAM_CATS.filter(x=>x[0]==='tuvung').map(x=>cat(x,'h2')).join('')}`})()}`;
 };
 const dbCard=t=>{const tr=virtTries(t.id);return `<div class="card tcard${tr?' done':''}"><div class="row between"><span class="tag acc">Bài ${t.id.split('-').pop()}</span>${tr?'<span class="tag ok done-tag">✓ Đã làm</span>':''}</div>
   <p class="small muted mt">${t.n} câu · ${t.minutes} phút${virtLast(t.id)}</p>
