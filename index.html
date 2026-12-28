@@ -2840,15 +2840,15 @@ function saveTest(id){const title=$('#te-t').value.trim();if(!title){toast('Nh�
 /* --- Giao bài --- */
 VIEWS['t-assign']=()=>{
  const pre=R.pre;
- return `<h1>Giao bài</h1><p class="sub">Giao bộ từ, đề thi, bài luyện Ngữ pháp hoặc Dạng bài cho cả lớp hoặc từng học viên.</p>
+ return `<h1>Giao bài</h1><p class="sub">Giao bộ từ, đề thi, bài luyện Ngữ pháp hoặc Dạng bài cho cả lớp hoặc từng học viên. Tick nhiều bài (có thể ở nhiều loại khác nhau) để giao một lần.</p>
  <div class="grid g2"><div class="card"><h2>Giao bài mới</h2>
   <label class="f">Loại</label><div class="seg">${ASK().map(([k,l])=>`<button id="ak-${k}" onclick="asgKind('${k}')">${l}</button>`).join('')}</div>
-  <label class="f">Chọn</label><select id="a-ref" onchange="asgInfo()"></select><div id="a-info"></div>
+  <label class="f">Chọn bài <span class="muted">(tick được nhiều bài)</span></label><input type="text" id="a-q" placeholder="Tìm bài…" oninput="asgFilter()"><div id="a-list" style="max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:6px 10px;margin-top:6px"></div><div id="a-info"></div><div id="a-sum"></div>
   <label class="f">Giao cho</label>
   <label class="row small"><input type="checkbox" id="a-all" ${pre?'':'checked'} onchange="document.querySelectorAll('.a-stu').forEach(c=>{c.checked=false;c.disabled=this.checked})"> Cả lớp (kể cả học viên mới sau này)</label>
   <div style="max-height:200px;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:8px;margin-top:6px">${D.students.length?D.students.map(s=>`<label class="row small" style="padding:3px 0"><input type="checkbox" class="a-stu" value="${s.id}" ${pre===s.id?'checked':''} ${pre?'':'disabled'}> ${h(s.name)} <span class="muted">${h(s.group||'')}</span></label>`).join(''):'<span class="small muted">Chưa có học viên</span>'}</div>
   <div class="grid g2" style="gap:10px;grid-template-columns:1fr 1fr"><div><label class="f">Hạn nộp</label><input type="date" id="a-due"></div><div><label class="f">Lời nhắn</label><input type="text" id="a-note" placeholder="Tùy chọn"></div></div>
-  <button class="btn pri mt" onclick="saveAssign()">Giao bài</button>
+  <button class="btn pri mt" id="a-go" onclick="saveAssign()">Giao bài</button>
  </div>
  <div class="card"><h2>Đã giao</h2>${D.assignments.length?(()=>{const ORD=['Listening','Reading','Writing','Speaking','Thi 4 kỹ năng','Bộ từ','THCS','Ngữ pháp','Dạng bài','Đề thi'];const list=D.assignments.slice().reverse();const labs=[...new Set(list.map(asgLab))].sort((x,y)=>ORD.indexOf(x)-ORD.indexOf(y));
   return labs.map(lb=>`<h3 class="mt" style="margin-bottom:0">${h(lb)}</h3>`+list.filter(a=>asgLab(a)===lb).map(a=>{const it=asgItem(a);const who=a.to==='all'?D.students:D.students.filter(s=>a.to.includes(s.id));const done=who.filter(s=>assignDone(a,s.id)).length;
@@ -2867,23 +2867,38 @@ function asgKind(k){if(k==='test')k='L';if(!ASK().some(([x])=>x===k))k='L';aKind
  else if(k==='S')groups=[['Part 1',allP1().map(t=>[t.id,t.title])],['Part 2 & 3',allP2().map(t=>[t.id,t.cue])]];
  else if(k==='set'){const ss=allSets();groups=[...new Set(ss.map(x=>x.cat))].map(c=>[c,ss.filter(x=>x.cat===c).map(x=>[x.id,x.title])])}
  else groups=[['',(D.fulls||[]).filter(f=>f.by==='teacher').map(f=>[f.id,f.title])]];
- groups=groups.filter(g=>g[1].length);const n=groups.reduce((a,g)=>a+g[1].length,0);
- const opt=([v,l])=>`<option value="${v}">${h(l)}</option>`;
- $('#a-ref').innerHTML=groups.map(([g,o])=>g?`<optgroup label="${h(g)}">${o.map(opt).join('')}</optgroup>`:o.map(opt).join('')).join('');$('#a-ref').style.display=n?'':'none';asgInfo()}
-function asgInfo(){const el=$('#a-info');if(!el)return;const v=$('#a-ref').value;
- if(aKind!=='full'){el.innerHTML=v?'':'<div class="small muted mt">Chưa có mục nào để giao.</div>';return}
- const f=v&&fullById(v);
- el.innerHTML=f?`<div class="card mt" style="padding:12px 14px;box-shadow:none">${fullSummary(f)}<div class="row mt" style="gap:8px"><button class="btn sm ghost" onclick="asgRandFull()">Ghép ngẫu nhiên đề khác</button><button class="btn sm ghost" onclick="TFTAB='build';go('t-full')">Tự ghép đề</button><button class="btn sm danger" style="margin-left:auto" onclick="asgDelFull('${f.id}')">Xóa đề này</button></div></div>`
+ groups=groups.filter(g=>g[1].length);AGROUPS=groups;const n=groups.reduce((a,g)=>a+g[1].length,0);
+ const it=([v,l])=>`<label class="row small asg-it" style="padding:3px 0;align-items:flex-start" data-t="${h(l.toLowerCase())}"><input type="checkbox" class="a-it" value="${v}" ${ASEL.has(k+'|'+v)?'checked':''} onchange="asgTick(this)"> <span style="flex:1">${h(l)}${k==='full'&&fullById(v)?`<span style="display:block;margin-top:2px">${fullSummary(fullById(v))}</span>`:''}</span>${k==='full'?`<button class="btn sm danger" onclick="event.preventDefault();asgDelFull('${v}')">Xóa đề</button>`:''}</label>`;
+ $('#a-list').innerHTML=groups.map(([g,o],gi)=>`<div class="asg-g" data-g="${gi}">${g?`<label class="row small asg-gh" style="padding:6px 0 2px;border-bottom:1px solid var(--line)"><input type="checkbox" class="a-gh" onchange="asgGroup(${gi},this.checked)"> <b>${h(g)}</b> <span class="muted">${o.length}</span></label>`:''}${o.map(it).join('')}</div>`).join('');
+ $('#a-list').style.display=n?'':'none';$('#a-q').style.display=n>8?'':'none';$('#a-q').value='';asgInfo();asgSync()}
+let ASEL=new Map(),AGROUPS=[];
+function asgLabel(k,v){for(const [,o] of AGROUPS){const x=o.find(y=>y[0]===v);if(x)return x[1]}return v}
+function asgTick(el){const key=aKind+'|'+el.value;if(el.checked)ASEL.set(key,{k:aKind,ref:el.value,l:asgLabel(aKind,el.value)});else ASEL.delete(key);asgSync()}
+function asgGroup(gi,on){document.querySelectorAll(`.asg-g[data-g="${gi}"] .a-it`).forEach(c=>{if(c.closest('.asg-it').style.display==='none')return;c.checked=on;asgTick(c)});asgSync()}
+function asgFilter(){const q=$('#a-q').value.trim().toLowerCase();document.querySelectorAll('.asg-g').forEach(g=>{let any=false;g.querySelectorAll('.asg-it').forEach(x=>{const ok=!q||x.dataset.t.includes(q);x.style.display=ok?'':'none';if(ok)any=true});g.style.display=any?'':'none'});asgSync()}
+function asgUn(key){ASEL.delete(key);asgKind(aKind)}
+function asgClear(){ASEL.clear();asgKind(aKind)}
+function asgSync(){
+ document.querySelectorAll('.asg-g').forEach(g=>{const gh=g.querySelector('.a-gh');if(!gh)return;const cs=[...g.querySelectorAll('.a-it')].filter(c=>c.closest('.asg-it').style.display!=='none');const on=cs.filter(c=>c.checked).length;gh.checked=cs.length>0&&on===cs.length;gh.indeterminate=on>0&&on<cs.length});
+ const cnt={};ASEL.forEach(x=>cnt[x.k]=(cnt[x.k]||0)+1);ASK().forEach(([x,l])=>{const b=$('#ak-'+x);if(b)b.textContent=cnt[x]?`${l} (${cnt[x]})`:l});
+ const el=$('#a-sum');if(!el)return;const n=ASEL.size;const go=$('#a-go');if(go)go.textContent=n>1?`Giao ${n} bài`:'Giao bài';
+ const LAB=Object.fromEntries(ASK());
+ el.innerHTML=n?`<div class="row between mt" style="gap:8px"><b class="small">Đã chọn ${n} bài</b><button class="btn sm ghost" onclick="asgClear()">Bỏ chọn hết</button></div><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;max-height:140px;overflow:auto">${[...ASEL].map(([key,x])=>`<span class="tag gray" style="display:inline-flex;align-items:center;gap:4px">${x.l.includes(LAB[x.k])?'':h(LAB[x.k]||'')+' · '}${h(x.l)}<a href="javascript:void 0" title="Bỏ chọn" onclick="asgUn('${key}')" style="text-decoration:none;color:inherit;font-weight:700">×</a></span>`).join('')}</div>`:''}
+function asgInfo(){const el=$('#a-info');if(!el)return;const has=AGROUPS.some(g=>g[1].length);
+ if(aKind!=='full'){el.innerHTML=has?'':'<div class="small muted mt">Chưa có mục nào để giao.</div>';return}
+ el.innerHTML=has?`<div class="row mt" style="gap:8px"><button class="btn sm ghost" onclick="asgRandFull()">Ghép ngẫu nhiên đề khác</button><button class="btn sm ghost" onclick="TFTAB='build';go('t-full')">Tự ghép đề</button></div>`
   :`<div class="card mt" style="padding:14px;box-shadow:none;background:var(--accent-soft);border-color:transparent"><b class="small">Chưa có đề 4 kỹ năng nào để giao.</b><p class="small muted" style="margin:4px 0 10px">Ghép nhanh một đề ngẫu nhiên từ kho, hoặc tự tick chọn từng phần.</p><div class="row" style="gap:8px"><button class="btn sm pri" onclick="asgRandFull()">Ghép ngẫu nhiên 1 đề</button><button class="btn sm" onclick="TFTAB='build';go('t-full')">Tự ghép đề</button></div></div>`}
 function asgDelFull(id){const f=fullById(id);if(!f)return;const n=D.assignments.filter(a=>a.ref===id).length;
  if(!confirm(`Xóa đề "${f.title}" khỏi danh sách đã lưu?${n?`\nĐề này đang được giao ${n} lần, các lần giao đó cũng sẽ bị gỡ.`:''}\nBài học viên đã làm vẫn được giữ.`))return;
- D.fulls=D.fulls.filter(x=>x.id!==id);D.deleted=D.deleted||{};(D.deleted.fulls=D.deleted.fulls||[]).push(id);D.assignments=D.assignments.filter(a=>a.ref!==id);save();render();toast('Đã xóa đề')}
+ D.fulls=D.fulls.filter(x=>x.id!==id);D.deleted=D.deleted||{};(D.deleted.fulls=D.deleted.fulls||[]).push(id);D.assignments=D.assignments.filter(a=>a.ref!==id);ASEL.delete('full|'+id);save();render();toast('Đã xóa đề')}
 function asgRandFull(){const keep=FB;FB={tab:'L',vol:{L:'all',R:'all'}};['L','R','W','S'].forEach(fbRand);
  if(!['L','R','W','S'].every(fbHas)){FB=keep;toast('Kho đề chưa đủ 4 kỹ năng để ghép');return}
  D.fulls=D.fulls||[];const n=D.fulls.filter(f=>f.by==='teacher').length+1;const f=fbObj('Đề 4 kỹ năng số '+n,'teacher');D.fulls.push(f);save();FB=keep;
- asgKind('full');$('#a-ref').value=f.id;asgInfo();toast('Đã ghép '+f.title)}
-function saveAssign(){if(!$('#a-ref').value){toast(aKind==='full'?'Hãy ghép một đề 4 kỹ năng trước':'Chưa chọn bài để giao');return}const all=$('#a-all').checked;const to=all?'all':[...document.querySelectorAll('.a-stu:checked')].map(c=>c.value);if(!all&&!to.length){toast('Chọn ít nhất một học viên');return}
- D.assignments.push({id:uid('a'),kind:ASK_DATA[aKind],ref:$('#a-ref').value,to,due:$('#a-due').value||'',note:$('#a-note').value.trim(),created:Date.now()});save();toast('Đã giao bài. Nhớ gửi gói bài học cho học viên nếu các em học trên máy khác.');R.pre=null;render()}
+ ASEL.set('full|'+f.id,{k:'full',ref:f.id,l:f.title});asgKind('full');toast('Đã ghép '+f.title)}
+function saveAssign(){if(!ASEL.size){toast('Chưa chọn bài để giao');return}const all=$('#a-all').checked;const to=all?'all':[...document.querySelectorAll('.a-stu:checked')].map(c=>c.value);if(!all&&!to.length){toast('Chọn ít nhất một học viên');return}
+ const due=$('#a-due').value||'',note=$('#a-note').value.trim(),now=Date.now();let n=0;
+ ASEL.forEach(x=>{D.assignments.push({id:uid('a'),kind:ASK_DATA[x.k],ref:x.ref,to:Array.isArray(to)?to.slice():to,due,note,created:now});n++});
+ ASEL.clear();save();toast(`Đã giao ${n} bài. Nhớ gửi gói bài học cho học viên nếu các em học trên máy khác.`);R.pre=null;render()}
 
 /* --- Dữ liệu --- */
 VIEWS['t-data']=()=>`<h1>Dữ liệu & cài đặt</h1><p class="sub">Mọi dữ liệu được lưu ngay trong trình duyệt này. Dùng các nút dưới đây để chia sẻ giữa các máy.</p>
