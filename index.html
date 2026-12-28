@@ -290,6 +290,7 @@ nav.tabs button[data-sk=reading],nav.tabs button[data-sk=t-reading]{--tc:var(--c
 .gram{display:grid;gap:12px}.v10box{margin-top:22px;padding:22px 24px 26px;background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-left:6px solid var(--accent);border-radius:18px}.v10box .v10h{margin:0 0 4px;font-size:1.75rem;font-weight:600;color:var(--accent)}.v10box h3{font-size:1.05rem;letter-spacing:.02em}@media(max-width:640px){.v10box{padding:16px 14px 18px}}.gcard summary{display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;list-style:none}.gcard summary::-webkit-details-marker{display:none}
 .gcard .gt{font-weight:500;font-size:17px}.gcard summary::before{content:"+";width:22px;flex:none;color:var(--muted);font-size:18px}.gcard[open] summary::before{content:"–"}.gcard summary{justify-content:flex-start}.gcard summary .row{margin-left:auto}
 .gcard h3{font-size:14px;margin:16px 0 6px;color:var(--muted);font-weight:500}.gcard ul{margin:0;padding-left:20px}.gcard li{margin:3px 0}.gcard p{margin:0}.gcard ul.ex li{font-style:italic}
+.gsets{display:flex;flex-wrap:wrap;gap:8px}.gsets .btn{margin:0}
 .volhead{display:flex;align-items:baseline;gap:12px;margin:30px 0 12px}
 .volhead h2{margin:0}
 .volhead .vm{color:var(--muted);font-size:13px}
@@ -671,6 +672,7 @@ mark.mk{background:color-mix(in srgb,var(--mark) 60%,transparent);color:inherit;
 <script src="data/ielts/vol09-reading.js"></script>
 <script src="data/thcs/thcs.js"></script>
 <script src="data/thcs/dangbai.js"></script>
+<script src="data/thcs/grammar_sets.js"></script>
 <!--/IELTS-DATA-->
 <script>
 /* =========================================================
@@ -1652,6 +1654,10 @@ function grammarTests(){
  if(_gramT)return _gramT;
  const pool=[];thcsSections().forEach(({t,s})=>{if(s.passage||/Ngữ âm|Biển báo/.test(s.title))return;const vg=/Từ vựng và ngữ pháp/.test(s.title);s.questions.forEach(q=>{if(q.t==='mc')pool.push({q,src:t.title,vg})})});
  _gramT=GRAMMAR.map(g=>{const qs=pool.filter(({q,vg})=>(g.re.test(q.e||'')&&!(g.no&&g.no.test(q.e||'')))||(g.k&&vg&&gramCls(q)[0]===g.k)).map(x=>x.q);
+  const gs=(window.GRAM_SETS||{})[g.id];
+  if(gs&&gs.length){const sets=gs.map((x,i)=>{const n=x.sections.reduce((a,c)=>a+c.questions.length,0);
+    return {id:'np-'+g.id+'-'+(i+1),type:'thpt',back:'grammar',virt:true,level:'Ngữ pháp',title:'Ngữ pháp · '+g.t+' · '+x.title,minutes:Math.max(5,Math.ceil(n*1.2)),desc:'Trắc nghiệm và điền dạng đúng của động từ.',sections:x.sections,n,g}});
+   return {id:'np-'+g.id,virt:true,g,sets,n:sets.reduce((a,x)=>a+x.n,0)}}
   return {id:'np-'+g.id,type:'thpt',back:'grammar',virt:true,level:'Ngữ pháp',title:'Ngữ pháp · '+g.t,minutes:Math.max(5,Math.ceil(qs.length*1.2)),desc:'Câu luyện chọn từ các đề THCS theo trường.',sections:[{title:g.t,passage:'',questions:qs}],n:qs.length,g}});
  return _gramT;
 }
@@ -1776,17 +1782,18 @@ function buildDb(){const d=window.DANGBAI_DATA||[],sg=d.filter(g=>g.key==='bienb
  return [...ngamGroups(),...d.flatMap(g=>g.key==='bienbao'?sg:g.key==='ngan'?[shortGroup(g)]:[g]),readGroup()].filter(Boolean)}
 const dbGroups=()=>_dbg||(_dbg=buildDb());
 function dbTests(){return dbGroups().flatMap(g=>g.tests)}
-function virtTests(){return [...grammarTests(),...dangTests(),...dbTests()]}
+function virtTests(){return [...grammarTests().flatMap(t=>t.sets||[t]),...dangTests(),...dbTests()]}
 function virtTries(id){return P().results.filter(r=>r.testId===id).length}
 function virtLast(id){const r=P().results.filter(x=>x.testId===id).slice(-1)[0];return r&&r.total?` · lần gần nhất ${r.score}/${r.total}`:''}
 VIEWS.grammar=()=>{
  const ts=grammarTests();
- const topic=t=>{const g=t.g,tr=virtTries(t.id);return `<details class="card gcard"><summary><span class="gt">${h(g.t)}</span><span class="row" style="gap:6px">${tr?'<span class="tag ok">✓ Đã luyện</span>':''}<span class="tag">${t.n?t.n+' câu luyện':'Lý thuyết'}</span></span></summary>
+ const topic=t=>{const g=t.g,tr=t.sets?t.sets.filter(x=>virtTries(x.id)).length:virtTries(t.id);return `<details class="card gcard"><summary><span class="gt">${h(g.t)}</span><span class="row" style="gap:6px">${tr?`<span class="tag ok">✓ Đã luyện${t.sets?` ${tr}/${t.sets.length}`:''}</span>`:''}<span class="tag">${t.sets?t.sets.length+' bài · '+t.n+' câu':t.n?t.n+' câu luyện':'Lý thuyết'}</span></span></summary>
   <h3>Công thức</h3><ul>${g.f.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
   <h3>Cách dùng</h3><ul>${g.u.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
   <h3>Dấu hiệu nhận biết</h3><p>${h(g.s)}</p>
   <h3>Ví dụ</h3><ul class="ex">${g.x.map(x=>`<li>${h(x)}</li>`).join('')}</ul>
-  ${t.n?`<button class="btn pri mt" onclick="go('test',{id:'${t.id}'})">${tr?'Luyện lại':'Luyện'} ${t.n} câu</button><span class="small muted"> ${virtLast(t.id)}</span>`:''}</details>`};
+  ${t.sets?`<h3>Bài luyện</h3><div class="gsets">${t.sets.map(x=>{const d=virtTries(x.id);return `<button class="btn${d?'':' pri'}" onclick="go('test',{id:'${x.id}'})">${d?'✓ ':''}${h(x.title.split(' · ').pop())}<span class="small"> · ${x.n} câu${virtLast(x.id)}</span></button>`}).join('')}</div>`
+   :t.n?`<button class="btn pri mt" onclick="go('test',{id:'${t.id}'})">${tr?'Luyện lại':'Luyện'} ${t.n} câu</button><span class="small muted"> ${virtLast(t.id)}</span>`:''}</details>`};
  return `<h1>Ngữ pháp</h1>
  ${(()=>{const cat=([c,name,d],tag)=>{const xs=ts.filter(t=>t.g.cat===c);return xs.length?`<${tag} class="mt">${h(name)}</${tag}><p class="small muted" style="margin-top:0">${h(d)}</p><div class="gram">${xs.map(topic).join('')}</div>`:''};
   return `<section class="v10box"><h2 class="v10h">Ôn thi vào 10</h2>${GRAM_CATS.filter(x=>x[0]!=='tuvung').map(x=>cat(x,'h3')).join('')}</section>${GRAM_CATS.filter(x=>x[0]==='tuvung').map(x=>cat(x,'h2')).join('')}`})()}`;
