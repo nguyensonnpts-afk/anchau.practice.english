@@ -1230,8 +1230,8 @@ let curAudio=null;
 function sayWord(w,slow){const d=dictGet(w);if(curAudio){curAudio.pause();curAudio=null}
  if(d&&d.au&&!slow&&voiceRec()){try{if('speechSynthesis' in window)speechSynthesis.cancel();curAudio=new Audio(AU_BASE+d.au);curAudio.play().catch(()=>speak(w));return}catch(e){}}
  speak(w,slow?0.55:0.9)}
-const VDEF=10;
-function vcfg(setId,sid){const c=(P(sid).vcfg||{})[setId];return {n:c&&c.n!=null?c.n:VDEF,pause:!!(c&&c.pause),on:(!!c&&!c.off)||String(setId).startsWith('my-')}}
+const VDEF=10,VMIN=10;
+function vcfg(setId,sid){const c=(P(sid).vcfg||{})[setId];return {n:c&&c.n!=null?Math.max(VMIN,c.n):VDEF,pause:!!(c&&c.pause),on:(!!c&&!c.off)||String(setId).startsWith('my-')}}
 function vcfgSet(setId,o){const p=P();p.vcfg=p.vcfg||{};p.vcfg[setId]=Object.assign({n:VDEF,pause:false},p.vcfg[setId],o,{at:Date.now()});save()}
 const isToday=t=>t&&new Date(t).toDateString()===new Date().toDateString();
 const cardsOf=sid=>{const p=P(sid);p.cards=p.cards||{};return p.cards};
@@ -1289,9 +1289,9 @@ function todayBox(scope){const pl=todayPlan(U.id,scope),nr=pl.rev.length,nf=pl.f
  ${nr+nf?'':`<div class="small muted">${s&&!cf.on?'Bấm Bắt đầu học để thêm bộ này vào danh sách học mỗi ngày.':!s&&learnSets(U.id).every(x=>!x.words.length)?'Chưa có bộ từ nào đang học. Mở một bộ từ bên dưới và bấm Bắt đầu học.':'Xong hết bài hôm nay. Mai quay lại nhé!'}</div>`}</div>
  <button class="btn pri lg" onclick="lsStart('${scope||'all'}')" ${nr+nf||(s&&!cf.on)?'':'disabled'}>Bắt đầu học</button></div>
  ${s?`<div class="row mt" style="gap:8px;flex-wrap:wrap"><button class="btn sm" onclick="vcfgPick('${s.id}')">⚙ Mỗi ngày ${cf.n} từ mới</button><button class="btn sm ${cf.pause?'acc':'ghost'}" onclick="vcfgSet('${s.id}',{pause:${!cf.pause}});render();toast('${cf.pause?'Đã học tiếp từ mới':'Đã tạm dừng từ mới, từ đã học vẫn được ôn'}')">${cf.pause?'▶ Học tiếp từ mới':'⏸ Tạm dừng từ mới'}</button>${cf.on&&!s.my?`<button class="btn sm ghost" onclick="vcfgOff('${s.id}')" title="Bỏ bộ này khỏi danh sách học mỗi ngày">Bỏ khỏi danh sách học</button>`:''}</div>`:''}</div>`}
-function vcfgPick(id){const cf=vcfg(id);modal(`<h2>Mỗi ngày bao nhiêu từ mới?</h2><p class="small muted">Áp dụng cho bộ “${h(setById(id).title)}”. Ôn từ cũ không bị giới hạn.</p>
- <div class="chips">${[3,5,10,15,20,30,50].map(n=>`<button class="chip ${cf.n===n?'on':''}" onclick="vcfgSet('${id}',{n:${n}});modal('');render()">${n} từ</button>`).join('')}</div>
- <label class="f mt">Hoặc nhập số khác</label><div class="row" style="gap:8px;flex-wrap:nowrap"><input type="number" id="vc-n" min="0" max="200" value="${cf.n}" style="max-width:120px"><button class="btn pri" onclick="const n=Math.max(0,Math.min(200,parseInt($('#vc-n').value)||0));vcfgSet('${id}',{n});modal('');render()">Lưu</button></div>`)}
+function vcfgPick(id){const cf=vcfg(id);modal(`<h2>Mỗi ngày bao nhiêu từ mới?</h2><p class="small muted">Áp dụng cho bộ “${h(setById(id).title)}”. Tối thiểu ${VMIN} từ. Ôn từ cũ không bị giới hạn.</p>
+ <div class="chips">${[10,15,20,30,50].map(n=>`<button class="chip ${cf.n===n?'on':''}" onclick="vcfgSet('${id}',{n:${n}});modal('');render()">${n} từ</button>`).join('')}</div>
+ <label class="f mt">Hoặc nhập số khác (từ ${VMIN} đến 200)</label><div class="row" style="gap:8px;flex-wrap:nowrap"><input type="number" id="vc-n" min="${VMIN}" max="200" value="${cf.n}" style="max-width:120px"><button class="btn pri" onclick="const v=parseInt($('#vc-n').value)||0,n=Math.max(VMIN,Math.min(200,v));vcfgSet('${id}',{n});modal('');render();if(v<VMIN)toast('Tối thiểu ${VMIN} từ mới mỗi ngày, đã đặt ${VMIN} từ')">Lưu</button></div>`)}
 function vcfgOff(id){if(!confirm('Bỏ bộ này khỏi danh sách học mỗi ngày? Tiến độ đã học vẫn được giữ.'))return;vcfgSet(id,{off:true});render()}
 
 /* --- Buổi học --- */
