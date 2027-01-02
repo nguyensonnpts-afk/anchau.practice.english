@@ -1278,7 +1278,7 @@ const VGUIDE=`<details class="card vguide"><summary><b>Cách học từ vựng h
  <p><b>1. Vì sao từ cũ cứ quay lại?</b> Học xong bạn sẽ quên dần. App hẹn hỏi lại ngay trước lúc bạn quên. Mỗi lần nhớ được, lần hỏi sau giãn xa hơn: 1 ngày → 3 ngày → 1 tuần → 1 tháng…</p>
  <svg viewBox="0 0 420 120" class="vcurve" aria-hidden="true"><path d="M20 105H410M20 105V10" class="ax"/><path d="M28 18Q50 70 95 82" class="fg"/><path d="M28 18C40 60 60 90 90 104" class="fg2"/><path d="M95 82V18Q130 55 160 68V18Q200 45 240 55V18Q300 40 360 46V18Q385 30 405 34" class="ln"/>${[28,95,160,240,360].map(x=>`<circle cx="${x}" cy="18" r="4.5" class="dot"/>`).join('')}<text x="20" y="118">Học</text><text x="82" y="118">1 ngày</text><text x="145" y="118">3 ngày</text><text x="226" y="118">1 tuần</text><text x="345" y="118">1 tháng</text></svg>
  <p><b>2. Mỗi từ học qua 4 thẻ, thẻ nào cũng phải tự gõ ra từ:</b> ① Làm quen (nghe, nhìn từ rồi gõ lại, chỉ 1 lần) · ② Nghe + định nghĩa · ③ Nhìn nghĩa tiếng Việt rồi gõ từ · ④ Điền vào câu (mở khi đã nhớ vững, tối đa 10 thẻ/ngày). Gõ xong app hiện đủ nghĩa, định nghĩa, ví dụ và cách đọc; gõ sai thì tô chỗ sai.</p>
- <p><b>3. Mỗi ngày: ôn trước, học mới sau.</b> Bấm <b>Bắt đầu học</b>: app cho ôn hết từ cũ trước rồi mới hỏi có học từ mới không.</p>
+ <p><b>3. Mỗi ngày: ôn trước, học mới sau.</b> Bấm <b>Bắt đầu học</b>: app cho ôn hết từ cũ trước rồi chuyển sang học từ mới của ngày. Ôn xong và học xong từ mới mới tính là xong bài hôm nay.</p>
  <p><b>4. Chấm 5 mức thật lòng:</b> 1 Rất khó (hỏi lại ngay trong buổi) · 2 Khó (khoảng 1–2 giờ sau) · 3 Bình thường (khoảng 1 ngày) · 4 Dễ (khoảng 2–3 ngày) · 5 Rất dễ (khoảng 6 ngày). Nhớ càng chắc thì lần sau càng xa. Gõ sai thì chỉ chấm được mức 1–3.</p>
  <p><b>5. Tự chọn số từ mới mỗi ngày</b> bằng nút <b>⚙ Mỗi ngày N từ mới</b> ở mỗi bộ. Bộ nào chưa muốn học thì bấm <b>⏸ Tạm dừng từ mới</b>, từ đã học vẫn được ôn.</p></div></details>`;
 /* khung "Hôm nay" (trang Luyện từ và trang bộ từ) */
@@ -1296,6 +1296,9 @@ function vcfgOff(id){if(!confirm('Bỏ bộ này khỏi danh sách học mỗi n
 
 /* --- Buổi học --- */
 let LS=null;
+/* xong bài từ vựng của ngày = ôn hết từ cũ + học hết từ mới của ngày (kế hoạch 'all' rỗng) */
+function vdayMark(){try{const pl=todayPlan(U.id,'all');if(pl.rev.length||pl.fresh.length)return;const p=P();p.vday=p.vday||{};if(!p.vday[today()]){p.vday[today()]=Date.now();save()}}catch(e){}}
+function vdayState(sid){if((P(sid).vday||{})[today()])return 'done';try{const pl=todayPlan(sid,'all');return pl.rev.length||pl.fresh.length?'todo':''}catch(e){return ''}}
 function lsItem(x,k){return {set:x.set,w:x.w,k:k||x.k,key:wkey(x.set.id,x.w.w)}}
 function lsStart(scope){
  if(scope!=='all'&&!vcfg(scope).on)vcfgSet(scope,{off:false});
@@ -1310,8 +1313,8 @@ VIEWS.learn=()=>{
  if(!LS)return `<div class="crumb" onclick="go('vocab')">← Luyện từ</div><div class="card empty">Chưa có buổi học nào. <button class="btn pri" onclick="lsStart('all')">Bắt đầu học</button></div>`;
  const L=LS,back=`LS=null;${L.back}`;
  if(L.i>=L.q.length){
-  if(L.fresh.length)return `<div class="fc-wrap"><div class="card" style="text-align:center">${DONE_RING}<h2>Ôn xong ${L.done} lượt!</h2><p class="muted">Bạn muốn học tiếp <b>${L.fresh.length} từ mới</b> hôm nay không?</p><div class="row" style="justify-content:center"><button class="btn" onclick="${back}">Để sau</button><button class="btn pri" onclick="lsNew()">Học từ mới</button></div></div></div>`;
-  if(!L.cele){L.cele=1;setTimeout(celebrate,250)}
+  if(L.fresh.length)return `<div class="fc-wrap"><div class="card" style="text-align:center"><h2>Ôn xong ${L.done} lượt, còn ${L.fresh.length} từ mới</h2><p class="muted">Học nốt <b>${L.fresh.length} từ mới</b> của hôm nay thì mới tính là xong bài.</p><div class="row" style="justify-content:center"><button class="btn pri" onclick="lsNew()">Học tiếp ${L.fresh.length} từ mới →</button></div></div></div>`;
+  if(!L.cele){L.cele=1;setTimeout(celebrate,250);vdayMark()}
   return `<div class="fc-wrap"><div class="card" style="text-align:center">${DONE_RING}<h2>Xong bài hôm nay</h2><p class="muted">${L.done} lượt${L.newDone?` · ${L.newDone} từ mới`:''}${L.done?` · gõ đúng ${L.ok}/${L.done}`:''}. Các từ sẽ được hỏi lại đúng lúc bạn sắp quên.</p><button class="btn pri" onclick="${back}">Xong</button></div></div>`}
  const it=L.q[L.i],inf=wInfo(it.w),st=L.st||(L.st={res:null,hint:0});
  const left=L.q.length-L.i;const cz=it.k==='c4'?clozeOf(inf.w,inf.ex):null;const target=cz?cz.ans:inf.w;
@@ -1320,12 +1323,12 @@ VIEWS.learn=()=>{
  let prompt='';
  if(it.k==='c1')prompt=`<div class="lw">${h(inf.w)}</div><div class="row lcen">${spk}<span class="ipa">${h(inf.ipa)}</span></div>`;
  else if(it.k==='c2')prompt=`<div class="row lcen">${spk}<button class="spk" title="Đọc chậm" onclick="sayWord('${jsq(inf.w)}',1)">🐢</button><span class="ipa">${h(inf.ipa)}</span></div><div class="ldef">${inf.def?h(inf.def):`<span class="muted">Nghe rồi gõ lại từ</span>`}</div>`;
- else if(it.k==='c3')prompt=`<div class="lvi">${h(inf.vi)}</div>${inf.pos?`<div class="small muted">(${h(inf.pos)})</div>`:''}${st.res?'':`<button class="hintb" onclick="LS.st.hint++;render()">💡 Gợi ý</button>`}${st.hint?`<div class="lhint">${h(target.split('').map((c,i)=>i<st.hint||c===' '?c:'_').join(' '))}</div>`:''}`;
+ else if(it.k==='c3')prompt=`<div class="lvi">${h(inf.vi)}</div>${inf.pos?`<div class="small muted">(${h(inf.pos)})</div>`:''}${st.res||st.hint>=Math.min(3,target.replace(/\s/g,'').length-1)?'':`<button class="hintb" onclick="LS.st.hint++;render()">💡 Gợi ý${st.hint?` (${st.hint}/${Math.min(3,target.replace(/\s/g,'').length-1)})`:''}</button>`}${st.hint?`<div class="lhint">${h(target.split('').map((c,i)=>i<st.hint||c===' '?c:'_').join(' '))}</div>`:''}`;
  else prompt=`<div class="lsent">${h(cz.pre)}<span class="blank">${st.res?h(cz.ans):'____'}</span>${h(cz.post)}</div>${st.res?'':`<button class="hintb" onclick="LS.st.hint=1;render()">${st.hint?'Nghĩa: '+h(inf.vi):'💡 Nghĩa'}</button>`}`;
  const rv=st.res?`<div class="lans ${st.res.ok?'ok':'bad'}">${st.res.ok?'<b>Chính xác!</b>':`<div>Bạn gõ: <span class="diff">${diffHtml(st.res.v,target)}</span></div><div>Đáp án: <b>${h(target)}</b></div>`}</div>
   <div class="linfo"><div class="row" style="gap:8px;align-items:baseline;flex-wrap:wrap"><b style="font-size:20px">${h(inf.w)}</b><span class="muted">${h(inf.pos)} ${h(inf.ipa)}</span>${spk}</div>
   <div><b>${h(inf.vi)}</b></div>${inf.def?`<div class="small">${h(inf.def)}</div>`:''}${inf.ex?`<div class="small muted"><i>“${h(inf.ex)}”</i></div>`:''}</div>
-  ${it.k==='c1'?`<button class="btn pri mt" style="width:100%" onclick="lsNext()">Tiếp →</button>`:`<div class="small muted mt" style="text-align:center">${st.res.ok?'Bạn nhớ từ này thế nào?':'Gõ sai nên chỉ chấm được mức 1–3'}</div><div class="rate r5">${RATES.map(([q,l,c])=>{const off=!st.res.ok&&q>3;return `<button class="${c}" ${off?'disabled title="Gõ sai nên không chấm Dễ / Rất dễ"':`onclick="lsRate(${q})"`}><b>${q}</b> ${l}<small>${off?'gõ sai':ivText(nextIv((cardsOf()[it.key]||{})[it.k],q))}</small></button>`}).join('')}</div>`}`:
+  ${it.k==='c1'?`<button class="btn pri mt" style="width:100%" onclick="lsNext()">Tiếp →</button>`:`<div class="small muted mt" style="text-align:center">${!st.res.ok?'Gõ sai nên chỉ chấm được mức 1–3':st.hint?'Đã dùng gợi ý nên chỉ chấm được mức 1–3':'Bạn nhớ từ này thế nào?'}</div><div class="rate r5">${RATES.map(([q,l,c])=>{const off=(!st.res.ok||st.hint)&&q>3;return `<button class="${c}" ${off?`disabled title="${st.res.ok?'Đã dùng gợi ý':'Gõ sai'} nên không chấm Dễ / Rất dễ"`:`onclick="lsRate(${q})"`}><b>${q}</b> ${l}<small>${off?(st.res.ok?'đã dùng gợi ý':'gõ sai'):ivText(nextIv((cardsOf()[it.key]||{})[it.k],q))}</small></button>`}).join('')}</div>`}`:
   `<input type="text" id="lsin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="gõ từ ở đây…" onkeydown="if(event.key==='Enter')lsCheck()">
   <div class="row mt" style="justify-content:center;gap:8px"><button class="btn ghost" onclick="lsCheck(1)">Không nhớ</button><button class="btn pri" onclick="lsCheck()">Kiểm tra</button></div>`;
  return `<div class="fc-wrap"><div class="crumb" onclick="${back}">← Thoát buổi học</div>
@@ -1340,7 +1343,7 @@ function diffHtml(a,b){a=String(a||'');let out='';for(let i=0;i<a.length;i++){co
 function lsCheck(skip){const it=lsCur();if(!it||LS.st.res)return;const el=$('#lsin'),v=skip?'':(el?el.value:'');if(!skip&&!v.trim())return;
  const inf=wInfo(it.w);const cz=it.k==='c4'?clozeOf(inf.w,inf.ex):null;const target=cz?cz.ans:inf.w;const ok=norm(v)===norm(target);
  LS.st.res={ok,v};if(it.k!=='c1'){LS.done++;if(ok)LS.ok++}sayWord(inf.w);render()}
-function lsRate(q){const it=lsCur();if(!it||!LS.st.res)return;if(!LS.st.res.ok&&q>3){toast('Gõ sai nên chỉ chấm được mức 1–3');return}cardRate(it.key,it.k,q);
+function lsRate(q){const it=lsCur();if(!it||!LS.st.res)return;if((!LS.st.res.ok||LS.st.hint)&&q>3){toast(LS.st.res.ok?'Đã dùng gợi ý nên chỉ chấm được mức 1–3':'Gõ sai nên chỉ chấm được mức 1–3');return}cardRate(it.key,it.k,q);
  if(q===1){const pos=Math.min(LS.q.length,LS.i+4);LS.q.splice(pos,0,Object.assign({},it))}lsNext()}
 function lsNext(){const it=lsCur();if(it&&it.k==='c1'){const C=cardsOf();const r=C[it.key]=C[it.key]||{};if(!r.i){r.i=Date.now();r.at=Date.now();LS.newDone++;syncWordRec(it.key);bump();save()}}
  LS.i++;LS.st=null;render();scrollTo({top:0})}
@@ -2645,6 +2648,7 @@ function mergeData(inc){
   if(b.my){a.my=a.my||[];b.my.forEach(x=>{const i=a.my.findIndex(y=>y.id===x.id);if(i<0)a.my.push(x);else if((x.at||0)>(a.my[i].at||0))a.my[i]=x})}
   a.fullruns=a.fullruns||[];(b.fullruns||[]).forEach(r=>{const ex=a.fullruns.find(x=>x.id===r.id);if(!ex)a.fullruns.push(r);else for(const k in r.parts)if(r.parts[k])ex.parts[k]=r.parts[k]});
   for(const d in (b.activity||{}))a.activity[d]=Math.max(a.activity[d]||0,b.activity[d]);
+  if(b.vday){a.vday=a.vday||{};for(const d in b.vday)if(!a.vday[d])a.vday[d]=b.vday[d]}
   a.reports=a.reports||[];(b.reports||[]).forEach(x=>{const ex=a.reports.find(y=>y.id===x.id);if(!ex){a.reports.push(x);n.rep=(n.rep||0)+1}else if(x.done&&!ex.done)ex.done=x.done});
  }
  save();return n;
@@ -2660,8 +2664,8 @@ VIEWS['t-students']=()=>{
  const pending=rows.reduce((a,r)=>a+P(r.s.id).results.filter(x=>x.essay&&(x.essay.band==null||x.essay.band==='')).length,0);
  return `<div class="row between"><div><h1>Học viên</h1><p class="sub">${D.students.length} học viên${pending?` · <b style="color:var(--accent)">${pending} bài viết chờ chấm</b>`:''}</p></div>
  <div class="row"><button class="btn" onclick="importPack()">Nhập kết quả học viên</button><button class="btn pri" onclick="addStudentModal()">+ Thêm học viên</button></div></div>
- <div class="card tbl">${rows.length?`<table><thead><tr><th>Học viên</th><th>Mã</th><th>Từ đã học</th><th>Đã thuộc</th><th>Bài làm</th><th>Bài giao</th><th>Chuỗi ngày</th><th>14 ngày qua</th><th>Hoạt động gần nhất</th></tr></thead><tbody>
- ${rows.map(({s,m,asg})=>{const done=asg.filter(a=>assignDone(a,s.id)).length;return `<tr style="cursor:pointer" onclick="go('t-student',{id:'${s.id}'})"><td><b>${h(s.name)}</b>${s.group?`<div class="small muted">${h(s.group)}</div>`:''}</td><td><span class="tag gray">${h(s.code)}</span></td><td>${m.learned}</td><td>${m.mastered}</td><td>${m.tests}</td><td>${asg.length?`${done}/${asg.length}`:'–'}</td><td>${m.streak?`🔥 ${m.streak}`:'0'}</td><td>${heatMini(s.id,14)}</td><td class="small muted">${m.last?fdate(m.last):'Chưa học'}</td></tr>`}).join('')}
+ <div class="card tbl">${rows.length?`<table><thead><tr><th>Học viên</th><th>Mã</th><th>Từ đã học</th><th>Đã thuộc</th><th>Bài làm</th><th>Bài giao</th><th>Từ vựng hôm nay</th><th>Chuỗi ngày</th><th>14 ngày qua</th><th>Hoạt động gần nhất</th></tr></thead><tbody>
+ ${rows.map(({s,m,asg})=>{const done=asg.filter(a=>assignDone(a,s.id)).length;return `<tr style="cursor:pointer" onclick="go('t-student',{id:'${s.id}'})"><td><b>${h(s.name)}</b>${s.group?`<div class="small muted">${h(s.group)}</div>`:''}</td><td><span class="tag gray">${h(s.code)}</span></td><td>${m.learned}</td><td>${m.mastered}</td><td>${m.tests}</td><td>${asg.length?`${done}/${asg.length}`:'–'}</td><td>${(v=>v==='done'?'<span class="tag ok">Xong</span>':v==='todo'?'<span class="tag warn" style="white-space:nowrap">Chưa xong</span>':'–')(vdayState(s.id))}</td><td>${m.streak?`🔥 ${m.streak}`:'0'}</td><td>${heatMini(s.id,14)}</td><td class="small muted">${m.last?fdate(m.last):'Chưa học'}</td></tr>`}).join('')}
  </tbody></table>`:'<div class="empty">Chưa có học viên. Bấm "Thêm học viên" để tạo mã cho từng em, hoặc để học viên tự tạo hồ sơ ở màn hình đăng nhập.</div>'}</div>`;
 };
 function addStudentModal(){modal(`<h2>Thêm học viên</h2><p class="small muted">Mỗi dòng một học viên. Có thể thêm nhóm/lớp sau dấu |, ví dụ: <code>Nguyễn Văn An | IELTS tối T3</code></p><textarea id="newstu" placeholder="Nguyễn Văn An&#10;Trần Thị Bình | Lớp 12A"></textarea><div class="row mt"><button class="btn pri" onclick="addStudents()">Tạo mã</button><button class="btn ghost" onclick="modal('')">Hủy</button></div>`)}
