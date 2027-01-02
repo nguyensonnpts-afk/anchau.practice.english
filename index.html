@@ -1328,7 +1328,7 @@ VIEWS.learn=()=>{
  const rv=st.res?`<div class="lans ${st.res.ok?'ok':'bad'}">${st.res.ok?'<b>Chính xác!</b>':`<div>Bạn gõ: <span class="diff">${diffHtml(st.res.v,target)}</span></div><div>Đáp án: <b>${h(target)}</b></div>`}</div>
   <div class="linfo"><div class="row" style="gap:8px;align-items:baseline;flex-wrap:wrap"><b style="font-size:20px">${h(inf.w)}</b><span class="muted">${h(inf.pos)} ${h(inf.ipa)}</span>${spk}</div>
   <div><b>${h(inf.vi)}</b></div>${inf.def?`<div class="small">${h(inf.def)}</div>`:''}${inf.ex?`<div class="small muted"><i>“${h(inf.ex)}”</i></div>`:''}</div>
-  ${it.k==='c1'?`<button class="btn pri mt" style="width:100%" onclick="lsNext()">Tiếp →</button>`:`<div class="small muted mt" style="text-align:center">${st.res.ok?'Bạn nhớ từ này thế nào?':'Gõ sai nên chỉ chấm được mức 1–3'}</div><div class="rate r5">${RATES.map(([q,l,c])=>{const off=!st.res.ok&&q>3;return `<button class="${c}" ${off?'disabled title="Gõ sai nên không chấm Dễ / Rất dễ"':`onclick="lsRate(${q})"`}><b>${q}</b> ${l}<small>${off?'gõ sai':ivText(nextIv((cardsOf()[it.key]||{})[it.k],q))}</small></button>`}).join('')}</div>`}`:
+  ${it.k==='c1'?`<button class="btn pri mt" style="width:100%" onclick="lsNext()">Tiếp →</button>`:`<div class="small muted mt" style="text-align:center">${!st.res.ok?'Gõ sai nên chỉ chấm được mức 1–3':st.hint?'Đã dùng gợi ý nên chỉ chấm được mức 1–3':'Bạn nhớ từ này thế nào?'}</div><div class="rate r5">${RATES.map(([q,l,c])=>{const off=(!st.res.ok||st.hint)&&q>3;return `<button class="${c}" ${off?`disabled title="${st.res.ok?'Đã dùng gợi ý':'Gõ sai'} nên không chấm Dễ / Rất dễ"`:`onclick="lsRate(${q})"`}><b>${q}</b> ${l}<small>${off?(st.res.ok?'đã dùng gợi ý':'gõ sai'):ivText(nextIv((cardsOf()[it.key]||{})[it.k],q))}</small></button>`}).join('')}</div>`}`:
   `<input type="text" id="lsin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="gõ từ ở đây…" onkeydown="if(event.key==='Enter')lsCheck()">
   <div class="row mt" style="justify-content:center;gap:8px"><button class="btn ghost" onclick="lsCheck(1)">Không nhớ</button><button class="btn pri" onclick="lsCheck()">Kiểm tra</button></div>`;
  return `<div class="fc-wrap"><div class="crumb" onclick="${back}">← Thoát buổi học</div>
@@ -1343,7 +1343,7 @@ function diffHtml(a,b){a=String(a||'');let out='';for(let i=0;i<a.length;i++){co
 function lsCheck(skip){const it=lsCur();if(!it||LS.st.res)return;const el=$('#lsin'),v=skip?'':(el?el.value:'');if(!skip&&!v.trim())return;
  const inf=wInfo(it.w);const cz=it.k==='c4'?clozeOf(inf.w,inf.ex):null;const target=cz?cz.ans:inf.w;const ok=norm(v)===norm(target);
  LS.st.res={ok,v};if(it.k!=='c1'){LS.done++;if(ok)LS.ok++}sayWord(inf.w);render()}
-function lsRate(q){const it=lsCur();if(!it||!LS.st.res)return;if(!LS.st.res.ok&&q>3){toast('Gõ sai nên chỉ chấm được mức 1–3');return}cardRate(it.key,it.k,q);
+function lsRate(q){const it=lsCur();if(!it||!LS.st.res)return;if((!LS.st.res.ok||LS.st.hint)&&q>3){toast(LS.st.res.ok?'Đã dùng gợi ý nên chỉ chấm được mức 1–3':'Gõ sai nên chỉ chấm được mức 1–3');return}cardRate(it.key,it.k,q);
  if(q===1){const pos=Math.min(LS.q.length,LS.i+4);LS.q.splice(pos,0,Object.assign({},it))}lsNext()}
 function lsNext(){const it=lsCur();if(it&&it.k==='c1'){const C=cardsOf();const r=C[it.key]=C[it.key]||{};if(!r.i){r.i=Date.now();r.at=Date.now();LS.newDone++;syncWordRec(it.key);bump();save()}}
  LS.i++;LS.st=null;render();scrollTo({top:0})}
