@@ -1298,7 +1298,7 @@ function vcfgOff(id){if(!confirm('Bỏ bộ này khỏi danh sách học mỗi n
 let LS=null;
 /* xong bài từ vựng của ngày = ôn hết từ cũ + học hết từ mới của ngày (kế hoạch 'all' rỗng) */
 function vdayMark(){try{const pl=todayPlan(U.id,'all');if(pl.rev.length||pl.fresh.length)return;const p=P();p.vday=p.vday||{};if(!p.vday[today()]){p.vday[today()]=Date.now();save()}}catch(e){}}
-function vdayState(sid){if((P(sid).vday||{})[today()])return 'done';try{const pl=todayPlan(sid,'all');return pl.rev.length||pl.fresh.length?'todo':''}catch(e){return ''}}
+function vdayState(sid){const p=P(sid);if((p.vday||{})[today()])return 'done';try{const pl=todayPlan(sid,'all');if(pl.rev.length||pl.fresh.length)return 'todo';return (p.activity||{})[today()]||Object.values(cardsOf(sid)).some(r=>isToday(r.i))?'done':''}catch(e){return ''}}
 function lsItem(x,k){return {set:x.set,w:x.w,k:k||x.k,key:wkey(x.set.id,x.w.w)}}
 function lsStart(scope){
  if(scope!=='all'&&!vcfg(scope).on)vcfgSet(scope,{off:false});
